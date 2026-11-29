@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "29/11/2026 14h06",
+ "atualizado_em": "29/11/2026 15h06",
  "periodo": "01/11 a 29/11/2026",
  "mes": "11/2026",
  "os_fechadas": 4727,
@@ -278,17 +278,17 @@
    ]
   },
   "abertas": 88,
-  "vencidas": 14,
+  "vencidas": 15,
   "venc_esp": 0,
-  "sem_equipe": 79,
-  "venc_sem_equipe": 8,
+  "sem_equipe": 53,
+  "venc_sem_equipe": 7,
   "esp": [
    93.19,
    96.02
   ],
   "erros": 30.9,
   "reinc_pontos": 2253,
-  "reinc_os": 5406,
+  "reinc_os": 5405,
   "reinc_3mais": 580,
   "reinc_volta_exe": 1624
  },
@@ -26925,6 +26925,42 @@
     "OBRAS LEVES - 05 - MOT. EDUARDO, TURNO 1-3, Equipe apoio 5, TURNO 1-2"
    ],
    [
+    -3.1233,
+    -59.9844,
+    6,
+    0,
+    3,
+    0,
+    "020639",
+    "RUA CALÇADA",
+    "01/09, 03/09, 05/09, 19/09, 06/10, 12/10",
+    "TURNO 2-3, TURNO 3-2, JOÃO PEDRO, TURNO 2-1"
+   ],
+   [
+    -3.00838,
+    -60.04264,
+    6,
+    1,
+    0,
+    0,
+    "187749",
+    "RUA PRAIA CANOA QUEBRADA",
+    "30/09, 30/09, 20/10, 20/10, 20/10, 23/10",
+    "TURNO 1-2, TURNO 2-4, TURNO 2-2, JOÃO PEDRO"
+   ],
+   [
+    -3.13126,
+    -60.02414,
+    6,
+    5,
+    0,
+    1,
+    "340056",
+    "AVENIDA EDUARDO RIBEIRO",
+    "29/09, 06/10, 22/10, 24/10, 17/11, 18/11",
+    "TURNO 3-1, TURNO 3-5"
+   ],
+   [
     -3.0789,
     -60.0256,
     6,
@@ -26935,30 +26971,6 @@
     "PRACA PARQUE DE CONVIVÊNCIA ARLINDO JÚNIOR",
     "17/09, 18/09, 21/09, 10/10, 15/10, 12/11",
     "TURNO 3-1, TURNO 3-4, TURNO 2-3, Equipe apoio 5, TURNO 2-1"
-   ],
-   [
-    -3.10689,
-    -59.98254,
-    6,
-    1,
-    2,
-    1,
-    "159495",
-    "RUA OCIDENTAL",
-    "04/09, 06/09, 10/09, 15/09, 06/10, 02/11",
-    "TURNO 1-3, TURNO 1-1, TURNO 1-2, OBRAS LEVES - 05 - MOT. EDUARDO"
-   ],
-   [
-    -3.13117,
-    -60.02414,
-    6,
-    5,
-    0,
-    1,
-    "340057",
-    "AVENIDA EDUARDO RIBEIRO",
-    "29/09, 06/10, 22/10, 24/10, 17/11, 18/11",
-    "TURNO 3-1, TURNO 3-5"
    ],
    [
     -3.07884,
@@ -27033,16 +27045,16 @@
     "TURNO 2-5, TURNO 3-5"
    ],
    [
-    -3.00838,
-    -60.04264,
+    -3.10689,
+    -59.98254,
     6,
     1,
-    0,
-    0,
-    "187749",
-    "RUA PRAIA CANOA QUEBRADA",
-    "30/09, 30/09, 20/10, 20/10, 20/10, 23/10",
-    "TURNO 1-2, TURNO 2-4, TURNO 2-2, JOÃO PEDRO"
+    2,
+    1,
+    "159495",
+    "RUA OCIDENTAL",
+    "04/09, 06/09, 10/09, 15/09, 06/10, 02/11",
+    "TURNO 1-3, TURNO 1-1, TURNO 1-2, OBRAS LEVES - 05 - MOT. EDUARDO"
    ],
    [
     -3.0812,
@@ -27117,18 +27129,6 @@
     "TURNO 3-4, TURNO 3-2, TURNO 2-3"
    ],
    [
-    -3.13126,
-    -60.02414,
-    6,
-    5,
-    0,
-    1,
-    "340056",
-    "AVENIDA EDUARDO RIBEIRO",
-    "29/09, 06/10, 22/10, 24/10, 17/11, 18/11",
-    "TURNO 3-1, TURNO 3-5"
-   ],
-   [
     -3.07598,
     -59.95648,
     6,
@@ -27139,6 +27139,18 @@
     "AVENIDA COSME FERREIRA",
     "18/09, 19/09, 19/09, 20/09, 02/10, 03/10",
     "TURNO 1-4, TURNO 3-6, TURNO 3-1"
+   ],
+   [
+    -3.13117,
+    -60.02414,
+    6,
+    5,
+    0,
+    1,
+    "340057",
+    "AVENIDA EDUARDO RIBEIRO",
+    "29/09, 06/10, 22/10, 24/10, 17/11, 18/11",
+    "TURNO 3-1, TURNO 3-5"
    ],
    [
     -3.0629,
@@ -27163,18 +27175,6 @@
     "AVENIDA COMPENSA",
     "03/09, 11/09, 15/09, 22/09, 23/09, 30/09, 01/10",
     "TURNO 2-2, TURNO 3-4, TURNO 1-1, TURNO 2-3"
-   ],
-   [
-    -3.1233,
-    -59.9844,
-    7,
-    0,
-    3,
-    0,
-    "020639",
-    "RUA CALÇADA",
-    "31/08, 01/09, 03/09, 05/09, 19/09, 06/10, 12/10",
-    "JOÃO PEDRO, TURNO 2-3, TURNO 3-2, TURNO 2-1"
    ],
    [
     -3.03468,
