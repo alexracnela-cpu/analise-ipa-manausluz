@@ -336,6 +336,38 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 .reinc th{white-space:nowrap}.reinc td{vertical-align:top}
 .reinc .pop b{font-size:14px}.reinc .pop{font:13px/1.5 Inter,system-ui,sans-serif}
 @media (max-width:720px){#reinc-mapa{height:340px}}
+/* ===== reclamantes especiais (UGPM Energia e AGEMAN) ===== */
+.secao-esp h2{border-top:0!important}
+.secao-plano + .secao-esp{margin-top:28px}
+.secao-esp + .secao-reinc{margin-top:28px}
+.esp{margin:14px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:0 4px 14px var(--sombra)}
+.esp-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.esp-k{border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:10px;padding:10px 12px;background:var(--card)}
+.esp-k .l{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+.esp-k .v{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--navy)}
+.esp-k.ok{border-top-color:var(--ok)}.esp-k.ok .v{color:var(--ok)}
+.esp-k.warn{border-top-color:var(--warn)}.esp-k.warn .v{color:var(--warn)}
+.esp-k.bad{border-top-color:var(--bad)}.esp-k.bad .v{color:var(--bad)}
+.esp-pes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.esp-p{border:1px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;background:var(--card);text-align:left;font:inherit;color:var(--text)}
+.esp-p:hover{background:var(--hover)}.esp-p.ativo{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.esp-p b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.esp-p small{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}
+.esp-tag{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;margin:1px 2px 1px 0}
+.esp-tag.ok{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.esp-tag.warn{background:color-mix(in srgb,var(--warn) 17%,transparent);color:var(--warn)}
+.esp-tag.bad{background:color-mix(in srgb,var(--bad) 15%,transparent);color:var(--bad)}
+.esp-tag.ne{background:var(--aba);color:var(--muted)}
+.esp-barra{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.esp-barra button{border:1px solid var(--line);background:var(--aba);color:var(--text);font:600 13px Inter,system-ui,sans-serif;padding:6px 12px;border-radius:999px;cursor:pointer}
+.esp-barra button.ativo{background:var(--accent);border-color:var(--accent);color:#fff}
+.esp .tbl{margin:0;border:1px solid var(--line);border-radius:10px;max-height:460px;overflow:auto}
+.esp thead th{position:sticky;top:0;z-index:1;white-space:nowrap}
+.esp td{vertical-align:top}.esp td small{display:block;color:var(--muted);font-size:12px}
+.esp td.os{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.esp-rod{font-size:13px;color:var(--muted);margin:10px 2px 0}
+@media (max-width:820px){.esp-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.esp-pes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.esp-kpis,.esp-pes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -683,6 +715,7 @@ async function abrir(id){
         if(!/detalhad[oa]s nas se[cç][oõ]es abaixo/i.test(box.textContent)) box.appendChild(nota);
       }
     });
+    montarEspeciais(c, d);
     montarReinc(c, d);
     document.getElementById('rodape').innerHTML = `Fonte: GisWorks (Manaus Luz) · análise completa e histórico no <a href="${d.doc}" target="_blank" rel="noopener">doc do IPA</a>`;
     if(location.hash.slice(1)!==id) history.replaceState(null,'', id===INDICE[0].id ? location.pathname : '#'+id);
@@ -690,6 +723,84 @@ async function abrir(id){
     document.getElementById('sub').innerHTML = '<span class="erro">Não foi possível carregar esta atualização.</span>';
     console.error(e);
   }
+}
+
+// ===== reclamantes especiais (UGPM Energia e AGEMAN): OS em aberto, prazo e equipe =====
+const escE = v => String(v ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+function tempoEsp(ms){
+  const m = Math.round(Math.abs(ms) / 60000), d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), mi = m % 60;
+  return d ? `${d}d ${h}h` : h ? `${h}h ${String(mi).padStart(2, '0')}min` : `${mi}min`;
+}
+function montarEspeciais(c, d){
+  const E = d.especiais;
+  const h = [...c.querySelectorAll('h2')].find(x => /reclamantes especiais/i.test(x.textContent));
+  if (!h) return;
+  const sec = document.createElement('section'); sec.className = 'secao-esp';
+  h.before(sec);
+  let n = h; while (n && !(n !== h && n.tagName === 'H2')) { const prox = n.nextElementSibling; sec.appendChild(n); n = prox; }
+  const plano = c.querySelector('.secao-plano');
+  if (plano) plano.after(sec);
+  if (!E) return;
+  const agora = Date.now();
+  const A = (E.abertas || []).map(o => {
+    const v = o.venc ? new Date(o.venc).getTime() : null, r = v == null ? null : v - agora;
+    const st = r == null ? 'ne' : r < 0 ? 'bad' : r < 6 * 3600e3 ? 'warn' : 'ok';
+    const txt = r == null ? 'sem data' : r < 0 ? `Atrasada há ${tempoEsp(r)}` : r < 6 * 3600e3 ? `Vence em ${tempoEsp(r)}` : `Resta ${tempoEsp(r)}`;
+    return {...o, r, st, txt};
+  }).sort((a, b) => (a.r ?? 9e15) - (b.r ?? 9e15));
+  const cont = k => A.filter(k).length;
+  const box = document.createElement('div'); box.className = 'esp';
+  const P = E.pessoas || [];
+  const ipaG = E.fechadas ? 100 * E.no_prazo / E.fechadas : null;
+  box.innerHTML = `
+    <div class="esp-kpis">
+      <div class="esp-k"><div class="l">Abertas</div><div class="v">${fmt(A.length)}</div></div>
+      <div class="esp-k ok"><div class="l">No prazo</div><div class="v">${fmt(cont(o => o.st === 'ok'))}</div></div>
+      <div class="esp-k warn"><div class="l">Vencem em 6h</div><div class="v">${fmt(cont(o => o.st === 'warn'))}</div></div>
+      <div class="esp-k bad"><div class="l">Atrasadas</div><div class="v">${fmt(cont(o => o.st === 'bad'))}</div></div>
+      <div class="esp-k"><div class="l">Sem equipe</div><div class="v">${fmt(cont(o => !o.equipe))}</div></div>
+    </div>
+    <div class="esp-pes">${P.map((p, i) => {
+      const a = A.filter(o => o.quem === p.nome), at = a.filter(o => o.st === 'bad').length;
+      return `<button type="button" class="esp-p" data-p="${i}"><b>${escE(p.nome)}</b><small>${escE(p.atuacao)}</small>
+        <span class="esp-tag ne">${fmt(a.length)} ${a.length === 1 ? 'aberta' : 'abertas'}</span>${at ? `<span class="esp-tag bad">${fmt(at)} ${at === 1 ? 'atrasada' : 'atrasadas'}</span>` : a.length ? '<span class="esp-tag ok">em dia</span>' : ''}
+        ${p.fechadas ? `<span class="esp-tag ne">mês: ${fmt(p.no_prazo)}/${fmt(p.fechadas)} no prazo</span>` : ''}</button>`;
+    }).join('')}</div>
+    <div class="esp-barra">
+      <button data-f="todas" class="ativo">Todas</button>
+      <button data-f="UGPM Energia">UGPM Energia</button>
+      <button data-f="AGEMAN">AGEMAN</button>
+      <button data-f="bad">Atrasadas</button>
+      <button data-f="warn">Vencendo</button>
+      <button data-f="semeq">Sem equipe</button>
+    </div>
+    <div class="tbl"><table><thead><tr><th>OS</th><th>Reclamante</th><th>Local</th><th>Aberta em</th><th>Prazo</th><th>Equipe</th></tr></thead><tbody></tbody></table></div>
+    <p class="esp-rod">${E.tem_abertas === false ? 'Sem o relatório de OS em aberto nesta atualização. ' : ''}${ipaG != null ? `Fechadas no mês por esses reclamantes: ${fmt(E.fechadas)} · ${fmt(E.no_prazo)} no prazo · IPA do grupo ${fmt(ipaG, 2)}%. ` : ''}Tempo calculado na hora em que a página foi aberta.</p>`;
+  const marca = [...sec.childNodes].find(x => x.nodeType === 8 && /ESPECIAIS/.test(x.textContent));
+  if (marca) marca.replaceWith(box); else sec.appendChild(box);
+  const corpo = box.querySelector('tbody');
+  let f = 'todas', pes = null;
+  const dt = s => { if (!s) return '—'; const x = new Date(s); return x.toLocaleDateString('pt-BR', {day:'2-digit', month:'2-digit'}) + ' ' + x.toLocaleTimeString('pt-BR', {hour:'2-digit', minute:'2-digit'}); };
+  function desenha(){
+    const L = A.filter(o => (pes == null || o.quem === P[pes].nome) &&
+      (f === 'todas' || o.atuacao === f || o.st === f || (f === 'semeq' && !o.equipe)));
+    corpo.innerHTML = L.length ? L.map(o => `<tr>
+      <td class="os">${escE(o.os) || '—'}</td>
+      <td>${escE(o.quem)}<small>${escE(o.atuacao)}</small></td>
+      <td>${escE(o.local) || '—'}${o.servico ? `<small>${escE(o.servico)}</small>` : ''}</td>
+      <td>${dt(o.ab)}<small>prazo ${o.esp ? '24h · via especial' : '48h'}</small></td>
+      <td><span class="esp-tag ${o.st}">${o.txt}</span></td>
+      <td>${o.equipe ? `${escE(o.equipe)}${o.status ? `<small>${escE(o.status)}</small>` : ''}` : '<span class="esp-tag bad">Sem equipe</span>'}</td></tr>`).join('')
+      : `<tr><td colspan="6" style="color:var(--muted)">${A.length ? 'Nenhuma OS neste filtro.' : 'Nenhuma OS em aberto desses reclamantes.'}</td></tr>`;
+  }
+  box.querySelectorAll('.esp-barra button').forEach(b => b.onclick = () => {
+    box.querySelectorAll('.esp-barra button').forEach(x => x.classList.toggle('ativo', x === b)); f = b.dataset.f; desenha();
+  });
+  box.querySelectorAll('.esp-p').forEach(b => b.onclick = () => {
+    pes = pes === +b.dataset.p ? null : +b.dataset.p;
+    box.querySelectorAll('.esp-p').forEach(x => x.classList.toggle('ativo', pes != null && +x.dataset.p === pes)); desenha();
+  });
+  desenha();
 }
 
 // ===== reincidência: mapa (Leaflet) + tabela; clicar no ponto seleciona a linha e vice-versa =====
@@ -769,7 +880,7 @@ async function montarReinc(c, d){
     const sec = document.createElement('section'); sec.className = 'secao-reinc';
     h.before(sec);
     let n = h; while (n && !(n !== h && n.tagName === 'H2')) { const prox = n.nextElementSibling; sec.appendChild(n); n = prox; }
-    plano.after(sec);
+    (c.querySelector('.secao-esp') || plano).after(sec);
   }
   const corpo = box.querySelector('tbody'), cont = box.querySelector('.reinc-cont'), rolagem = box.querySelector('.tbl');
   let soMes = false, soVolta = false, busca = '', sel = null;

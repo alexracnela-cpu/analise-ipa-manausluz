@@ -27,6 +27,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import supabase_ipa  # noqa: E402
+import especiais  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 HIST = RAIZ / "historico"
@@ -1114,6 +1115,19 @@ def main(arquivo, arquivo_abertas=None, arquivo_90d=None):
             print(msg)
             with open(Path(__file__).parent / "diagnostico.txt", "a", encoding="utf-8") as f:
                 f.write(msg + "\n")
+    try:  # quadro dos reclamantes especiais (UGPM Energia e AGEMAN); nunca derruba o IPA
+        sec, esp_dados, diag = especiais.montar(abertas, df, agora, eh_especial, sem_obra_mask, br, pc)
+        marca = next((m for m in ("## Pontos com reincidência", "## Backlog atual", "## Metas e premissas") if m in md), None)
+        md = md.replace(marca, sec + "\n\n" + marca, 1) if marca else md + "\n" + sec + "\n"
+        d["especiais"] = esp_dados
+        if diag:
+            with open(Path(__file__).parent / "diagnostico.txt", "a", encoding="utf-8") as f:
+                f.write(diag + "\n")
+    except Exception as e:
+        msg = f"Aviso: quadro de reclamantes especiais não gerado ({type(e).__name__}: {e})"
+        print(msg)
+        with open(Path(__file__).parent / "diagnostico.txt", "a", encoding="utf-8") as f:
+            f.write(msg + "\n")
     mes = agora.strftime("%m/%Y")
     mesmo_mes = ant.get("mes") == mes
     novo_id = agora.strftime("%Y-%m-%d_%H%M")
@@ -1136,6 +1150,8 @@ def main(arquivo, arquivo_abertas=None, arquivo_90d=None):
     }
     if d.get("reinc"):
         dados["reinc"] = d["reinc"]
+    if d.get("especiais"):
+        dados["especiais"] = d["especiais"]
     assert sum(x["os"] for x in d["dias"]) == d["os_fechadas"]
     assert sum(x["atrasos"] for x in d["dias"]) == d["fora_do_prazo"]
 

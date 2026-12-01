@@ -48,6 +48,8 @@ jobs:
           # e deixa de ser gravada no repositório público.
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET: ${{ secrets.SUPABASE_SECRET }}
+          # opcional: "CPF;Nome;Atuação" por linha, para achar os reclamantes especiais também pelo documento
+          RECLAMANTES_ESPECIAIS: ${{ secrets.RECLAMANTES_ESPECIAIS }}
         run: |
           if [ "$PROTEGIDO" = "true" ]; then
             # repositório público: os logs ficam visíveis, então não imprime os números
