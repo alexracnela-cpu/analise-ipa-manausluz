@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "02/12/2026 06h04",
+ "atualizado_em": "02/12/2026 07h04",
  "periodo": "01/12 a 02/12/2026",
  "mes": "12/2026",
  "os_fechadas": 233,
@@ -25,7 +25,7 @@
  ],
  "auto": true,
  "extra": {
-  "ritmo": 8.8,
+  "ritmo": 8.5,
   "fila_demais": 8.0,
   "sem_exec": 23.2,
   "equipes": {
@@ -93,8 +93,8 @@
   "abertas": 111,
   "vencidas": 18,
   "venc_esp": 1,
-  "sem_equipe": 104,
-  "venc_sem_equipe": 15,
+  "sem_equipe": 96,
+  "venc_sem_equipe": 8,
   "esp": [
    100.0,
    94.5
@@ -26740,7 +26740,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-02T06:04:00-04:00",
+  "atualizado": "2026-12-02T07:04:00-04:00",
   "abertas": [
    {
     "os": "488547",
@@ -26751,8 +26751,8 @@
     "ab": "2026-10-16T10:18:00-04:00",
     "venc": "2026-10-18T10:18:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "506762",
@@ -26763,8 +26763,8 @@
     "ab": "2026-11-25T20:45:00-04:00",
     "venc": "2026-11-27T20:45:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "507371",
@@ -26775,8 +26775,8 @@
     "ab": "2026-11-28T18:29:00-04:00",
     "venc": "2026-11-30T18:29:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    }
   ],
   "pessoas": [
