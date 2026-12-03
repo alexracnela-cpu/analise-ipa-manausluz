@@ -1,12 +1,12 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "03/12/2026 12h04",
+ "atualizado_em": "03/12/2026 13h04",
  "periodo": "01/12 a 03/12/2026",
  "mes": "12/2026",
- "os_fechadas": 472,
- "no_prazo": 447,
+ "os_fechadas": 473,
+ "no_prazo": 448,
  "fora_do_prazo": 25,
- "ipa": 94.7,
+ "ipa": 94.71,
  "nota": "0,8",
  "ipa_anterior": 94.15,
  "atualizado_anterior": "02/12/2026 23h03",
@@ -24,18 +24,18 @@
   },
   {
    "dia": "03",
-   "os": 108,
+   "os": 109,
    "atrasos": 4
   }
  ],
  "auto": true,
  "extra": {
-  "ritmo": 10.0,
+  "ritmo": 9.8,
   "fila_demais": 8.0,
-  "sem_exec": 22.5,
+  "sem_exec": 22.6,
   "equipes": {
    "ADA AMORIM": [
-    1,
+    2,
     0
    ],
    "Equipe apoio 5": [
@@ -115,16 +115,16 @@
     0
    ]
   },
-  "abertas": 126,
+  "abertas": 137,
   "vencidas": 11,
   "venc_esp": 2,
-  "sem_equipe": 38,
+  "sem_equipe": 49,
   "venc_sem_equipe": 0,
   "esp": [
-   97.18,
+   97.22,
    94.26
   ],
-  "erros": 29.9,
+  "erros": 29.8,
   "reinc_pontos": 2216,
   "reinc_os": 5314,
   "reinc_3mais": 566,
@@ -26729,7 +26729,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-03T12:04:00-04:00",
+  "atualizado": "2026-12-03T13:04:00-04:00",
   "abertas": [
    {
     "os": "507371",
@@ -26790,13 +26790,25 @@
     "esp": false,
     "equipe": "TURNO 1-2",
     "status": "Andamento"
+   },
+   {
+    "os": "508394",
+    "quem": "Igor Almeida",
+    "atuacao": "UGPM Energia",
+    "local": "RUA FRANCISCO ARRUDA, ALEIXO",
+    "servico": "Lâmpada oscilando",
+    "ab": "2026-12-03T12:47:00-04:00",
+    "venc": "2026-12-05T12:47:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
    }
   ],
   "pessoas": [
    {
     "nome": "Igor Almeida",
     "atuacao": "UGPM Energia",
-    "abertas": 1,
+    "abertas": 2,
     "atrasadas": 0,
     "fechadas": 0,
     "no_prazo": 0
