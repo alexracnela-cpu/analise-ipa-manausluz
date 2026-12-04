@@ -1,12 +1,12 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "04/12/2026 07h03",
+ "atualizado_em": "04/12/2026 08h04",
  "periodo": "01/12 a 04/12/2026",
  "mes": "12/2026",
- "os_fechadas": 608,
- "no_prazo": 579,
+ "os_fechadas": 610,
+ "no_prazo": 581,
  "fora_do_prazo": 29,
- "ipa": 95.23,
+ "ipa": 95.25,
  "nota": "1,0",
  "ipa_anterior": 95.19,
  "atualizado_anterior": "03/12/2026 23h04",
@@ -29,15 +29,15 @@
   },
   {
    "dia": "04",
-   "os": 64,
+   "os": 66,
    "atrasos": 3
   }
  ],
  "auto": true,
  "extra": {
-  "ritmo": 8.8,
-  "fila_demais": 10.1,
-  "sem_exec": 25.8,
+  "ritmo": 8.7,
+  "fila_demais": 10.2,
+  "sem_exec": 25.7,
   "equipes": {
    "ADA AMORIM": [
     2,
@@ -48,7 +48,7 @@
     0
    ],
    "Equipe apoio 5": [
-    19,
+    20,
     2
    ],
    "JOÃO PEDRO": [
@@ -116,7 +116,7 @@
     1
    ],
    "TURNO 3-5": [
-    34,
+    35,
     6
    ],
    "TURNO 3-6": [
@@ -124,16 +124,16 @@
     0
    ]
   },
-  "abertas": 79,
+  "abertas": 88,
   "vencidas": 14,
   "venc_esp": 4,
-  "sem_equipe": 47,
+  "sem_equipe": 40,
   "venc_sem_equipe": 10,
   "esp": [
-   94.9,
-   95.29
+   94.95,
+   95.3
   ],
-  "erros": 25.9,
+  "erros": 26.0,
   "reinc_pontos": 2225,
   "reinc_os": 5329,
   "reinc_3mais": 566,
@@ -26846,7 +26846,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-04T07:03:00-04:00",
+  "atualizado": "2026-12-04T08:04:00-04:00",
   "abertas": [
    {
     "os": "508276",
