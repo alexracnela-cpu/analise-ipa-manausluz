@@ -1,12 +1,12 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "06/12/2026 01h03",
+ "atualizado_em": "06/12/2026 02h03",
  "periodo": "01/12 a 06/12/2026",
  "mes": "12/2026",
- "os_fechadas": 861,
- "no_prazo": 822,
+ "os_fechadas": 866,
+ "no_prazo": 827,
  "fora_do_prazo": 39,
- "ipa": 95.47,
+ "ipa": 95.5,
  "nota": "1,0",
  "ipa_anterior": 95.43,
  "atualizado_anterior": "05/12/2026 23h03",
@@ -39,14 +39,14 @@
   },
   {
    "dia": "06",
-   "os": 5,
+   "os": 10,
    "atrasos": 0
   }
  ],
  "auto": true,
  "extra": {
   "ritmo": 7.7,
-  "fila_demais": 9.6,
+  "fila_demais": 9.5,
   "sem_exec": 26.1,
   "equipes": {
    "ADA AMORIM": [
@@ -130,22 +130,22 @@
     6
    ],
    "TURNO 3-6": [
-    92,
+    97,
     0
    ]
   },
-  "abertas": 79,
+  "abertas": 74,
   "vencidas": 4,
   "venc_esp": 2,
-  "sem_equipe": 13,
+  "sem_equipe": 14,
   "venc_sem_equipe": 3,
   "esp": [
-   94.96,
-   95.57
+   95.0,
+   95.59
   ],
-  "erros": 25.6,
+  "erros": 25.5,
   "reinc_pontos": 2240,
-  "reinc_os": 5376,
+  "reinc_os": 5375,
   "reinc_3mais": 573,
   "reinc_volta_exe": 1624
  },
@@ -25306,16 +25306,40 @@
     "TURNO 2-4, TURNO 1-2"
    ],
    [
-    -3.05651,
-    -60.04525,
+    -3.12004,
+    -60.00361,
     4,
     0,
     0,
     0,
-    "326343",
-    "RUA MIRASSELVA",
-    "15/09, 29/09, 30/09, 07/10",
-    "TURNO 3-4, TURNO 2-2, OBRAS LEVES - 03 - MOT. LEANDRO"
+    "239253",
+    "AVENIDA CODAJÁS",
+    "19/09, 21/09, 22/09, 22/09",
+    "TURNO 2-1, TURNO 3-6, TURNO 3-1, TURNO 1-3"
+   ],
+   [
+    -3.05335,
+    -59.94631,
+    4,
+    1,
+    0,
+    0,
+    "211642",
+    "AVENIDA AUTAZ MIRIM",
+    "07/09, 08/09, 08/09, 24/09",
+    "TURNO 2-5, TURNO 3-6, TURNO 1-1"
+   ],
+   [
+    -3.07536,
+    -59.94734,
+    4,
+    1,
+    1,
+    0,
+    "319964",
+    "RUA DOUTOR EDVALDO",
+    "21/09, 23/09, 25/09, 25/09",
+    "Equipe apoio 5, TURNO 3-6, TURNO 2-5"
    ],
    [
     -3.03747,
@@ -25354,30 +25378,6 @@
     "TURNO 1-2, TURNO 2-4, TURNO 3-6, TURNO 3-5"
    ],
    [
-    -3.12445,
-    -60.01414,
-    4,
-    1,
-    0,
-    0,
-    "257882",
-    "AVENIDA DOUTOR MACHADO",
-    "26/09, 28/09, 29/09, 29/10",
-    "TURNO 3-1, TURNO 1-3"
-   ],
-   [
-    -3.0588,
-    -60.05472,
-    4,
-    0,
-    1,
-    0,
-    "300065",
-    "RUA AUGUSTA LOPES",
-    "13/09, 14/09, 16/09, 16/10",
-    "TURNO 3-6, TURNO 3-4, TURNO 1-2, OBRAS PESADAS - 04 - MOT. FABRICIO"
-   ],
-   [
     -3.08776,
     -60.03833,
     4,
@@ -25414,28 +25414,28 @@
     "TURNO 1-3, TURNO 2-3, TURNO 2-1"
    ],
    [
-    -3.07536,
-    -59.94734,
+    -3.05651,
+    -60.04525,
     4,
-    1,
-    1,
     0,
-    "319964",
-    "RUA DOUTOR EDVALDO",
-    "21/09, 23/09, 25/09, 25/09",
-    "Equipe apoio 5, TURNO 3-6, TURNO 2-5"
+    0,
+    0,
+    "326343",
+    "RUA MIRASSELVA",
+    "15/09, 29/09, 30/09, 07/10",
+    "TURNO 3-4, TURNO 2-2, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
-    -3.12004,
-    -60.00361,
+    -3.1065,
+    -59.98172,
     4,
+    1,
     0,
     0,
-    0,
-    "239253",
-    "AVENIDA CODAJÁS",
-    "19/09, 21/09, 22/09, 22/09",
-    "TURNO 2-1, TURNO 3-6, TURNO 3-1, TURNO 1-3"
+    "159484",
+    "RUA OCIDENTAL",
+    "07/09, 10/09, 16/09, 24/09",
+    "TURNO 2-3, OBRAS LEVES - 05 - MOT. EDUARDO, TURNO 1-3, Equipe apoio 5"
    ],
    [
     -2.99278,
@@ -25486,6 +25486,18 @@
     "TURNO 3-4, TURNO 3-2"
    ],
    [
+    -3.12445,
+    -60.01414,
+    4,
+    1,
+    0,
+    0,
+    "257882",
+    "AVENIDA DOUTOR MACHADO",
+    "26/09, 28/09, 29/09, 29/10",
+    "TURNO 3-1, TURNO 1-3"
+   ],
+   [
     -3.10687,
     -59.98254,
     4,
@@ -25522,16 +25534,28 @@
     "TURNO 2-3, TURNO 3-5, TURNO 2-1"
    ],
    [
-    -3.05045,
-    -59.98568,
+    -3.11475,
+    -59.9863,
     4,
     0,
     0,
     0,
-    "234767",
-    "AVENIDA PRESIDENTE EURICO GASPAR DUTRA",
-    "10/11, 11/11, 12/11, 14/11",
-    "TURNO 1-4, TURNO 1-2, TURNO 1-3"
+    "018392",
+    "RUA TOCANDIRA",
+    "05/11, 09/11, 12/11, 14/11",
+    "TURNO 3-1, TURNO 1-3, JOÃO PEDRO"
+   ],
+   [
+    -3.0588,
+    -60.05472,
+    4,
+    0,
+    1,
+    0,
+    "300065",
+    "RUA AUGUSTA LOPES",
+    "13/09, 14/09, 16/09, 16/10",
+    "TURNO 3-6, TURNO 3-4, TURNO 1-2, OBRAS PESADAS - 04 - MOT. FABRICIO"
    ],
    [
     -3.0474,
@@ -25618,18 +25642,6 @@
     "TURNO 2-4, TURNO 3-2, TURNO 3-5, TURNO 1-2"
    ],
    [
-    -3.11475,
-    -59.9863,
-    4,
-    0,
-    0,
-    0,
-    "018392",
-    "RUA TOCANDIRA",
-    "05/11, 09/11, 12/11, 14/11",
-    "TURNO 3-1, TURNO 1-3, JOÃO PEDRO"
-   ],
-   [
     -3.11427,
     -60.01356,
     4,
@@ -25640,6 +25652,18 @@
     "RUA BELEM",
     "15/09, 16/09, 05/11, 02/12",
     "TURNO 1-3, TURNO 3-1, OBRAS LEVES - 02 - MOT. EMERSON"
+   ],
+   [
+    -3.05045,
+    -59.98568,
+    4,
+    0,
+    0,
+    0,
+    "234767",
+    "AVENIDA PRESIDENTE EURICO GASPAR DUTRA",
+    "10/11, 11/11, 12/11, 14/11",
+    "TURNO 1-4, TURNO 1-2, TURNO 1-3"
    ],
    [
     -3.12004,
@@ -25724,18 +25748,6 @@
     "RUA ILIDIO LOPES",
     "17/09, 22/10, 10/11, 04/12",
     "TURNO 1-3, TURNO 2-5, TURNO 2-2, TURNO 2-1"
-   ],
-   [
-    -3.1065,
-    -59.98172,
-    4,
-    1,
-    0,
-    0,
-    "159484",
-    "RUA OCIDENTAL",
-    "07/09, 10/09, 16/09, 24/09",
-    "TURNO 2-3, OBRAS LEVES - 05 - MOT. EDUARDO, TURNO 1-3, Equipe apoio 5"
    ],
    [
     -3.03529,
@@ -26158,16 +26170,16 @@
     "TURNO 3-6, TURNO 3-5, TURNO 2-2"
    ],
    [
-    -3.11317,
-    -59.98957,
+    -3.12971,
+    -59.9803,
     5,
     0,
     0,
     0,
-    "320621",
-    "RUA JOSE MACEDO",
-    "21/09, 01/10, 27/10, 19/11, 27/11",
-    "TURNO 2-3, TURNO 2-1, TURNO 2-2, TURNO 1-3"
+    "016479",
+    "RUA PURAQUE",
+    "10/09, 12/09, 14/09, 22/09, 23/11",
+    "TURNO 2-3, TURNO 1-2, TURNO 1-3, TURNO 3-5"
    ],
    [
     -3.12927,
@@ -26182,6 +26194,18 @@
     "TURNO 2-3, TURNO 1-1, TURNO 1-4, TURNO 1-3, TURNO 2-2"
    ],
    [
+    -3.11317,
+    -59.98957,
+    5,
+    0,
+    0,
+    0,
+    "320621",
+    "RUA JOSE MACEDO",
+    "21/09, 01/10, 27/10, 19/11, 27/11",
+    "TURNO 2-3, TURNO 2-1, TURNO 2-2, TURNO 1-3"
+   ],
+   [
     -3.1064,
     -59.98147,
     5,
@@ -26192,18 +26216,6 @@
     "RUA 3 DE JULHO",
     "11/09, 14/09, 16/09, 21/09, 22/09",
     "TURNO 1-2, TURNO 3-1, TURNO 1-3, TURNO 3-6"
-   ],
-   [
-    -3.05335,
-    -59.94631,
-    5,
-    1,
-    0,
-    0,
-    "211642",
-    "AVENIDA AUTAZ MIRIM",
-    "07/09, 07/09, 08/09, 08/09, 24/09",
-    "TURNO 3-6, TURNO 2-5, TURNO 1-1"
    ],
    [
     -3.10675,
@@ -26638,18 +26650,6 @@
     "TURNO 2-1, TURNO 2-3, TURNO 3-5"
    ],
    [
-    -3.12971,
-    -59.9803,
-    5,
-    0,
-    0,
-    0,
-    "016479",
-    "RUA PURAQUE",
-    "10/09, 12/09, 14/09, 22/09, 23/11",
-    "TURNO 2-3, TURNO 1-2, TURNO 1-3, TURNO 3-5"
-   ],
-   [
     -3.11272,
     -59.97681,
     6,
@@ -27036,7 +27036,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-06T01:03:00-04:00",
+  "atualizado": "2026-12-06T02:03:00-04:00",
   "abertas": [
    {
     "os": "508276",
