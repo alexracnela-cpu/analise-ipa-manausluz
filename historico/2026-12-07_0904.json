@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "07/12/2026 08h04",
+ "atualizado_em": "07/12/2026 09h04",
  "periodo": "01/12 a 07/12/2026",
  "mes": "12/2026",
  "os_fechadas": 966,
@@ -52,7 +52,7 @@
  "extra": {
   "ritmo": 6.6,
   "fila_demais": 9.2,
-  "sem_exec": 26.9,
+  "sem_exec": 27.0,
   "equipes": {
    "ADA AMORIM": [
     2,
@@ -139,16 +139,15 @@
     0
    ]
   },
-  "abertas": 33,
-  "vencidas": 4,
+  "abertas": 38,
+  "vencidas": 5,
   "venc_esp": 1,
-  "sem_equipe": 14,
+  "sem_equipe": 19,
   "venc_sem_equipe": 4,
   "esp": [
    94.3,
    95.92
   ],
-  "erros": 23.3,
   "reinc_pontos": 2227,
   "reinc_os": 5357,
   "reinc_3mais": 579,
@@ -26885,7 +26884,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-07T08:04:00-04:00",
+  "atualizado": "2026-12-07T09:04:00-04:00",
   "abertas": [],
   "pessoas": [
    {
