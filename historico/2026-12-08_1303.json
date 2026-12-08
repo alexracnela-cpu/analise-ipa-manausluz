@@ -1,12 +1,12 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "08/12/2026 12h03",
+ "atualizado_em": "08/12/2026 13h03",
  "periodo": "01/12 a 08/12/2026",
  "mes": "12/2026",
- "os_fechadas": 1058,
- "no_prazo": 1016,
+ "os_fechadas": 1060,
+ "no_prazo": 1018,
  "fora_do_prazo": 42,
- "ipa": 96.03,
+ "ipa": 96.04,
  "nota": "1,0",
  "ipa_anterior": 95.81,
  "atualizado_anterior": "07/12/2026 23h03",
@@ -49,7 +49,7 @@
   },
   {
    "dia": "08",
-   "os": 38,
+   "os": 40,
    "atrasos": 0
   }
  ],
@@ -57,14 +57,14 @@
  "extra": {
   "ritmo": 5.6,
   "fila_demais": 8.5,
-  "sem_exec": 26.7,
+  "sem_exec": 26.9,
   "equipes": {
    "ADA AMORIM": [
     2,
     0
    ],
    "BRUNO PIMENTEL DE LIMA": [
-    12,
+    14,
     0
    ],
    "Equipe apoio 5": [
@@ -144,14 +144,14 @@
     0
    ]
   },
-  "abertas": 109,
+  "abertas": 111,
   "vencidas": 7,
   "venc_esp": 2,
-  "sem_equipe": 32,
+  "sem_equipe": 36,
   "venc_sem_equipe": 2,
   "esp": [
    94.44,
-   96.32
+   96.33
   ],
   "erros": 23.8,
   "reinc_pontos": 2171,
@@ -26218,7 +26218,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-08T12:03:00-04:00",
+  "atualizado": "2026-12-08T13:03:00-04:00",
   "abertas": [
    {
     "os": "509077",
