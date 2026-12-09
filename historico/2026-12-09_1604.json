@@ -1,10 +1,10 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "09/12/2026 15h17",
+ "atualizado_em": "09/12/2026 16h04",
  "periodo": "01/12 a 09/12/2026",
  "mes": "12/2026",
- "os_fechadas": 1281,
- "no_prazo": 1235,
+ "os_fechadas": 1282,
+ "no_prazo": 1236,
  "fora_do_prazo": 46,
  "ipa": 96.41,
  "nota": "1,0",
@@ -54,7 +54,7 @@
   },
   {
    "dia": "09",
-   "os": 135,
+   "os": 136,
    "atrasos": 3
   }
  ],
@@ -113,7 +113,7 @@
     7
    ],
    "TURNO 2-1": [
-    54,
+    55,
     8
    ],
    "TURNO 2-2": [
@@ -149,13 +149,13 @@
     0
    ]
   },
-  "abertas": 80,
+  "abertas": 83,
   "vencidas": 8,
   "venc_esp": 3,
-  "sem_equipe": 22,
+  "sem_equipe": 26,
   "venc_sem_equipe": 7,
   "esp": [
-   94.83,
+   94.86,
    96.66
   ],
   "erros": 26.6,
@@ -26127,7 +26127,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-09T15:17:00-04:00",
+  "atualizado": "2026-12-09T16:04:00-04:00",
   "abertas": [
    {
     "os": "509077",
@@ -26138,6 +26138,18 @@
     "ab": "2026-12-07T20:38:00-04:00",
     "venc": "2026-12-09T20:38:00-04:00",
     "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "509458",
+    "quem": "Alexander Batista",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA MACEIO, NOSSA SENHORA DAS GRACAS",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-09T15:19:00-04:00",
+    "venc": "2026-12-10T15:19:00-04:00",
+    "esp": true,
     "equipe": "",
     "status": "Aberta"
    }
@@ -26186,7 +26198,7 @@
    {
     "nome": "Alexander Batista",
     "atuacao": "AGEMAN",
-    "abertas": 0,
+    "abertas": 1,
     "atrasadas": 0,
     "fechadas": 0,
     "no_prazo": 0
