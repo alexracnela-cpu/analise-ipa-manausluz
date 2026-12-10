@@ -1,0 +1,262 @@
+{
+ "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
+ "atualizado_em": "10/12/2026 16h04",
+ "periodo": "01/12 a 10/12/2026",
+ "mes": "12/2026",
+ "os_fechadas": 1454,
+ "no_prazo": 1404,
+ "fora_do_prazo": 50,
+ "ipa": 96.56,
+ "nota": "1,0",
+ "ipa_anterior": 96.43,
+ "atualizado_anterior": "09/12/2026 23h03",
+ "doc": "https://claude.ai/code/artifact/7456a4e2-628b-4eff-b59f-681bb4a9cf3d",
+ "dias": [
+  {
+   "dia": "01",
+   "os": 172,
+   "atrasos": 11
+  },
+  {
+   "dia": "02",
+   "os": 192,
+   "atrasos": 10
+  },
+  {
+   "dia": "03",
+   "os": 180,
+   "atrasos": 5
+  },
+  {
+   "dia": "04",
+   "os": 186,
+   "atrasos": 6
+  },
+  {
+   "dia": "05",
+   "os": 131,
+   "atrasos": 7
+  },
+  {
+   "dia": "06",
+   "os": 74,
+   "atrasos": 3
+  },
+  {
+   "dia": "07",
+   "os": 85,
+   "atrasos": 0
+  },
+  {
+   "dia": "08",
+   "os": 126,
+   "atrasos": 1
+  },
+  {
+   "dia": "09",
+   "os": 173,
+   "atrasos": 4
+  },
+  {
+   "dia": "10",
+   "os": 135,
+   "atrasos": 3
+  }
+ ],
+ "auto": true,
+ "extra": {
+  "ritmo": 5.2,
+  "fila_demais": 8.0,
+  "sem_exec": 25.9,
+  "equipes": {
+   "ADA AMORIM": [
+    2,
+    0
+   ],
+   "BRUNO PIMENTEL DE LIMA": [
+    15,
+    0
+   ],
+   "Equipe apoio 5": [
+    34,
+    3
+   ],
+   "JOÃO PEDRO": [
+    8,
+    1
+   ],
+   "OBRAS LEVES - 01 - MOT. MATHEUS": [
+    4,
+    0
+   ],
+   "OBRAS LEVES - 02 - MOT. EMERSON": [
+    23,
+    0
+   ],
+   "OBRAS LEVES - 03 - MOT. LEANDRO": [
+    36,
+    0
+   ],
+   "OBRAS LEVES - 05 - MOT. EDUARDO": [
+    23,
+    0
+   ],
+   "TURNO 1-1": [
+    18,
+    0
+   ],
+   "TURNO 1-2": [
+    71,
+    3
+   ],
+   "TURNO 1-3": [
+    122,
+    9
+   ],
+   "TURNO 1-4": [
+    93,
+    10
+   ],
+   "TURNO 2-1": [
+    67,
+    8
+   ],
+   "TURNO 2-2": [
+    128,
+    5
+   ],
+   "TURNO 2-3": [
+    89,
+    1
+   ],
+   "TURNO 2-4": [
+    101,
+    0
+   ],
+   "TURNO 3-1": [
+    146,
+    1
+   ],
+   "TURNO 3-2": [
+    116,
+    0
+   ],
+   "TURNO 3-4": [
+    125,
+    3
+   ],
+   "TURNO 3-5": [
+    78,
+    6
+   ],
+   "TURNO 3-6": [
+    155,
+    0
+   ]
+  },
+  "abertas": 76,
+  "vencidas": 4,
+  "venc_esp": 2,
+  "sem_equipe": 10,
+  "venc_sem_equipe": 3,
+  "esp": [
+   94.87,
+   96.82
+  ],
+  "erros": 26.1
+ },
+ "especiais": {
+  "atualizado": "2026-12-10T16:04:00-04:00",
+  "abertas": [
+   {
+    "os": "509505",
+    "quem": "André Ricardo Marinho Morais",
+    "atuacao": "AGEMAN",
+    "local": "CICLOVIA DESEMBARGADOR JOAO MACHADO, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-09T19:26:00-04:00",
+    "venc": "2026-12-11T19:26:00-04:00",
+    "esp": false,
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
+   },
+   {
+    "os": "509548",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "PARADA DA AVENIDA NOEL NUTELS, CIDADE NOVA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-09T22:28:00-04:00",
+    "venc": "2026-12-11T22:28:00-04:00",
+    "esp": false,
+    "equipe": "TURNO 2-3",
+    "status": "Andamento"
+   },
+   {
+    "os": "509591",
+    "quem": "André Ricardo Marinho Morais",
+    "atuacao": "AGEMAN",
+    "local": "RUA DOUTOR THOMAS, NOSSA SENHORA DAS GRACAS",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-10T08:11:00-04:00",
+    "venc": "2026-12-12T08:11:00-04:00",
+    "esp": false,
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
+   }
+  ],
+  "pessoas": [
+   {
+    "nome": "Igor Almeida",
+    "atuacao": "UGPM Energia",
+    "abertas": 0,
+    "atrasadas": 0,
+    "fechadas": 2,
+    "no_prazo": 1
+   },
+   {
+    "nome": "Sidney",
+    "atuacao": "UGPM Energia",
+    "abertas": 0,
+    "atrasadas": 0,
+    "fechadas": 3,
+    "no_prazo": 1
+   },
+   {
+    "nome": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "abertas": 1,
+    "atrasadas": 0,
+    "fechadas": 12,
+    "no_prazo": 11
+   },
+   {
+    "nome": "Everaldo Santarém Leal",
+    "atuacao": "AGEMAN",
+    "abertas": 0,
+    "atrasadas": 0,
+    "fechadas": 3,
+    "no_prazo": 3
+   },
+   {
+    "nome": "André Ricardo Marinho Morais",
+    "atuacao": "AGEMAN",
+    "abertas": 2,
+    "atrasadas": 0,
+    "fechadas": 0,
+    "no_prazo": 0
+   },
+   {
+    "nome": "Alexander Batista",
+    "atuacao": "AGEMAN",
+    "abertas": 0,
+    "atrasadas": 0,
+    "fechadas": 1,
+    "no_prazo": 1
+   }
+  ],
+  "fechadas": 21,
+  "no_prazo": 17,
+  "tem_abertas": true
+ }
+}
