@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "09/12/2026 22h03",
+ "atualizado_em": "09/12/2026 23h03",
  "periodo": "01/12 a 09/12/2026",
  "mes": "12/2026",
  "os_fechadas": 1316,
@@ -60,7 +60,7 @@
  ],
  "auto": true,
  "extra": {
-  "ritmo": 5.3,
+  "ritmo": 5.2,
   "fila_demais": 8.0,
   "sem_exec": 25.3,
   "equipes": {
@@ -149,11 +149,11 @@
     0
    ]
   },
-  "abertas": 133,
+  "abertas": 135,
   "vencidas": 7,
   "venc_esp": 2,
-  "sem_equipe": 124,
-  "venc_sem_equipe": 6,
+  "sem_equipe": 26,
+  "venc_sem_equipe": 7,
   "esp": [
    94.32,
    96.75
@@ -25971,7 +25971,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-09T22:03:00-04:00",
+  "atualizado": "2026-12-09T23:03:00-04:00",
   "abertas": [
    {
     "os": "509458",
@@ -25994,8 +25994,8 @@
     "ab": "2026-12-09T21:55:00-04:00",
     "venc": "2026-12-10T21:55:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-6",
+    "status": "Andamento"
    },
    {
     "os": "509545",
@@ -26006,8 +26006,20 @@
     "ab": "2026-12-09T21:58:00-04:00",
     "venc": "2026-12-10T21:58:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-6",
+    "status": "Andamento"
+   },
+   {
+    "os": "509547",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA NOEL NUTELS, CIDADE NOVA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-09T22:27:00-04:00",
+    "venc": "2026-12-10T22:27:00-04:00",
+    "esp": true,
+    "equipe": "TURNO 3-6",
+    "status": "Andamento"
    },
    {
     "os": "509505",
@@ -26017,6 +26029,18 @@
     "servico": "Lâmpada apagada",
     "ab": "2026-12-09T19:26:00-04:00",
     "venc": "2026-12-11T19:26:00-04:00",
+    "esp": false,
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
+   },
+   {
+    "os": "509548",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "PARADA DA AVENIDA NOEL NUTELS, CIDADE NOVA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-09T22:28:00-04:00",
+    "venc": "2026-12-11T22:28:00-04:00",
     "esp": false,
     "equipe": "",
     "status": "Aberta"
@@ -26042,7 +26066,7 @@
    {
     "nome": "Igo Colares",
     "atuacao": "UGPM Energia",
-    "abertas": 2,
+    "abertas": 4,
     "atrasadas": 0,
     "fechadas": 8,
     "no_prazo": 7
