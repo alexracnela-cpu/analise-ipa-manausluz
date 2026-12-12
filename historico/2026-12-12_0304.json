@@ -1,12 +1,12 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "12/12/2026 02h03",
+ "atualizado_em": "12/12/2026 03h04",
  "periodo": "01/12 a 12/12/2026",
  "mes": "12/2026",
- "os_fechadas": 1634,
- "no_prazo": 1584,
+ "os_fechadas": 1640,
+ "no_prazo": 1590,
  "fora_do_prazo": 50,
- "ipa": 96.94,
+ "ipa": 96.95,
  "nota": "1,0",
  "ipa_anterior": 96.91,
  "atualizado_anterior": "11/12/2026 23h03",
@@ -69,7 +69,7 @@
   },
   {
    "dia": "12",
-   "os": 11,
+   "os": 17,
    "atrasos": 0
   }
  ],
@@ -77,7 +77,7 @@
  "extra": {
   "ritmo": 3.2,
   "fila_demais": 8.0,
-  "sem_exec": 26.1,
+  "sem_exec": 26.0,
   "equipes": {
    "ADA AMORIM": [
     3,
@@ -160,20 +160,20 @@
     6
    ],
    "TURNO 3-6": [
-    166,
+    172,
     0
    ]
   },
-  "abertas": 135,
+  "abertas": 130,
   "vencidas": 4,
   "venc_esp": 2,
-  "sem_equipe": 39,
+  "sem_equipe": 40,
   "venc_sem_equipe": 1,
   "esp": [
    95.33,
-   97.18
+   97.19
   ],
-  "erros": 25.1,
+  "erros": 25.0,
   "reinc_pontos": 2164,
   "reinc_os": 5221,
   "reinc_3mais": 570,
@@ -26154,7 +26154,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-12T02:03:00-04:00",
+  "atualizado": "2026-12-12T03:04:00-04:00",
   "abertas": [
    {
     "os": "509591",
@@ -26203,6 +26203,18 @@
     "esp": true,
     "equipe": "TURNO 3-5",
     "status": "Andamento"
+   },
+   {
+    "os": "509948",
+    "quem": "Igor Almeida",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA DESEMBARGADOR JOAO MACHADO, FLORES",
+    "servico": "Div. Lâmpadas apagadas em sequência_x000D_",
+    "ab": "2026-12-12T02:48:00-04:00",
+    "venc": "2026-12-13T02:48:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
    },
    {
     "os": "509911",
@@ -26329,7 +26341,7 @@
    {
     "nome": "Igor Almeida",
     "atuacao": "UGPM Energia",
-    "abertas": 2,
+    "abertas": 3,
     "atrasadas": 0,
     "fechadas": 3,
     "no_prazo": 2
