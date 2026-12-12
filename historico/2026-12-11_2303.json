@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "11/12/2026 22h03",
+ "atualizado_em": "11/12/2026 23h03",
  "periodo": "01/12 a 11/12/2026",
  "mes": "12/2026",
  "os_fechadas": 1620,
@@ -159,10 +159,10 @@
     0
    ]
   },
-  "abertas": 144,
+  "abertas": 146,
   "vencidas": 4,
   "venc_esp": 2,
-  "sem_equipe": 137,
+  "sem_equipe": 35,
   "venc_sem_equipe": 1,
   "esp": [
    95.28,
@@ -26137,7 +26137,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-11T22:03:00-04:00",
+  "atualizado": "2026-12-11T23:03:00-04:00",
   "abertas": [
    {
     "os": "509591",
@@ -26160,8 +26160,8 @@
     "ab": "2026-12-11T19:37:00-04:00",
     "venc": "2026-12-12T19:37:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "509917",
@@ -26172,8 +26172,8 @@
     "ab": "2026-12-11T19:38:00-04:00",
     "venc": "2026-12-12T19:38:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "509918",
@@ -26184,8 +26184,8 @@
     "ab": "2026-12-11T19:39:00-04:00",
     "venc": "2026-12-12T19:39:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-6",
+    "status": "Andamento"
    },
    {
     "os": "509924",
@@ -26196,8 +26196,8 @@
     "ab": "2026-12-11T19:59:00-04:00",
     "venc": "2026-12-12T19:59:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "509911",
@@ -26232,8 +26232,8 @@
     "ab": "2026-12-11T19:32:00-04:00",
     "venc": "2026-12-13T19:32:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-6",
+    "status": "Andamento"
    },
    {
     "os": "509920",
@@ -26268,8 +26268,8 @@
     "ab": "2026-12-11T20:11:00-04:00",
     "venc": "2026-12-13T20:11:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "509928",
@@ -26280,8 +26280,8 @@
     "ab": "2026-12-11T20:36:00-04:00",
     "venc": "2026-12-13T20:36:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "509939",
@@ -26328,8 +26328,8 @@
     "ab": "2026-12-11T21:56:00-04:00",
     "venc": "2026-12-13T21:56:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    }
   ],
   "pessoas": [
