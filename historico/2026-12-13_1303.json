@@ -1,12 +1,12 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "13/12/2026 12h03",
+ "atualizado_em": "13/12/2026 13h03",
  "periodo": "01/12 a 13/12/2026",
  "mes": "12/2026",
- "os_fechadas": 1794,
- "no_prazo": 1741,
+ "os_fechadas": 1800,
+ "no_prazo": 1747,
  "fora_do_prazo": 53,
- "ipa": 97.05,
+ "ipa": 97.06,
  "nota": "1,0",
  "ipa_anterior": 97.17,
  "atualizado_anterior": "12/12/2026 23h03",
@@ -74,14 +74,14 @@
   },
   {
    "dia": "13",
-   "os": 27,
+   "os": 33,
    "atrasos": 3
   }
  ],
  "auto": true,
  "extra": {
   "ritmo": 2.8,
-  "fila_demais": 8.8,
+  "fila_demais": 8.9,
   "sem_exec": 27.0,
   "equipes": {
    "ADA AMORIM": [
@@ -121,7 +121,7 @@
     0
    ],
    "TURNO 1-2": [
-    85,
+    91,
     3
    ],
    "TURNO 1-3": [
@@ -169,16 +169,16 @@
     0
    ]
   },
-  "abertas": 88,
-  "vencidas": 11,
+  "abertas": 83,
+  "vencidas": 7,
   "venc_esp": 1,
-  "sem_equipe": 82,
+  "sem_equipe": 83,
   "venc_sem_equipe": 7,
   "esp": [
-   94.42,
-   97.44
+   94.44,
+   97.45
   ],
-  "erros": 24.2,
+  "erros": 24.4,
   "reinc_pontos": 2162,
   "reinc_os": 5219,
   "reinc_3mais": 567,
@@ -5817,18 +5817,6 @@
     "Equipe apoio 5, TURNO 3-2"
    ],
    [
-    -3.07936,
-    -60.06382,
-    2,
-    0,
-    0,
-    1,
-    "223140",
-    "TRAVESSA ESMERLINDA QUEIROZ",
-    "07/12, 13/12",
-    "TURNO 2-2, TURNO 3-2"
-   ],
-   [
     -3.06859,
     -60.05806,
     2,
@@ -5841,18 +5829,6 @@
     "TURNO 2-1, TURNO 3-2"
    ],
    [
-    -3.09186,
-    -59.97875,
-    2,
-    0,
-    0,
-    1,
-    "307720",
-    "RUA SANTO ANTONIO",
-    "02/12, 13/12",
-    "TURNO 3-4, TURNO 3-1"
-   ],
-   [
     -2.9689,
     -60.07754,
     2,
@@ -5863,6 +5839,30 @@
     "RUA ESUS",
     "12/12, 13/12",
     "TURNO 2-1, TURNO 3-2"
+   ],
+   [
+    -3.09186,
+    -59.97875,
+    2,
+    0,
+    0,
+    1,
+    "307720",
+    "RUA SANTO ANTONIO",
+    "02/12, 13/12",
+    "TURNO 3-4, TURNO 1-2"
+   ],
+   [
+    -3.07936,
+    -60.06382,
+    2,
+    0,
+    0,
+    1,
+    "223140",
+    "TRAVESSA ESMERLINDA QUEIROZ",
+    "07/12, 13/12",
+    "TURNO 2-2, TURNO 1-2"
    ],
    [
     -3.08515,
@@ -26135,7 +26135,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-13T12:03:00-04:00",
+  "atualizado": "2026-12-13T13:03:00-04:00",
   "abertas": [
    {
     "os": "510176",
