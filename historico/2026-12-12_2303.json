@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "12/12/2026 22h03",
+ "atualizado_em": "12/12/2026 23h03",
  "periodo": "01/12 a 12/12/2026",
  "mes": "12/2026",
  "os_fechadas": 1766,
@@ -164,11 +164,11 @@
     0
    ]
   },
-  "abertas": 81,
+  "abertas": 84,
   "vencidas": 7,
   "venc_esp": 2,
-  "sem_equipe": 74,
-  "venc_sem_equipe": 7,
+  "sem_equipe": 61,
+  "venc_sem_equipe": 6,
   "esp": [
    95.63,
    97.4
@@ -26226,7 +26226,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-12T22:03:00-04:00",
+  "atualizado": "2026-12-12T23:03:00-04:00",
   "abertas": [
    {
     "os": "509948",
@@ -26248,6 +26248,18 @@
     "servico": "Lâmpada apagada",
     "ab": "2026-12-12T19:45:00-04:00",
     "venc": "2026-12-14T19:45:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "510191",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "RUA LOURO TACHI, MONTE DAS OLIVEIRAS",
+    "servico": "Lâmpada oscilando",
+    "ab": "2026-12-12T23:02:00-04:00",
+    "venc": "2026-12-14T23:02:00-04:00",
     "esp": false,
     "equipe": "",
     "status": "Aberta"
@@ -26273,7 +26285,7 @@
    {
     "nome": "Igo Colares",
     "atuacao": "UGPM Energia",
-    "abertas": 0,
+    "abertas": 1,
     "atrasadas": 0,
     "fechadas": 23,
     "no_prazo": 22
