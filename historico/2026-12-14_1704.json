@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "14/12/2026 16h04",
+ "atualizado_em": "14/12/2026 17h04",
  "periodo": "01/12 a 14/12/2026",
  "mes": "12/2026",
  "os_fechadas": 1941,
@@ -174,10 +174,10 @@
     0
    ]
   },
-  "abertas": 109,
+  "abertas": 116,
   "vencidas": 8,
   "venc_esp": 1,
-  "sem_equipe": 24,
+  "sem_equipe": 31,
   "venc_sem_equipe": 1,
   "esp": [
    94.44,
@@ -12884,7 +12884,7 @@
     0,
     0,
     1,
-    "236101",
+    "208258",
     "TRAVESSA DA BENCAO",
     "20/11, 03/12",
     "TURNO 3-6, BRUNO PIMENTEL DE LIMA"
@@ -25984,7 +25984,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-14T16:04:00-04:00",
+  "atualizado": "2026-12-14T17:04:00-04:00",
   "abertas": [
    {
     "os": "510405",
