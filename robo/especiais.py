@@ -20,6 +20,7 @@ ESPECIAIS = [
     ("Everaldo Santarém Leal", "AGEMAN", ["EVERALDO", "SANTAREM"]),
     ("André Ricardo Marinho Morais", "AGEMAN", ["ANDRE", "RICARDO", "MORAIS"]),
     ("Alexander Batista", "AGEMAN", ["ALEXANDER", "BATISTA"]),
+    ("Antonio Amaranto", "AGEMAN", ["ANTONIO", "AMARANTO"]),
 ]
 
 
