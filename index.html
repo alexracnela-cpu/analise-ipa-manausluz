@@ -382,6 +382,58 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 @media (max-width:820px){.esp-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.esp-pes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.esp-kpis,.esp-pes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){#conteudo .secao-esp h2::before{animation:none}}
+/* ===== produção por equipe: filtros por turno e por equipe ===== */
+.secao-prod h2{border-top:0!important}
+.secao-prod{margin-top:28px}
+.prod{margin:12px 0 6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:0 4px 14px var(--sombra)}
+.prod-barra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.prod-barra button{border:1px solid var(--line);background:var(--aba);color:var(--text);font:600 13px Inter,system-ui,sans-serif;padding:6px 12px;border-radius:999px;cursor:pointer;text-align:left;line-height:1.25}
+.prod-barra button small{display:block;font-weight:500;font-size:11px;color:var(--muted)}
+.prod-barra button:hover{border-color:var(--accent)}
+.prod-barra button.ativo{background:var(--accent);border-color:var(--accent);color:#fff}
+.prod-barra button.ativo small{color:rgba(255,255,255,.85)}
+.prod-barra select{border:1px solid var(--line);background:var(--card);color:var(--text);font:600 13px Inter,system-ui,sans-serif;padding:7px 12px;border-radius:999px}
+.prod-sup{font-size:13.5px;color:var(--muted);margin:-4px 2px 12px}.prod-sup b{color:var(--text)}
+.prod-kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.prod-k{border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:10px;padding:10px 12px;background:var(--card)}
+.prod-k .l{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+.prod-k .v{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--navy);line-height:1.25}
+.prod-k .s{font-size:12px;color:var(--muted)}
+.prod-k.ok{border-top-color:var(--ok)}.prod-k.ok .v{color:var(--ok)}
+.prod-k.bad{border-top-color:var(--bad)}.prod-k.bad .v{color:var(--bad)}
+.prod-k .v.n0{color:var(--ok)}.prod-k .v.n1{color:var(--accent)}.prod-k .v.n2{color:var(--warn)}.prod-k .v.n3{color:var(--bad)}
+.prod-graf{border:1px solid var(--line);border-radius:10px;padding:8px 6px 2px;margin-bottom:12px}
+.prod-graf svg{display:block;width:100%;height:auto}
+.prod .tbl{margin:0;border:1px solid var(--line);border-radius:10px;max-height:520px;overflow:auto}
+.prod table{min-width:980px}
+#conteudo .prod thead th{position:sticky;top:0;z-index:1;white-space:nowrap;cursor:pointer;user-select:none}
+.prod thead th.ord::after{content:" ▼";font-size:10px}.prod thead th.ord.asc::after{content:" ▲"}
+.prod td{white-space:nowrap}.prod td.r,.prod th.r{text-align:right}
+.prod tbody tr{cursor:pointer}
+.prod tbody tr.sel td{background:#ffe9a8;color:#14213d}
+:root[data-tema="escuro"] .prod tbody tr.sel td{background:#6b5410;color:#fff}
+.prod td small{display:block;color:var(--muted);font-size:11.5px}
+.prod tfoot td{font-weight:700;border-top:2px solid var(--line);background:var(--zebra)}
+.prod .bar{display:inline-block;height:8px;border-radius:4px;background:var(--accent);vertical-align:middle;margin-right:6px;opacity:.8}
+.prod .ipa.n0{color:var(--ok);font-weight:700}.prod .ipa.n1{color:var(--accent);font-weight:700}.prod .ipa.n2{color:var(--warn);font-weight:700}.prod .ipa.n3{color:var(--bad);font-weight:700}
+.prod-rot{font:700 12px Inter,system-ui,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-right:2px}
+.prod-de{font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+.prod-de select{border:1px solid var(--line);background:var(--card);color:var(--text);font:600 13px Inter,system-ui,sans-serif;padding:6px 8px;border-radius:999px}
+.prod-barra select[data-eq]{margin-left:auto;min-width:220px}
+.prod-cmp{border:1px solid var(--accent);border-radius:10px;padding:10px 12px;margin-bottom:12px;background:color-mix(in srgb,var(--accent) 4%,var(--card))}
+.prod-cmp svg{display:block;width:100%;height:auto;margin-top:8px}
+.prod-cmp-cab{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.prod-cmp-cab b{color:var(--navy);margin-right:6px}
+.prod-met{display:flex;flex-wrap:wrap;gap:6px}
+.prod-cmp button,.prod-dica button{border:1px solid var(--line);background:var(--aba);color:var(--text);font:600 12px Inter,system-ui,sans-serif;padding:5px 10px;border-radius:999px;cursor:pointer}
+.prod-met button.ativo{background:var(--accent);border-color:var(--accent);color:#fff}
+.prod-limpa{margin-left:auto}
+.prod-dica{font-size:13px;color:var(--muted);margin:0 2px 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.prod td.ck,.prod th.ck{width:30px;padding-right:0;cursor:pointer}.prod td.ck input{cursor:pointer;accent-color:var(--accent)}
+.prod tbody tr.apaga td{opacity:.45}
+.prod-rod{font-size:13px;color:var(--muted);margin:10px 2px 0}
+@media (max-width:900px){.prod-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.prod-barra select[data-eq]{margin-left:0;width:100%}}
+@media (max-width:520px){.prod-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -730,6 +782,7 @@ async function abrir(id){
       }
     });
     montarEspeciais(c, d);
+    montarProducao(c, d);
     montarReinc(c, d);
     document.getElementById('rodape').innerHTML = `Fonte: GisWorks (Manaus Luz) · análise completa e histórico no <a href="${d.doc}" target="_blank" rel="noopener">doc do IPA</a>`;
     if(location.hash.slice(1)!==id) history.replaceState(null,'', id===INDICE[0].id ? location.pathname : '#'+id);
@@ -815,6 +868,205 @@ function montarEspeciais(c, d){
     box.querySelectorAll('.esp-p').forEach(x => x.classList.toggle('ativo', pes != null && +x.dataset.p === pes)); desenha();
   });
   desenha();
+}
+
+// ===== produção por equipe: filtros por turno (com supervisor), período e equipe; comparação de equipes =====
+const CORES_CMP = ['#1d5fc2', '#e07b00', '#1e8a4c', '#8e44ad', '#c23b31', '#0f9a95', '#b8860b', '#5b6780'];
+function montarProducao(c, d){
+  const h = [...c.querySelectorAll('h2')].find(x => /produ[cç][aã]o por equipe/i.test(x.textContent));
+  if (!h) return;
+  const sec = document.createElement('section'); sec.className = 'secao-prod';
+  h.before(sec);
+  let n = h; while (n && !(n !== h && n.tagName === 'H2')) { const prox = n.nextElementSibling; sec.appendChild(n); n = prox; }
+  const P = d.producao;
+  if (!P || !P.equipes || !P.equipes.length) return;
+  sec.querySelectorAll('.tbl').forEach(t => t.remove());   // a tabela-resumo em texto dá lugar ao quadro
+  const G = P.grupos || [], E = P.equipes, DIAS = P.dias || [], ND = DIAS.length;
+  const mes = (d.mes || '').split('/')[0];
+  const rotG = g => g.startsWith('Turno ') ? g.replace('Turno ', '') + 'º turno' : g === 'Apoio' ? 'Equipes de apoio' : g === 'Obras' ? 'Equipes de obra' : g;
+  const supG = g => (G.find(x => x.nome === g) || {}).supervisor || '';
+  const optDia = i => `<option value="${i}">${DIAS[i]}/${mes}</option>`;
+  const box = document.createElement('div'); box.className = 'prod';
+  box.innerHTML = `
+    <div class="prod-barra turnos">
+      <button type="button" data-g="" class="ativo">Todos<small>${fmt(E.length)} equipes</small></button>
+      ${G.map(g => `<button type="button" data-g="${escE(g.nome)}">${escE(rotG(g.nome))}<small>${g.supervisor ? 'Sup. ' + escE(g.supervisor) : fmt(E.filter(e => e.grupo === g.nome).length) + ' equipes'}</small></button>`).join('')}
+    </div>
+    <div class="prod-barra periodo">
+      <span class="prod-rot">Período</span>
+      <button type="button" data-p="mes" class="ativo">Mês todo</button>
+      <button type="button" data-p="7">Últimos 7 dias</button>
+      <button type="button" data-p="ontem">Ontem</button>
+      <button type="button" data-p="hoje">Hoje</button>
+      <label class="prod-de">de <select data-de>${DIAS.map((_, i) => optDia(i)).join('')}</select></label>
+      <label class="prod-de">até <select data-ate>${DIAS.map((_, i) => optDia(i)).join('')}</select></label>
+      <select data-eq aria-label="Equipe"></select>
+    </div>
+    <p class="prod-sup"></p>
+    <div class="prod-kpis"></div>
+    <div class="prod-graf"></div>
+    <div class="prod-cmp" hidden>
+      <div class="prod-cmp-cab"><b>Comparação das equipes marcadas</b>
+        <span class="prod-met">${[['os', 'OS fechadas'], ['media', 'OS por dia'], ['ipa', 'IPA'], ['fora', 'Fora do prazo'], ['exec', 'Executadas'], ['incl', 'Materiais incluídos']].map(([k, t], i) => `<button type="button" data-m="${k}"${i ? '' : ' class="ativo"'}>${t}</button>`).join('')}</span>
+        <button type="button" class="prod-limpa">Limpar seleção</button></div>
+      <div class="prod-cmp-barras"></div>
+      <div class="prod-cmp-linhas"></div>
+    </div>
+    <div class="prod-dica">Marque duas ou mais equipes na tabela para comparar. <button type="button" class="prod-todas">Marcar todas da lista</button></div>
+    <div class="tbl"><table><thead><tr>
+      <th class="ck"></th><th data-k="nome">Equipe</th><th data-k="ativos" class="r">Dias ativos</th><th data-k="os" class="r">OS fechadas</th><th data-k="media" class="r">OS por dia</th>
+      <th data-k="prazo" class="r">No prazo</th><th data-k="fora" class="r">Fora</th><th data-k="ipa" class="r">IPA</th>
+      <th data-k="exec" class="r">Executadas</th><th data-k="nexe" class="r">Não exec.</th>
+      <th data-k="incl" class="r">Mat. incluído</th><th data-k="ret" class="r">Mat. retirado</th><th data-k="lum" class="r">Luminárias</th><th data-k="rele" class="r">Relés</th>
+    </tr></thead><tbody></tbody><tfoot></tfoot></table></div>
+    <p class="prod-rod">Mesma base do IPA (sem origem Obra e sem inspeções), pela data de fechamento. O IPA é atribuído à equipe que fechou a OS.
+      Materiais em unidades (cabos e fitas, em metro, ficam fora), das OS fechadas pela equipe no período. OS por dia = média nos dias em que a equipe fechou OS.
+      Clique numa linha para marcar a equipe; clique no título da coluna para ordenar.</p>`;
+  const marca = [...sec.childNodes].find(x => x.nodeType === 8 && /PRODUCAO/.test(x.textContent));
+  if (marca) marca.replaceWith(box); else sec.appendChild(box);
+
+  let grupo = '', equipe = '', ordem = 'os', asc = false, i0 = 0, i1 = ND - 1, metrica = 'os';
+  const marcadas = new Set();
+  const $p = q => box.querySelector(q);
+  const selEq = $p('[data-eq]'), selDe = $p('[data-de]'), selAte = $p('[data-ate]'), corpo = $p('tbody'), pe = $p('tfoot');
+  selDe.value = i0; selAte.value = i1;
+  // soma os dias do período: [OS, fora, executadas, incluído, retirado, luminárias, relés]
+  function agr(e){
+    const t = {nome: e.nome, grupo: e.grupo, os: 0, fora: 0, exec: 0, incl: 0, ret: 0, lum: 0, rele: 0, ativos: 0};
+    for (let i = i0; i <= i1; i++) { const x = e.dias[i] || []; t.os += x[0] || 0; t.fora += x[1] || 0; t.exec += x[2] || 0; t.incl += x[3] || 0; t.ret += x[4] || 0; t.lum += x[5] || 0; t.rele += x[6] || 0; if (x[0]) t.ativos++; }
+    t.prazo = t.os - t.fora; t.nexe = t.os - t.exec; t.ipa = t.os ? 100 * t.prazo / t.os : null; t.media = t.ativos ? t.os / t.ativos : 0;
+    return t;
+  }
+  const soma = (L, k) => L.reduce((t, e) => t + (e[k] || 0), 0);
+  const perTxt = () => i0 === i1 ? `${DIAS[i0]}/${mes}` : `${DIAS[i0]}/${mes} a ${DIAS[i1]}/${mes}`;
+  function opcoes(){
+    const L = E.filter(e => !grupo || e.grupo === grupo).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+    if (equipe && !L.some(e => e.nome === equipe)) equipe = '';
+    selEq.innerHTML = `<option value="">Todas as equipes${grupo ? ' do ' + escE(rotG(grupo)) : ''}</option>` +
+      L.map(e => `<option value="${escE(e.nome)}"${e.nome === equipe ? ' selected' : ''}>${escE(e.nome)}</option>`).join('');
+  }
+  function kpis(L){
+    const os = soma(L, 'os'), pz = soma(L, 'prazo'), fo = soma(L, 'fora'), ex = soma(L, 'exec'), at = soma(L, 'ativos');
+    const ipa = os ? 100 * pz / os : null;
+    $p('.prod-kpis').innerHTML = `
+      <div class="prod-k"><div class="l">OS fechadas</div><div class="v">${fmt(os)}</div><div class="s">${L.length === 1 ? fmt(at) + ' dias ativos' : fmt(L.length) + ' equipes'}</div></div>
+      <div class="prod-k"><div class="l">IPA</div><div class="v ${ipa == null ? '' : 'n' + faixa(ipa)}">${ipa == null ? '—' : fmt(ipa, 2) + '%'}</div><div class="s">${fmt(pz)} no prazo</div></div>
+      <div class="prod-k bad"><div class="l">Fora do prazo</div><div class="v">${fmt(fo)}</div><div class="s">${fmt(os ? 100 * fo / os : 0, 1)}% das OS</div></div>
+      <div class="prod-k ok"><div class="l">Executadas</div><div class="v">${fmt(ex)}</div><div class="s">${fmt(os - ex)} sem execução</div></div>
+      <div class="prod-k"><div class="l">OS por equipe-dia</div><div class="v">${at ? fmt(os / at, 1) : '—'}</div><div class="s">média nos dias com fechamento</div></div>
+      <div class="prod-k"><div class="l">Materiais (un)</div><div class="v">${fmt(soma(L, 'incl'))}</div><div class="s">incluídos · ${fmt(soma(L, 'ret'))} retirados</div></div>`;
+  }
+  const escala = max => { const p10 = Math.pow(10, Math.floor(Math.log10(Math.max(max, 1)))), r = max / p10; const passo = p10 * (r > 5 ? 2 : r > 2 ? 1 : 0.5); return [Math.max(passo, 1), Math.ceil(max / Math.max(passo, 1)) * Math.max(passo, 1) || 1]; };
+  function graf(Lb, titulo){
+    const v = []; for (let i = i0; i <= i1; i++) v.push(Lb.reduce((t, e) => { const x = e.dias[i] || []; return [t[0] + (x[0] || 0), t[1] + (x[1] || 0)]; }, [0, 0]));
+    const W = 760, H = 230, Lm = 36, T = 34, h = 150, w = 700, nb = v.length, band = w / nb, bw = Math.min(band * 0.62, 60);
+    const [passo, topo] = escala(Math.max(1, ...v.map(x => x[0]))), y = q => T + h - q / topo * h;
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="OS fechadas por dia" font-family="Inter,sans-serif" font-size="11">`;
+    s += `<text x="${Lm}" y="18" font-size="14" font-weight="600" fill="${css('--text')}">OS fechadas por dia · ${escE(titulo)}</text>`;
+    s += `<rect x="${W - 210}" y="9" width="10" height="10" rx="2" fill="${css('--accent')}"/><text x="${W - 196}" y="18" fill="${css('--muted')}">No prazo</text>`;
+    s += `<rect x="${W - 130}" y="9" width="10" height="10" rx="2" fill="${css('--bad')}"/><text x="${W - 116}" y="18" fill="${css('--muted')}">Fora do prazo</text>`;
+    for (let q = 0; q <= topo; q += passo) s += `<line x1="${Lm}" x2="${Lm + w}" y1="${y(q)}" y2="${y(q)}" stroke="${css('--line')}"/><text x="${Lm - 6}" y="${y(q) + 4}" text-anchor="end" font-size="10" fill="${css('--muted')}">${fmt(q)}</text>`;
+    v.forEach(([os, fo], k) => {
+      const i = i0 + k, x = Lm + k * band + (band - bw) / 2;
+      if (os) {
+        s += `<rect x="${x}" y="${y(os - fo)}" width="${bw}" height="${T + h - y(os - fo)}" rx="2" fill="${css('--accent')}"><title>${DIAS[i]}/${mes}: ${fmt(os)} OS, ${fmt(fo)} fora do prazo</title></rect>`;
+        if (fo) s += `<rect x="${x}" y="${y(os)}" width="${bw}" height="${y(os - fo) - y(os)}" rx="2" fill="${css('--bad')}"><title>${DIAS[i]}/${mes}: ${fmt(fo)} fora do prazo</title></rect>`;
+        s += `<text x="${x + bw / 2}" y="${y(os) - 4}" text-anchor="middle" font-size="9.5" fill="${css('--text')}">${fmt(os)}</text>`;
+      }
+      s += `<text x="${x + bw / 2}" y="${T + h + 15}" text-anchor="middle" fill="${css('--muted')}">${DIAS[i]}</text>`;
+    });
+    s += `<line x1="${Lm}" x2="${Lm + w}" y1="${T + h}" y2="${T + h}" stroke="${css('--muted')}"/></svg>`;
+    $p('.prod-graf').innerHTML = s;
+  }
+  function comparar(){
+    const C = E.filter(e => marcadas.has(e.nome));
+    $p('.prod-cmp').hidden = C.length < 2;
+    $p('.prod-dica').hidden = C.length >= 2;
+    if (C.length < 2) return;
+    const cor = {}; C.forEach((e, k) => cor[e.nome] = CORES_CMP[k % CORES_CMP.length]);
+    const A = C.map(agr), nomeM = $p(`.prod-met [data-m="${metrica}"]`).textContent;
+    const val = t => metrica === 'ipa' ? t.ipa : t[metrica];
+    const txt = t => val(t) == null ? '—' : metrica === 'ipa' ? fmt(val(t), 2) + '%' : metrica === 'media' ? fmt(val(t), 1) : fmt(val(t));
+    const L = [...A].sort((a, b) => (val(b) ?? -1) - (val(a) ?? -1));
+    // barras horizontais da métrica escolhida
+    const W = 760, rot = 210, w = 470, lh = 26, T = 30, H = T + L.length * lh + 14;
+    const max = metrica === 'ipa' ? 100 : Math.max(1, ...L.map(t => val(t) || 0)), min = metrica === 'ipa' ? Math.min(80, ...L.map(t => t.ipa ?? 100)) : 0;
+    const xw = v => (Math.max(v, min) - min) / (max - min || 1) * w;
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Comparação de equipes" font-family="Inter,sans-serif" font-size="12">`;
+    s += `<text x="0" y="16" font-size="13.5" font-weight="600" fill="${css('--text')}">${escE(nomeM)} · ${perTxt()}${metrica === 'ipa' ? ` <tspan font-weight="400" fill="${css('--muted')}" font-size="11">(eixo a partir de ${fmt(min)}%)</tspan>` : ''}</text>`;
+    if (metrica === 'ipa') [95, 90, 85].filter(v => v > min).forEach(v => s += `<line x1="${rot + xw(v)}" x2="${rot + xw(v)}" y1="${T - 4}" y2="${H - 10}" stroke="${v === 95 ? css('--ok') : v === 90 ? css('--warn') : css('--bad')}" stroke-dasharray="4 3"/><text x="${rot + xw(v)}" y="${T - 7}" text-anchor="middle" font-size="10" fill="${css('--muted')}">${v}%</text>`);
+    L.forEach((t, k) => {
+      const yy = T + k * lh, v = val(t) || 0;
+      s += `<text x="${rot - 8}" y="${yy + 15}" text-anchor="end" fill="${css('--text')}">${escE(t.nome.length > 28 ? t.nome.slice(0, 27) + '…' : t.nome)}</text>`;
+      s += `<rect x="${rot}" y="${yy + 4}" width="${Math.max(xw(v), 2)}" height="16" rx="3" fill="${cor[t.nome]}"><title>${escE(t.nome)}: ${txt(t)}</title></rect>`;
+      s += `<text x="${rot + Math.max(xw(v), 2) + 6}" y="${yy + 16}" font-weight="600" fill="${css('--text')}">${txt(t)}</text>`;
+    });
+    $p('.prod-cmp-barras').innerHTML = s + '</svg>';
+    // linhas: OS por dia de cada equipe marcada
+    const Wl = 760, Lm = 36, Tl = 30, hl = 150, wl = 700, nb = i1 - i0 + 1, band = wl / nb;
+    const serie = e => { const r = []; for (let i = i0; i <= i1; i++) r.push((e.dias[i] || [])[0] || 0); return r; };
+    const S = C.map(e => [e, serie(e)]);
+    const [passo, topo] = escala(Math.max(1, ...S.flatMap(([, r]) => r))), y = q => Tl + hl - q / topo * hl, x = k => Lm + k * band + band / 2;
+    let l = `<svg viewBox="0 0 ${Wl} ${Tl + hl + 30 + Math.ceil(C.length / 4) * 18}" role="img" aria-label="OS por dia das equipes marcadas" font-family="Inter,sans-serif" font-size="11">`;
+    l += `<text x="${Lm}" y="16" font-size="13.5" font-weight="600" fill="${css('--text')}">OS fechadas por dia · equipes marcadas</text>`;
+    for (let q = 0; q <= topo; q += passo) l += `<line x1="${Lm}" x2="${Lm + wl}" y1="${y(q)}" y2="${y(q)}" stroke="${css('--line')}"/><text x="${Lm - 6}" y="${y(q) + 4}" text-anchor="end" font-size="10" fill="${css('--muted')}">${fmt(q)}</text>`;
+    for (let k = 0; k < nb; k++) l += `<text x="${x(k)}" y="${Tl + hl + 15}" text-anchor="middle" fill="${css('--muted')}">${DIAS[i0 + k]}</text>`;
+    S.forEach(([e, r]) => {
+      l += `<polyline fill="none" stroke="${cor[e.nome]}" stroke-width="2.2" stroke-linejoin="round" points="${r.map((v, k) => `${x(k)},${y(v)}`).join(' ')}"/>`;
+      r.forEach((v, k) => l += `<circle cx="${x(k)}" cy="${y(v)}" r="3" fill="${cor[e.nome]}"><title>${escE(e.nome)} · ${DIAS[i0 + k]}/${mes}: ${fmt(v)} OS</title></circle>`);
+    });
+    C.forEach((e, k) => { const lx = Lm + (k % 4) * 178, ly = Tl + hl + 34 + Math.floor(k / 4) * 18;
+      l += `<rect x="${lx}" y="${ly - 9}" width="11" height="11" rx="2" fill="${cor[e.nome]}"/><text x="${lx + 16}" y="${ly}" fill="${css('--text')}">${escE(e.nome.length > 24 ? e.nome.slice(0, 23) + '…' : e.nome)}</text>`; });
+    $p('.prod-cmp-linhas').innerHTML = l + '</svg>';
+  }
+  function desenha(){
+    const doG = E.filter(e => !grupo || e.grupo === grupo);
+    const escopo = equipe ? doG.filter(e => e.nome === equipe) : doG;
+    const sup = grupo ? supG(grupo) : '';
+    $p('.prod-sup').innerHTML = (grupo
+      ? `<b>${escE(rotG(grupo))}</b>${sup ? ` · supervisor <b>${escE(sup)}</b>` : ''} · ${fmt(doG.length)} equipes`
+      : `Supervisores: ${G.filter(x => x.supervisor).map(x => `${escE(rotG(x.nome))} <b>${escE(x.supervisor)}</b>`).join(' · ')}`)
+      + ` · período <b>${perTxt()}</b>${equipe ? ` · equipe <b>${escE(equipe)}</b>` : ''}`;
+    const A = escopo.map(agr);
+    kpis(A); graf(escopo, equipe || (grupo ? rotG(grupo) : 'Todas as equipes'));
+    const T = doG.map(agr);
+    const lin = [...T].sort((a, b) => { const x = a[ordem] ?? -1, z = b[ordem] ?? -1; const r = typeof x === 'string' ? x.localeCompare(z, 'pt-BR') : x - z; return asc ? r : -r; });
+    const mx = Math.max(1, ...T.map(e => e.os));
+    corpo.innerHTML = lin.map(e => `<tr data-e="${escE(e.nome)}" class="${marcadas.has(e.nome) ? 'sel' : ''}${equipe && e.nome !== equipe ? ' apaga' : ''}">
+      <td class="ck"><input type="checkbox" aria-label="Comparar ${escE(e.nome)}"${marcadas.has(e.nome) ? ' checked' : ''}></td>
+      <td>${escE(e.nome)}<small>${escE(rotG(e.grupo))}${supG(e.grupo) ? ' · ' + escE(supG(e.grupo)) : ''}</small></td>
+      <td class="r">${fmt(e.ativos)}</td>
+      <td class="r"><span class="bar" style="width:${Math.round(60 * e.os / mx)}px"></span>${fmt(e.os)}</td>
+      <td class="r">${fmt(e.media, 1)}</td>
+      <td class="r">${fmt(e.prazo)}</td><td class="r">${fmt(e.fora)}</td>
+      <td class="r ipa ${e.ipa == null ? '' : 'n' + faixa(e.ipa)}">${e.ipa == null ? '—' : fmt(e.ipa, 2) + '%'}</td>
+      <td class="r">${fmt(e.exec)}</td><td class="r">${fmt(e.nexe)}</td>
+      <td class="r">${fmt(e.incl)}</td><td class="r">${fmt(e.ret)}</td><td class="r">${fmt(e.lum)}</td><td class="r">${fmt(e.rele)}</td></tr>`).join('');
+    const os = soma(T, 'os'), at = soma(T, 'ativos'), pz = soma(T, 'prazo');
+    pe.innerHTML = T.length > 1 ? `<tr><td></td><td>Total ${grupo ? 'do ' + escE(rotG(grupo)) : 'geral'}</td><td class="r">—</td><td class="r">${fmt(os)}</td><td class="r">${at ? fmt(os / at, 1) : '—'}</td>
+      <td class="r">${fmt(pz)}</td><td class="r">${fmt(soma(T, 'fora'))}</td><td class="r ipa ${os ? 'n' + faixa(100 * pz / os) : ''}">${os ? fmt(100 * pz / os, 2) + '%' : '—'}</td>
+      <td class="r">${fmt(soma(T, 'exec'))}</td><td class="r">${fmt(soma(T, 'nexe'))}</td><td class="r">${fmt(soma(T, 'incl'))}</td><td class="r">${fmt(soma(T, 'ret'))}</td><td class="r">${fmt(soma(T, 'lum'))}</td><td class="r">${fmt(soma(T, 'rele'))}</td></tr>` : '';
+    box.querySelectorAll('thead th[data-k]').forEach(th => { th.classList.toggle('ord', th.dataset.k === ordem); th.classList.toggle('asc', th.dataset.k === ordem && asc); });
+    comparar();
+  }
+  const marcaPeriodo = p => box.querySelectorAll('.periodo [data-p]').forEach(x => x.classList.toggle('ativo', x.dataset.p === p));
+  box.querySelectorAll('.turnos button').forEach(b => b.onclick = () => {
+    grupo = b.dataset.g; box.querySelectorAll('.turnos button').forEach(x => x.classList.toggle('ativo', x === b)); opcoes(); desenha();
+  });
+  box.querySelectorAll('.periodo [data-p]').forEach(b => b.onclick = () => {
+    const p = b.dataset.p;
+    [i0, i1] = p === 'mes' ? [0, ND - 1] : p === '7' ? [Math.max(0, ND - 7), ND - 1] : p === 'ontem' ? [Math.max(0, ND - 2), Math.max(0, ND - 2)] : [ND - 1, ND - 1];
+    selDe.value = i0; selAte.value = i1; marcaPeriodo(p); desenha();
+  });
+  selDe.onchange = () => { i0 = +selDe.value; if (i0 > i1) { i1 = i0; selAte.value = i1; } marcaPeriodo(''); desenha(); };
+  selAte.onchange = () => { i1 = +selAte.value; if (i1 < i0) { i0 = i1; selDe.value = i0; } marcaPeriodo(''); desenha(); };
+  selEq.onchange = () => { equipe = selEq.value; desenha(); };
+  corpo.onclick = ev => { const tr = ev.target.closest('tr'); if (!tr) return; const k = tr.dataset.e; marcadas.has(k) ? marcadas.delete(k) : marcadas.add(k); desenha(); };
+  box.querySelectorAll('thead th[data-k]').forEach(th => th.onclick = () => { const k = th.dataset.k; if (ordem === k) asc = !asc; else { ordem = k; asc = k === 'nome'; } desenha(); });
+  box.querySelectorAll('.prod-met button').forEach(b => b.onclick = () => { metrica = b.dataset.m; box.querySelectorAll('.prod-met button').forEach(x => x.classList.toggle('ativo', x === b)); comparar(); });
+  $p('.prod-limpa').onclick = () => { marcadas.clear(); desenha(); };
+  $p('.prod-todas').onclick = () => { E.filter(e => !grupo || e.grupo === grupo).forEach(e => marcadas.add(e.nome)); desenha(); };
+  opcoes(); desenha();
 }
 
 // ===== reincidência: mapa (Leaflet) + tabela; clicar no ponto seleciona a linha e vice-versa =====

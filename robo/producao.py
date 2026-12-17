@@ -1,0 +1,103 @@
+"""Quadro "Produção por equipe": OS fechadas no mês por equipe (mesma base do IPA),
+no prazo x fora, executadas x não executadas, produção por dia e materiais
+incluídos x retirados. O site monta o quadro com filtros por turno e por equipe.
+
+Supervisores dos turnos: ajuste SUPERVISORES abaixo (turno = prefixo da equipe).
+"""
+import pandas as pd
+
+SUPERVISORES = {
+    "Turno 1": "Bruno",
+    "Turno 2": "Daniel Maciel",
+    "Turno 3": "Erick Cardenas",
+}
+
+ORDEM_GRUPOS = ["Turno 1", "Turno 2", "Turno 3"]
+
+
+def _grupo(turno):
+    if turno.startswith("Turno "):
+        return turno
+    if "obra" in turno.lower():
+        return "Obras"
+    return "Apoio"
+
+
+def _materiais(base, mat):
+    """Materiais por (equipe, dia): [incluído, retirado, luminárias, relés] em unidades; só OS da base,
+    atribuídas à equipe e ao dia do último fechamento."""
+    vazio = {}
+    if mat is None or mat.empty or "ID da Ordem/Inspeção" not in mat or "Ação" not in mat:
+        return vazio
+    m = mat.rename(columns={"ID da Ordem/Inspeção": "ID"})
+    if "Tipo" in m:
+        m = m[m["Tipo"].astype(str).eq("Ordem de Serviço")]
+    dono = base.sort_values("fech").drop_duplicates("ID", keep="last")[["ID", "equipe", "fech"]]
+    m = m.merge(dono, on="ID")
+    if m.empty:
+        return vazio
+    m["qtd"] = pd.to_numeric(m.get("Quantidade"), errors="coerce").fillna(0)
+    m["incl"] = m["Ação"].astype(str).str.startswith("Inclu")
+    m["metro"] = m.get("Unidade de Medida", pd.Series("", index=m.index)).astype(str).eq("Metro")
+    tp = m.get("Tipo do Produto", pd.Series("", index=m.index)).astype(str).str.upper().str.strip()
+    prod = m.get("Produto", pd.Series("", index=m.index)).astype(str).str.upper()
+    m["lum"] = tp.isin(["LAMPADA", "LUMINARIA"]) | prod.str.contains("PROJETOR")
+    m["rele"] = tp.eq("RELE")
+    m["dia"] = m["fech"].dt.day
+    out = {}
+    for (eq, dia), g in m.groupby(["equipe", "dia"]):
+        un = g[~g["metro"]]
+        out[(eq, int(dia))] = [
+            int(round(un.loc[un["incl"], "qtd"].sum())),
+            int(round(un.loc[~un["incl"], "qtd"].sum())),
+            int(round(g.loc[g["incl"] & g["lum"], "qtd"].sum())),
+            int(round(g.loc[g["incl"] & g["rele"], "qtd"].sum())),
+        ]
+    return out
+
+
+def montar(base, mat, ultimo, br, pc):
+    """base = OS do IPA (colunas equipe, turno, prazo, exec, fech). Devolve (markdown, dados do site)."""
+    n_dias = ultimo.day
+    mats = _materiais(base, mat)
+    equipes = []
+    for eq, g in base.groupby("equipe"):
+        turno = g["turno"].iloc[0]
+        por_dia = g.groupby(g["fech"].dt.day)
+        dias = []  # por dia: [OS, fora do prazo, executadas, mat. incluído, retirado, luminárias, relés]
+        for d in range(1, n_dias + 1):
+            x = por_dia.get_group(d) if d in por_dia.groups else g.iloc[0:0]
+            dias.append([len(x), int((~x["prazo"]).sum()), int(x["exec"].sum())] + mats.get((eq, d), [0, 0, 0, 0]))
+        equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias})
+    equipes.sort(key=lambda e: (_ordem(e["grupo"]), e["nome"]))
+    grupos = [g for g in ORDEM_GRUPOS + ["Apoio", "Obras"] if any(e["grupo"] == g for e in equipes)]
+    dados = {
+        "dias": [f"{d:02d}" for d in range(1, n_dias + 1)],
+        "grupos": [{"nome": g, "supervisor": SUPERVISORES.get(g, "")} for g in grupos],
+        "equipes": equipes,
+    }
+
+    # versão em texto (doc e site sem JavaScript): resumo por turno
+    S = ["## Produção por equipe",
+         "OS fechadas no mês por equipe, na mesma base do IPA (sem origem Obra e sem inspeções). "
+         "Materiais em unidades, só das OS da base, atribuídos à equipe do último fechamento.",
+         "<!-- PRODUCAO -->"]
+    linhas = []
+    def tot(es, i):
+        return sum(x[i] for e in es for x in e["dias"])
+
+    for g in grupos:
+        es = [e for e in equipes if e["grupo"] == g]
+        os_, fora = tot(es, 0), tot(es, 1)
+        sup = SUPERVISORES.get(g, "")
+        ativos = sum(1 for e in es for x in e["dias"] if x[0])
+        linhas.append((g + (f" ({sup})" if sup else ""), br(len(es)), br(os_), pc(100 * (os_ - fora) / os_ if os_ else 0),
+                       br(tot(es, 2)), br(os_ / ativos, 1) if ativos else "—", br(tot(es, 3)), br(tot(es, 4))))
+    cab = ["Turno / grupo", "Equipes", "OS", "IPA", "Executadas", "OS por equipe-dia", "Materiais incluídos", "Retirados"]
+    S.append("| " + " | ".join(cab) + " |\n| " + " | ".join("---" for _ in cab) + " |\n"
+             + "\n".join("| " + " | ".join(str(c) for c in l) + " |" for l in linhas))
+    return "\n\n".join(S), dados
+
+
+def _ordem(g):
+    return (ORDEM_GRUPOS + ["Apoio", "Obras"]).index(g) if g in ORDEM_GRUPOS + ["Apoio", "Obras"] else 99

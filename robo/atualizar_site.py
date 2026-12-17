@@ -28,6 +28,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import supabase_ipa  # noqa: E402
 import especiais  # noqa: E402
+import producao  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 HIST = RAIZ / "historico"
@@ -618,6 +619,14 @@ def analisar(df, mat, abertas, agora, ant):
                  + f" Em {br(muda)} delas o prazo muda entre um fechamento e outro. Contando cada OS uma vez, "
                    f"pelo último fechamento, o IPA seria {pc(pct(unica['prazo'].sum(), len(unica)))}.")
 
+    # ---------- PRODUÇÃO POR EQUIPE (quadro com filtros no site; nunca derruba o IPA) ----------
+    try:
+        sec_prod, R_prod = producao.montar(base, mat, ultimo, br, pc)
+        S.append(sec_prod)
+    except Exception as e:
+        R_prod = None
+        print(f"Aviso: quadro de produção por equipe não gerado ({type(e).__name__}: {e})")
+
     # ---------- MATERIAIS ----------
     if M:
         S.append("## Materiais aplicados e erros de lançamento")
@@ -706,6 +715,8 @@ def analisar(df, mat, abertas, agora, ant):
 
     dados = {"os_fechadas": total, "no_prazo": no_prazo, "fora_do_prazo": fora, "ipa": ipa, "nota": nota(ipa),
              "dias": dias, "ultimo": ultimo, "extra": R}
+    if R_prod:
+        dados["producao"] = R_prod
     return dados, "\n\n".join(S) + "\n"
 
 
@@ -1152,6 +1163,8 @@ def main(arquivo, arquivo_abertas=None, arquivo_90d=None):
         dados["reinc"] = d["reinc"]
     if d.get("especiais"):
         dados["especiais"] = d["especiais"]
+    if d.get("producao"):
+        dados["producao"] = d["producao"]
     assert sum(x["os"] for x in d["dias"]) == d["os_fechadas"]
     assert sum(x["atrasos"] for x in d["dias"]) == d["fora_do_prazo"]
 
