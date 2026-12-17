@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "17/12/2026 16h04",
+ "atualizado_em": "17/12/2026 17h04",
  "periodo": "01/12 a 17/12/2026",
  "mes": "12/2026",
  "os_fechadas": 2551,
@@ -189,10 +189,10 @@
     5
    ]
   },
-  "abertas": 225,
+  "abertas": 233,
   "vencidas": 9,
   "venc_esp": 3,
-  "sem_equipe": 83,
+  "sem_equipe": 87,
   "venc_sem_equipe": 3,
   "esp": [
    94.67,
@@ -26107,7 +26107,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-17T16:04:00-04:00",
+  "atualizado": "2026-12-17T17:04:00-04:00",
   "abertas": [
    {
     "os": "510517",
@@ -26358,8 +26358,8 @@
     "ab": "2026-12-17T14:17:00-04:00",
     "venc": "2026-12-19T14:17:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "DANIEL MARCIEL",
+    "status": "Andamento"
    }
   ],
   "pessoas": [
