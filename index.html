@@ -429,10 +429,11 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 .bol-turno{margin:10px 0 4px}
 .bol-tcab{font-weight:700;font-size:14px;color:var(--text);margin-bottom:8px}
 .bol-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:8px}
-.bol-eq{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px}
+.bol-eq{border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));border-top:4px solid var(--c);border-radius:8px;padding:8px 10px;font-size:13px;background:color-mix(in srgb,var(--c) 7%,var(--card))}
+.bol-eq .bol-l{border-top-color:color-mix(in srgb,var(--c) 22%,var(--line))}
 .bol-eq.zero{opacity:.65}
 .bol-nome{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 6px;margin-bottom:4px}
-.bol-nome span{color:var(--bad);font-weight:700}.bol-nome small{color:var(--muted);font-size:11px}
+.bol-nome span{color:var(--bad);font-weight:700}.bol-nome span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:0}.bol-nome small{color:var(--muted);font-size:11px}
 .bol-tot{color:var(--bad);margin-left:auto}
 .bol-l{display:flex;justify-content:space-between;border-top:1px dashed var(--line);padding:2px 0}
 .bol-l span{color:var(--muted)}.bol-l b{font-variant-numeric:tabular-nums}
@@ -879,7 +880,6 @@ function montarEspeciais(c, d){
 }
 
 // ===== produção por equipe: filtros por turno (com supervisor), período e equipe; comparação de equipes =====
-const CORES_CMP = ['#1d5fc2', '#e07b00', '#1e8a4c', '#8e44ad', '#c23b31', '#0f9a95', '#b8860b', '#5b6780'];
 function montarProducao(c, d){
   const h = [...c.querySelectorAll('h2')].find(x => /produ[cç][aã]o por equipe/i.test(x.textContent));
   if (!h) return;
@@ -937,6 +937,7 @@ function montarProducao(c, d){
   const marca = [...sec.childNodes].find(x => x.nodeType === 8 && /PRODUCAO/.test(x.textContent));
   if (marca) marca.replaceWith(box); else sec.appendChild(box);
 
+  const COR = {}; E.forEach((e, k) => COR[e.nome] = `hsl(${Math.round(k * 360 / E.length + 205) % 360} 62% 46%)`);
   let grupo = '', equipe = '', ordem = 'os', asc = false, i0 = 0, i1 = ND - 1, metrica = 'os';
   const marcadas = new Set();
   const $p = q => box.querySelector(q);
@@ -963,7 +964,7 @@ function montarProducao(c, d){
     $p('.prod-cmp').hidden = C.length < 2;
     $p('.prod-dica').hidden = C.length >= 2;
     if (C.length < 2) return;
-    const cor = {}; C.forEach((e, k) => cor[e.nome] = CORES_CMP[k % CORES_CMP.length]);
+    const cor = COR;
     const A = C.map(agr), nomeM = $p(`.prod-met [data-m="${metrica}"]`).textContent;
     const val = t => metrica === 'ipa' ? t.ipa : t[metrica];
     const txt = t => val(t) == null ? '—' : metrica === 'ipa' ? fmt(val(t), 2) + '%' : metrica === 'media' ? fmt(val(t), 1) : fmt(val(t));
@@ -1019,7 +1020,7 @@ function montarProducao(c, d){
         const x = e.dias[diaB] || [], os = x[0] || 0, at = x[2] || 0, ob = x[7] || 0, pr = x[8] || 0, im = os - at - ob;
         t.at += at; t.im += im; t.ob += ob; t.pr += pr; t.t += os;
         txt += `\n${nomeEq(e.nome)} (TOTAL = ${dd(os)})\n  Atendidas = ${dd(at)}\n  Prioridade = ${dd(pr)}\n  Transf em Obra = ${dd(ob)}\n  Impossibilidades = ${dd(im)}\n`;
-        return `<div class="bol-eq${os ? '' : ' zero'}"><div class="bol-nome"><span>${escE(nomeEq(e.nome))}</span> <small>${escE(e.nome)}</small>
+        return `<div class="bol-eq${os ? '' : ' zero'}" style="--c:${COR[e.nome]}"><div class="bol-nome"><span>${escE(nomeEq(e.nome))}</span> <small>${escE(e.nome)}</small>
           <b class="bol-tot">TOTAL = ${dd(os)}</b></div>
           <div class="bol-l"><span>Atendidas</span><b>${dd(at)}</b></div><div class="bol-l"><span>Prioridade</span><b>${dd(pr)}</b></div>
           <div class="bol-l"><span>Transf em Obra</span><b>${dd(ob)}</b></div><div class="bol-l"><span>Impossibilidades</span><b>${dd(im)}</b></div>
