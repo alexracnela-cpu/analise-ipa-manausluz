@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "16/12/2026 20h04",
+ "atualizado_em": "16/12/2026 21h04",
  "periodo": "01/12 a 16/12/2026",
  "mes": "12/2026",
  "os_fechadas": 2356,
@@ -184,10 +184,10 @@
     3
    ]
   },
-  "abertas": 252,
-  "vencidas": 10,
+  "abertas": 276,
+  "vencidas": 11,
   "venc_esp": 4,
-  "sem_equipe": 131,
+  "sem_equipe": 155,
   "venc_sem_equipe": 6,
   "esp": [
    94.52,
@@ -26090,7 +26090,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-16T20:04:00-04:00",
+  "atualizado": "2026-12-16T21:04:00-04:00",
   "abertas": [
    {
     "os": "510517",
@@ -26209,6 +26209,30 @@
     "ab": "2026-12-15T20:01:00-04:00",
     "venc": "2026-12-17T20:01:00-04:00",
     "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "511380",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA 7 DE SETEMBRO, CENTRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-16T20:35:00-04:00",
+    "venc": "2026-12-17T20:35:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "511381",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA 7 DE SETEMBRO, CENTRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-16T20:38:00-04:00",
+    "venc": "2026-12-17T20:38:00-04:00",
+    "esp": true,
     "equipe": "",
     "status": "Aberta"
    },
@@ -26573,7 +26597,7 @@
    {
     "nome": "Sidney",
     "atuacao": "UGPM Energia",
-    "abertas": 5,
+    "abertas": 7,
     "atrasadas": 0,
     "fechadas": 38,
     "no_prazo": 36
