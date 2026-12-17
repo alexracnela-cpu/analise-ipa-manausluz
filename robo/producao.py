@@ -80,7 +80,8 @@ def montar(base, mat, ultimo, br, pc):
             x = por_dia.get_group(d) if d in por_dia.groups else g.iloc[0:0]
             dias.append([len(x), int((~x["prazo"]).sum()), int(x["exec"].sum())] + mats.get((eq, d), [0, 0, 0, 0])
                         + [int(x["obra_t"].sum()), int(x["esp"].sum())])
-        equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias})
+        if _grupo(turno) in ORDEM_GRUPOS:  # só as equipes de manutenção dos turnos (sem obra e sem apoio)
+            equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias})
     equipes.sort(key=lambda e: (_ordem(e["grupo"]), e["nome"]))
     grupos = [g for g in ORDEM_GRUPOS + ["Apoio", "Obras"] if any(e["grupo"] == g for e in equipes)]
     dados = {
@@ -91,7 +92,7 @@ def montar(base, mat, ultimo, br, pc):
 
     # versão em texto (doc e site sem JavaScript): resumo por turno
     S = ["## Produção por equipe",
-         "OS fechadas no mês por equipe, na mesma base do IPA (sem origem Obra e sem inspeções). "
+         "OS fechadas no mês pelas equipes de manutenção dos 3 turnos (sem equipes de obra e de apoio), na mesma base do IPA (sem origem Obra e sem inspeções). "
          "Materiais em unidades, só das OS da base, atribuídos à equipe do último fechamento. "
          "O 3º turno (23h às 07h) conta a madrugada no dia em que o turno começou.",
          "<!-- PRODUCAO -->"]
