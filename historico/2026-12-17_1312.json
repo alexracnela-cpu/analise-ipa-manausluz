@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "17/12/2026 13h08",
+ "atualizado_em": "17/12/2026 13h12",
  "periodo": "01/12 a 17/12/2026",
  "mes": "12/2026",
  "os_fechadas": 2503,
@@ -189,10 +189,10 @@
     5
    ]
   },
-  "abertas": 242,
+  "abertas": 243,
   "vencidas": 10,
   "venc_esp": 3,
-  "sem_equipe": 169,
+  "sem_equipe": 170,
   "venc_sem_equipe": 9,
   "esp": [
    94.64,
@@ -26071,7 +26071,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-17T13:08:00-04:00",
+  "atualizado": "2026-12-17T13:12:00-04:00",
   "abertas": [
    {
     "os": "510517",
@@ -26412,17 +26412,17 @@
    {
     "nome": "Turno 1",
     "supervisor": "Bruno",
-    "horario": "07:00 às 15:00"
+    "horario": "06:00 às 15:24"
    },
    {
     "nome": "Turno 2",
     "supervisor": "Daniel Maciel",
-    "horario": "15:00 às 23:00"
+    "horario": "14:00 às 23:24"
    },
    {
     "nome": "Turno 3",
     "supervisor": "Erick Cardenas Rodriguez",
-    "horario": "23:00 às 07:00"
+    "horario": "22:00 às 07:24"
    }
   ],
   "equipes": [
