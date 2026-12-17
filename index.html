@@ -394,16 +394,6 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 .prod-barra button.ativo small{color:rgba(255,255,255,.85)}
 .prod-barra select{border:1px solid var(--line);background:var(--card);color:var(--text);font:600 13px Inter,system-ui,sans-serif;padding:7px 12px;border-radius:999px}
 .prod-sup{font-size:13.5px;color:var(--muted);margin:-4px 2px 12px}.prod-sup b{color:var(--text)}
-.prod-kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:12px}
-.prod-k{border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:10px;padding:10px 12px;background:var(--card)}
-.prod-k .l{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}
-.prod-k .v{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--navy);line-height:1.25}
-.prod-k .s{font-size:12px;color:var(--muted)}
-.prod-k.ok{border-top-color:var(--ok)}.prod-k.ok .v{color:var(--ok)}
-.prod-k.bad{border-top-color:var(--bad)}.prod-k.bad .v{color:var(--bad)}
-.prod-k .v.n0{color:var(--ok)}.prod-k .v.n1{color:var(--accent)}.prod-k .v.n2{color:var(--warn)}.prod-k .v.n3{color:var(--bad)}
-.prod-graf{border:1px solid var(--line);border-radius:10px;padding:8px 6px 2px;margin-bottom:12px}
-.prod-graf svg{display:block;width:100%;height:auto}
 .prod .tbl{margin:0;border:1px solid var(--line);border-radius:10px;max-height:520px;overflow:auto}
 .prod table{min-width:980px}
 #conteudo .prod thead th{position:sticky;top:0;z-index:1;white-space:nowrap;cursor:pointer;user-select:none}
@@ -452,9 +442,7 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 .bol-soma .bol-tot{font-size:18px;margin-left:8px}
 .bol-geral{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}.bol-geral b{color:var(--bad);font-size:16px}
 .prod-rod{font-size:13px;color:var(--muted);margin:10px 2px 0}
-@media (max-width:900px){.prod-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.prod-barra select[data-eq]{margin-left:0;width:100%}}
-@media (max-width:520px){.prod-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
+@media (max-width:900px){@media (max-width:520px){</style>
 </head>
 <body>
 <!-- ============ ENTRAR ============ -->
@@ -929,8 +917,6 @@ function montarProducao(c, d){
       <div class="prod-bol-corpo"></div>
     </div>
     <p class="prod-sup"></p>
-    <div class="prod-kpis"></div>
-    <div class="prod-graf"></div>
     <div class="prod-cmp" hidden>
       <div class="prod-cmp-cab"><b>Comparação das equipes marcadas</b>
         <span class="prod-met">${[['os', 'OS fechadas'], ['media', 'OS por dia'], ['ipa', 'IPA'], ['fora', 'Fora do prazo'], ['exec', 'Executadas'], ['incl', 'Materiais incluídos']].map(([k, t], i) => `<button type="button" data-m="${k}"${i ? '' : ' class="ativo"'}>${t}</button>`).join('')}</span>
@@ -971,39 +957,7 @@ function montarProducao(c, d){
     selEq.innerHTML = `<option value="">Todas as equipes${grupo ? ' do ' + escE(rotG(grupo)) : ''}</option>` +
       L.map(e => `<option value="${escE(e.nome)}"${e.nome === equipe ? ' selected' : ''}>${escE(e.nome)}</option>`).join('');
   }
-  function kpis(L){
-    const os = soma(L, 'os'), pz = soma(L, 'prazo'), fo = soma(L, 'fora'), ex = soma(L, 'exec'), at = soma(L, 'ativos');
-    const ipa = os ? 100 * pz / os : null;
-    $p('.prod-kpis').innerHTML = `
-      <div class="prod-k"><div class="l">OS fechadas</div><div class="v">${fmt(os)}</div><div class="s">${L.length === 1 ? fmt(at) + ' dias ativos' : fmt(L.length) + ' equipes'}</div></div>
-      <div class="prod-k"><div class="l">IPA</div><div class="v ${ipa == null ? '' : 'n' + faixa(ipa)}">${ipa == null ? '—' : fmt(ipa, 2) + '%'}</div><div class="s">${fmt(pz)} no prazo</div></div>
-      <div class="prod-k bad"><div class="l">Fora do prazo</div><div class="v">${fmt(fo)}</div><div class="s">${fmt(os ? 100 * fo / os : 0, 1)}% das OS</div></div>
-      <div class="prod-k ok"><div class="l">Executadas</div><div class="v">${fmt(ex)}</div><div class="s">${fmt(os - ex)} sem execução</div></div>
-      <div class="prod-k"><div class="l">OS por equipe-dia</div><div class="v">${at ? fmt(os / at, 1) : '—'}</div><div class="s">média nos dias com fechamento</div></div>
-      <div class="prod-k"><div class="l">Materiais (un)</div><div class="v">${fmt(soma(L, 'incl'))}</div><div class="s">incluídos · ${fmt(soma(L, 'ret'))} retirados</div></div>`;
-  }
   const escala = max => { const p10 = Math.pow(10, Math.floor(Math.log10(Math.max(max, 1)))), r = max / p10; const passo = p10 * (r > 5 ? 2 : r > 2 ? 1 : 0.5); return [Math.max(passo, 1), Math.ceil(max / Math.max(passo, 1)) * Math.max(passo, 1) || 1]; };
-  function graf(Lb, titulo){
-    const v = []; for (let i = i0; i <= i1; i++) v.push(Lb.reduce((t, e) => { const x = e.dias[i] || []; return [t[0] + (x[0] || 0), t[1] + (x[1] || 0)]; }, [0, 0]));
-    const W = 760, H = 230, Lm = 36, T = 34, h = 150, w = 700, nb = v.length, band = w / nb, bw = Math.min(band * 0.62, 60);
-    const [passo, topo] = escala(Math.max(1, ...v.map(x => x[0]))), y = q => T + h - q / topo * h;
-    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="OS fechadas por dia" font-family="Inter,sans-serif" font-size="11">`;
-    s += `<text x="${Lm}" y="18" font-size="14" font-weight="600" fill="${css('--text')}">OS fechadas por dia · ${escE(titulo)}</text>`;
-    s += `<rect x="${W - 210}" y="9" width="10" height="10" rx="2" fill="${css('--accent')}"/><text x="${W - 196}" y="18" fill="${css('--muted')}">No prazo</text>`;
-    s += `<rect x="${W - 130}" y="9" width="10" height="10" rx="2" fill="${css('--bad')}"/><text x="${W - 116}" y="18" fill="${css('--muted')}">Fora do prazo</text>`;
-    for (let q = 0; q <= topo; q += passo) s += `<line x1="${Lm}" x2="${Lm + w}" y1="${y(q)}" y2="${y(q)}" stroke="${css('--line')}"/><text x="${Lm - 6}" y="${y(q) + 4}" text-anchor="end" font-size="10" fill="${css('--muted')}">${fmt(q)}</text>`;
-    v.forEach(([os, fo], k) => {
-      const i = i0 + k, x = Lm + k * band + (band - bw) / 2;
-      if (os) {
-        s += `<rect x="${x}" y="${y(os - fo)}" width="${bw}" height="${T + h - y(os - fo)}" rx="2" fill="${css('--accent')}"><title>${DIAS[i]}/${mes}: ${fmt(os)} OS, ${fmt(fo)} fora do prazo</title></rect>`;
-        if (fo) s += `<rect x="${x}" y="${y(os)}" width="${bw}" height="${y(os - fo) - y(os)}" rx="2" fill="${css('--bad')}"><title>${DIAS[i]}/${mes}: ${fmt(fo)} fora do prazo</title></rect>`;
-        s += `<text x="${x + bw / 2}" y="${y(os) - 4}" text-anchor="middle" font-size="9.5" fill="${css('--text')}">${fmt(os)}</text>`;
-      }
-      s += `<text x="${x + bw / 2}" y="${T + h + 15}" text-anchor="middle" fill="${css('--muted')}">${DIAS[i]}</text>`;
-    });
-    s += `<line x1="${Lm}" x2="${Lm + w}" y1="${T + h}" y2="${T + h}" stroke="${css('--muted')}"/></svg>`;
-    $p('.prod-graf').innerHTML = s;
-  }
   function comparar(){
     const C = E.filter(e => marcadas.has(e.nome));
     $p('.prod-cmp').hidden = C.length < 2;
@@ -1089,14 +1043,11 @@ function montarProducao(c, d){
   const toastP = t => { const b = $p('.prod-copia'), o = b.textContent; b.textContent = t; setTimeout(() => b.textContent = o, 1800); };
   function desenha(){
     const doG = E.filter(e => !grupo || e.grupo === grupo);
-    const escopo = equipe ? doG.filter(e => e.nome === equipe) : doG;
     const sup = grupo ? supG(grupo) : '';
     $p('.prod-sup').innerHTML = (grupo
       ? `<b>${escE(rotG(grupo))}</b>${sup ? ` · supervisor <b>${escE(sup)}</b>` : ''} · ${fmt(doG.length)} equipes`
       : `Supervisores: ${G.filter(x => x.supervisor).map(x => `${escE(rotG(x.nome))} <b>${escE(x.supervisor)}</b>`).join(' · ')}`)
       + ` · período <b>${perTxt()}</b>${equipe ? ` · equipe <b>${escE(equipe)}</b>` : ''}`;
-    const A = escopo.map(agr);
-    kpis(A); graf(escopo, equipe || (grupo ? rotG(grupo) : 'Todas as equipes'));
     const T = doG.map(agr);
     const lin = [...T].sort((a, b) => { const x = a[ordem] ?? -1, z = b[ordem] ?? -1; const r = typeof x === 'string' ? x.localeCompare(z, 'pt-BR') : x - z; return asc ? r : -r; });
     const mx = Math.max(1, ...T.map(e => e.os));
