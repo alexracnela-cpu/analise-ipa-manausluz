@@ -14,9 +14,10 @@ SUPERVISORES = {
 
 ORDEM_GRUPOS = ["Turno 1", "Turno 2", "Turno 3"]
 
-# Horário de cada turno. O 3º turno vira a noite: o que ele fecha de madrugada (antes de VIRADA_3T h)
-# conta no dia em que o turno começou (ex.: turno de 16/12 23h às 17/12 07h = produção do dia 16).
-HORARIOS = {"Turno 1": "07:00 às 15:00", "Turno 2": "15:00 às 23:00", "Turno 3": "23:00 às 07:00"}
+# Horário de cada turno (Alex, 17/12/2026). Os turnos se sobrepõem, mas a OS vai para o turno pela equipe
+# que fechou (prefixo TURNO x-y), não pela hora. O 3º turno vira a noite: o que ele fecha de madrugada
+# (antes de VIRADA_3T h) conta no dia em que o turno começou (turno de 16/12 22h às 17/12 07h24 = dia 16).
+HORARIOS = {"Turno 1": "06:00 às 15:24", "Turno 2": "14:00 às 23:24", "Turno 3": "22:00 às 07:24"}
 VIRADA_3T = 12
 
 
@@ -94,7 +95,7 @@ def montar(base, mat, ultimo, br, pc):
     S = ["## Produção por equipe",
          "OS fechadas no mês pelas equipes de manutenção dos 3 turnos (sem equipes de obra e de apoio), na mesma base do IPA (sem origem Obra e sem inspeções). "
          "Materiais em unidades, só das OS da base, atribuídos à equipe do último fechamento. "
-         "O 3º turno (23h às 07h) conta a madrugada no dia em que o turno começou.",
+         "O 3º turno (22h às 07h24) conta a madrugada no dia em que o turno começou.",
          "<!-- PRODUCAO -->"]
     linhas = []
     def tot(es, i):
