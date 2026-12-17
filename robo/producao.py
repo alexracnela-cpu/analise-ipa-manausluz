@@ -9,10 +9,15 @@ import pandas as pd
 SUPERVISORES = {
     "Turno 1": "Bruno",
     "Turno 2": "Daniel Maciel",
-    "Turno 3": "Erick Cardenas",
+    "Turno 3": "Erick Cardenas Rodriguez",
 }
 
 ORDEM_GRUPOS = ["Turno 1", "Turno 2", "Turno 3"]
+
+# Horário de cada turno. O 3º turno vira a noite: o que ele fecha de madrugada (antes de VIRADA_3T h)
+# conta no dia em que o turno começou (ex.: turno de 16/12 23h às 17/12 07h = produção do dia 16).
+HORARIOS = {"Turno 1": "07:00 às 15:00", "Turno 2": "15:00 às 23:00", "Turno 3": "23:00 às 07:00"}
+VIRADA_3T = 12
 
 
 def _grupo(turno):
@@ -32,7 +37,7 @@ def _materiais(base, mat):
     m = mat.rename(columns={"ID da Ordem/Inspeção": "ID"})
     if "Tipo" in m:
         m = m[m["Tipo"].astype(str).eq("Ordem de Serviço")]
-    dono = base.sort_values("fech").drop_duplicates("ID", keep="last")[["ID", "equipe", "fech"]]
+    dono = base.sort_values("fech").drop_duplicates("ID", keep="last")[["ID", "equipe", "dia_p"]]
     m = m.merge(dono, on="ID")
     if m.empty:
         return vazio
@@ -43,7 +48,7 @@ def _materiais(base, mat):
     prod = m.get("Produto", pd.Series("", index=m.index)).astype(str).str.upper()
     m["lum"] = tp.isin(["LAMPADA", "LUMINARIA"]) | prod.str.contains("PROJETOR")
     m["rele"] = tp.eq("RELE")
-    m["dia"] = m["fech"].dt.day
+    m["dia"] = m["dia_p"]
     out = {}
     for (eq, dia), g in m.groupby(["equipe", "dia"]):
         un = g[~g["metro"]]
@@ -57,30 +62,38 @@ def _materiais(base, mat):
 
 
 def montar(base, mat, ultimo, br, pc):
-    """base = OS do IPA (colunas equipe, turno, prazo, exec, fech). Devolve (markdown, dados do site)."""
+    """base = OS do IPA (colunas equipe, turno, prazo, exec, esp, fech). Devolve (markdown, dados do site)."""
     n_dias = ultimo.day
+    base = base.copy()
+    madrugada = base["turno"].eq("Turno 3") & (base["fech"].dt.hour < VIRADA_3T)
+    base["dia_p"] = (base["fech"] - pd.to_timedelta(madrugada.astype(int), unit="D")).dt.day
+    base.loc[base["fech"].dt.day < base["dia_p"], "dia_p"] = 1  # madrugada do dia 01 (turno começou no mês anterior)
+    mot = base.get("Motivos não realização", pd.Series("", index=base.index)).fillna("").astype(str).str.lower()
+    base["obra_t"] = ~base["exec"] & mot.str.contains("transformar em obra")
     mats = _materiais(base, mat)
     equipes = []
     for eq, g in base.groupby("equipe"):
         turno = g["turno"].iloc[0]
-        por_dia = g.groupby(g["fech"].dt.day)
-        dias = []  # por dia: [OS, fora do prazo, executadas, mat. incluído, retirado, luminárias, relés]
+        por_dia = g.groupby("dia_p")
+        dias = []  # por dia: [OS, fora, executadas, mat. incluído, retirado, luminárias, relés, transf. em obra, via especial]
         for d in range(1, n_dias + 1):
             x = por_dia.get_group(d) if d in por_dia.groups else g.iloc[0:0]
-            dias.append([len(x), int((~x["prazo"]).sum()), int(x["exec"].sum())] + mats.get((eq, d), [0, 0, 0, 0]))
+            dias.append([len(x), int((~x["prazo"]).sum()), int(x["exec"].sum())] + mats.get((eq, d), [0, 0, 0, 0])
+                        + [int(x["obra_t"].sum()), int(x["esp"].sum())])
         equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias})
     equipes.sort(key=lambda e: (_ordem(e["grupo"]), e["nome"]))
     grupos = [g for g in ORDEM_GRUPOS + ["Apoio", "Obras"] if any(e["grupo"] == g for e in equipes)]
     dados = {
         "dias": [f"{d:02d}" for d in range(1, n_dias + 1)],
-        "grupos": [{"nome": g, "supervisor": SUPERVISORES.get(g, "")} for g in grupos],
+        "grupos": [{"nome": g, "supervisor": SUPERVISORES.get(g, ""), "horario": HORARIOS.get(g, "")} for g in grupos],
         "equipes": equipes,
     }
 
     # versão em texto (doc e site sem JavaScript): resumo por turno
     S = ["## Produção por equipe",
          "OS fechadas no mês por equipe, na mesma base do IPA (sem origem Obra e sem inspeções). "
-         "Materiais em unidades, só das OS da base, atribuídos à equipe do último fechamento.",
+         "Materiais em unidades, só das OS da base, atribuídos à equipe do último fechamento. "
+         "O 3º turno (23h às 07h) conta a madrugada no dia em que o turno começou.",
          "<!-- PRODUCAO -->"]
     linhas = []
     def tot(es, i):

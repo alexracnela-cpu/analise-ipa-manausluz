@@ -431,6 +431,26 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 .prod-dica{font-size:13px;color:var(--muted);margin:0 2px 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .prod td.ck,.prod th.ck{width:30px;padding-right:0;cursor:pointer}.prod td.ck input{cursor:pointer;accent-color:var(--accent)}
 .prod tbody tr.apaga td{opacity:.45}
+.prod-bol{border:1px solid var(--line);border-left:5px solid var(--bad);border-radius:10px;padding:12px 14px;margin-bottom:14px;background:var(--card)}
+.prod-bol-cab{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.prod-bol-cab b{color:var(--bad);font-size:15px;margin-right:4px}
+.prod-bol-cab select{border:1px solid var(--line);background:var(--card);color:var(--text);font:600 13px Inter,system-ui,sans-serif;padding:6px 10px;border-radius:999px}
+.prod-copia{margin-left:auto;border:1px solid var(--line);background:var(--aba);color:var(--text);font:600 12px Inter,system-ui,sans-serif;padding:6px 12px;border-radius:999px;cursor:pointer}
+.bol-turno{margin:10px 0 4px}
+.bol-tcab{font-weight:700;font-size:14px;color:var(--text);margin-bottom:8px}
+.bol-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:8px}
+.bol-eq{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px}
+.bol-eq.zero{opacity:.65}
+.bol-nome{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 6px;margin-bottom:4px}
+.bol-nome span{color:var(--bad);font-weight:700}.bol-nome small{color:var(--muted);font-size:11px}
+.bol-tot{color:var(--bad);margin-left:auto}
+.bol-l{display:flex;justify-content:space-between;border-top:1px dashed var(--line);padding:2px 0}
+.bol-l span{color:var(--muted)}.bol-l b{font-variant-numeric:tabular-nums}
+.bol-l:first-of-type span{color:var(--accent);font-weight:600}
+.bol-sem{color:var(--bad);font-size:12px;font-weight:600;margin-top:2px}
+.bol-soma{font-weight:700;font-size:13px;margin:8px 0 2px;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.bol-soma .bol-tot{font-size:18px;margin-left:8px}
+.bol-geral{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}.bol-geral b{color:var(--bad);font-size:16px}
 .prod-rod{font-size:13px;color:var(--muted);margin:10px 2px 0}
 @media (max-width:900px){.prod-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.prod-barra select[data-eq]{margin-left:0;width:100%}}
 @media (max-width:520px){.prod-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -902,6 +922,12 @@ function montarProducao(c, d){
       <label class="prod-de">até <select data-ate>${DIAS.map((_, i) => optDia(i)).join('')}</select></label>
       <select data-eq aria-label="Equipe"></select>
     </div>
+    <div class="prod-bol">
+      <div class="prod-bol-cab"><b>Boletim de produção do dia</b>
+        <select data-bd aria-label="Dia do boletim">${DIAS.map((_, i) => optDia(i)).join('')}</select>
+        <button type="button" class="prod-copia">Copiar texto para o WhatsApp</button></div>
+      <div class="prod-bol-corpo"></div>
+    </div>
     <p class="prod-sup"></p>
     <div class="prod-kpis"></div>
     <div class="prod-graf"></div>
@@ -1019,6 +1045,48 @@ function montarProducao(c, d){
       l += `<rect x="${lx}" y="${ly - 9}" width="11" height="11" rx="2" fill="${cor[e.nome]}"/><text x="${lx + 16}" y="${ly}" fill="${css('--text')}">${escE(e.nome.length > 24 ? e.nome.slice(0, 23) + '…' : e.nome)}</text>`; });
     $p('.prod-cmp-linhas').innerHTML = l + '</svg>';
   }
+  // ----- boletim do dia, no formato do relatório dos supervisores -----
+  const ORD = {'Turno 1': 'Primeiro', 'Turno 2': 'Segundo', 'Turno 3': 'Terceiro'};
+  const nomeEq = n => { const m = /^TURNO\s*(\d+)\s*-\s*(\d+)/i.exec(n); return m ? `Equipe ${m[1]}.${m[2]}` : n; };
+  const dd = v => String(v).padStart(2, '0');
+  let diaB = Math.max(0, ND - 2);
+  const selB = $p('[data-bd]'); selB.value = diaB;
+  function boletim(){
+    const gs = G.filter(g => !grupo || g.nome === grupo);
+    const tot = {at: 0, im: 0, ob: 0, pr: 0, t: 0};
+    let html = '', txt = `Segue a produção das equipes no dia ${DIAS[diaB]}/${d.mes ? d.mes.replace('/20', '/') : mes}\n`;
+    gs.forEach(g => {
+      const es = E.filter(e => e.grupo === g.nome && (!equipe || e.nome === equipe));
+      if (!es.length) return;
+      const cab = g.nome.startsWith('Turno ') ? `${ORD[g.nome] || rotG(g.nome)} turno${g.horario ? ' de ' + g.horario : ''}` : rotG(g.nome);
+      const t = {at: 0, im: 0, ob: 0, pr: 0, t: 0};
+      txt += `\n${cab}${g.supervisor ? ' Supervisor ' + g.supervisor : ''}\n`;
+      const cards = es.map(e => {
+        const x = e.dias[diaB] || [], os = x[0] || 0, at = x[2] || 0, ob = x[7] || 0, pr = x[8] || 0, im = os - at - ob;
+        t.at += at; t.im += im; t.ob += ob; t.pr += pr; t.t += os;
+        txt += `\n${nomeEq(e.nome)} (TOTAL = ${dd(os)})\n  Atendidas = ${dd(at)}\n  Prioridade = ${dd(pr)}\n  Transf em Obra = ${dd(ob)}\n  Impossibilidades = ${dd(im)}\n`;
+        return `<div class="bol-eq${os ? '' : ' zero'}"><div class="bol-nome"><span>${escE(nomeEq(e.nome))}</span> <small>${escE(e.nome)}</small>
+          <b class="bol-tot">TOTAL = ${dd(os)}</b></div>
+          <div class="bol-l"><span>Atendidas</span><b>${dd(at)}</b></div><div class="bol-l"><span>Prioridade</span><b>${dd(pr)}</b></div>
+          <div class="bol-l"><span>Transf em Obra</span><b>${dd(ob)}</b></div><div class="bol-l"><span>Impossibilidades</span><b>${dd(im)}</b></div>
+          ${os ? '' : '<div class="bol-sem">Sem fechamento no dia</div>'}</div>`;
+      }).join('');
+      Object.keys(tot).forEach(k => tot[k] += t[k]);
+      const linhaT = `(ATENDIDAS = ${dd(t.at)}) – (IMPOSSIBILIDADE = ${dd(t.im)}) – (TRANSF EM OBRA = ${dd(t.ob)}) – (PRIORIDADE = ${dd(t.pr)})`;
+      txt += `\n${linhaT}\n(TOTAL = ${dd(t.t)})\n`;
+      html += `<div class="bol-turno"><div class="bol-tcab">${escE(cab)}${g.supervisor ? ` · Supervisor <b>${escE(g.supervisor)}</b>` : ''}</div>
+        <div class="bol-grade">${cards}</div>
+        <div class="bol-soma">${linhaT} <b class="bol-tot">(TOTAL = ${dd(t.t)})</b></div></div>`;
+    });
+    if (gs.length > 1) html += `<div class="bol-geral">Total do dia, todos os turnos: <b>${fmt(tot.t)}</b> OS · ${fmt(tot.at)} atendidas · ${fmt(tot.im)} impossibilidades · ${fmt(tot.ob)} transf. em obra · ${fmt(tot.pr)} prioridade</div>`;
+    $p('.prod-bol-corpo').innerHTML = html || '<p class="prod-rod">Nenhuma equipe neste filtro.</p>';
+    boletim.texto = txt;
+  }
+  selB.onchange = () => { diaB = +selB.value; boletim(); };
+  $p('.prod-copia').onclick = async () => {
+    try { await navigator.clipboard.writeText(boletim.texto); toastP('Texto copiado'); } catch (e) { toastP('Não consegui copiar'); }
+  };
+  const toastP = t => { const b = $p('.prod-copia'), o = b.textContent; b.textContent = t; setTimeout(() => b.textContent = o, 1800); };
   function desenha(){
     const doG = E.filter(e => !grupo || e.grupo === grupo);
     const escopo = equipe ? doG.filter(e => e.nome === equipe) : doG;
@@ -1047,7 +1115,7 @@ function montarProducao(c, d){
       <td class="r">${fmt(pz)}</td><td class="r">${fmt(soma(T, 'fora'))}</td><td class="r ipa ${os ? 'n' + faixa(100 * pz / os) : ''}">${os ? fmt(100 * pz / os, 2) + '%' : '—'}</td>
       <td class="r">${fmt(soma(T, 'exec'))}</td><td class="r">${fmt(soma(T, 'nexe'))}</td><td class="r">${fmt(soma(T, 'incl'))}</td><td class="r">${fmt(soma(T, 'ret'))}</td><td class="r">${fmt(soma(T, 'lum'))}</td><td class="r">${fmt(soma(T, 'rele'))}</td></tr>` : '';
     box.querySelectorAll('thead th[data-k]').forEach(th => { th.classList.toggle('ord', th.dataset.k === ordem); th.classList.toggle('asc', th.dataset.k === ordem && asc); });
-    comparar();
+    comparar(); boletim();
   }
   const marcaPeriodo = p => box.querySelectorAll('.periodo [data-p]').forEach(x => x.classList.toggle('ativo', x.dataset.p === p));
   box.querySelectorAll('.turnos button').forEach(b => b.onclick = () => {
