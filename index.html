@@ -439,9 +439,15 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 .bol-l span{color:var(--muted)}.bol-l b{font-variant-numeric:tabular-nums}
 .bol-l:first-of-type span{color:var(--accent);font-weight:600}
 .bol-sem{color:var(--bad);font-size:12px;font-weight:600;margin-top:2px}
-.bol-soma{font-weight:700;font-size:13px;margin:8px 0 2px;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
-.bol-soma .bol-tot{font-size:18px;margin-left:8px}
-.bol-geral{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}.bol-geral b{color:var(--bad);font-size:16px}
+.bol-eq.bol-resumo{--c:var(--navy);border:1px solid var(--navy);border-top:4px solid var(--bad);background:color-mix(in srgb,var(--navy) 8%,var(--card));font-weight:600}
+.bol-resumo .bol-nome span{color:var(--navy);font-weight:800}.bol-resumo .bol-nome span::before{display:none}
+.bol-resumo .bol-tot{font-size:16px}.bol-resumo .bol-l span{color:var(--text)!important}
+.bol-geral{margin-top:14px;display:grid;grid-template-columns:1.3fr repeat(5,1fr);gap:0;border:1px solid var(--line);border-top:4px solid var(--bad);border-radius:10px;overflow:hidden;background:var(--card)}
+.bol-geral > div{padding:10px 12px;border-left:1px solid var(--line)}.bol-geral > div:first-child{border-left:0}
+.bol-geral small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+.bol-geral b{font-size:20px;font-variant-numeric:tabular-nums;color:var(--text)}.bol-geral b.bol-tot{color:var(--bad);margin:0}
+.bol-gt{font-weight:800;color:var(--bad);font-size:15px;background:color-mix(in srgb,var(--bad) 6%,var(--card))}.bol-gt small{text-transform:none;letter-spacing:0}
+@media (max-width:720px){.bol-geral{grid-template-columns:repeat(3,1fr)}.bol-geral > div{border-top:1px solid var(--line)}}
 .prod-rod{font-size:13px;color:var(--muted);margin:10px 2px 0}
 @media (max-width:900px){@media (max-width:520px){</style>
 </head>
@@ -1030,10 +1036,15 @@ function montarProducao(c, d){
       const linhaT = `(ATENDIDAS = ${dd(t.at)}) – (IMPOSSIBILIDADE = ${dd(t.im)}) – (TRANSF EM OBRA = ${dd(t.ob)}) – (PRIORIDADE = ${dd(t.pr)})`;
       txt += `\n${linhaT}\n(TOTAL = ${dd(t.t)})\n`;
       html += `<div class="bol-turno"><div class="bol-tcab">${escE(cab)}${g.supervisor ? ` · Supervisor <b>${escE(g.supervisor)}</b>` : ''}</div>
-        <div class="bol-grade">${cards}</div>
-        <div class="bol-soma">${linhaT} <b class="bol-tot">(TOTAL = ${dd(t.t)})</b></div></div>`;
+        <div class="bol-grade">${cards}
+          <div class="bol-eq bol-resumo"><div class="bol-nome"><span>Total do turno</span><b class="bol-tot">TOTAL = ${dd(t.t)}</b></div>
+            <div class="bol-l"><span>Atendidas</span><b>${dd(t.at)}</b></div><div class="bol-l"><span>Prioridade</span><b>${dd(t.pr)}</b></div>
+            <div class="bol-l"><span>Transf em Obra</span><b>${dd(t.ob)}</b></div><div class="bol-l"><span>Impossibilidades</span><b>${dd(t.im)}</b></div></div>
+        </div></div>`;
     });
-    if (gs.length > 1) html += `<div class="bol-geral">Total do dia, todos os turnos: <b>${fmt(tot.t)}</b> OS · ${fmt(tot.at)} atendidas · ${fmt(tot.im)} impossibilidades · ${fmt(tot.ob)} transf. em obra · ${fmt(tot.pr)} prioridade</div>`;
+    if (gs.length > 1) html += `<div class="bol-geral"><div class="bol-gt">Total do dia<small>todos os turnos</small></div>
+      <div><small>TOTAL</small><b class="bol-tot">${fmt(tot.t)}</b></div><div><small>Atendidas</small><b>${fmt(tot.at)}</b></div><div><small>Prioridade</small><b>${fmt(tot.pr)}</b></div>
+      <div><small>Transf em Obra</small><b>${fmt(tot.ob)}</b></div><div><small>Impossibilidades</small><b>${fmt(tot.im)}</b></div></div>`;
     $p('.prod-bol-corpo').innerHTML = html || '<p class="prod-rod">Nenhuma equipe neste filtro.</p>';
     boletim.texto = txt;
   }
