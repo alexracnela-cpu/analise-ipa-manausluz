@@ -14,6 +14,17 @@ SUPERVISORES = {
 
 ORDEM_GRUPOS = ["Turno 1", "Turno 2", "Turno 3"]
 
+# Veículo de cada equipe (placa e altura do cesto), dos boletins dos supervisores (dez/2026).
+# Se o relatório do GisWorks trouxer uma coluna de placa/veículo, ela tem prioridade (placa mais usada no dia).
+VEICULOS = {
+    "TURNO 2-2": "5A65 · 13 m",
+    "TURNO 2-3": "5D29 · 13 m",
+    "TURNO 3-2": "4719 · 16 m",
+    "TURNO 3-4": "3D39 · 13 m",
+    "TURNO 3-5": "3D19 · 13 m",
+    "TURNO 3-6": "3J75 · 13 m",
+}
+
 # Equipes de apoio que entram no quadro (Alex, 18/12/2026: só a apoio 2 e a apoio 5). Busca pelo início do nome.
 APOIO_NO_QUADRO = ["EQUIPE APOIO 2", "EQUIPE APOIO 5"]
 
@@ -96,6 +107,9 @@ def montar(base, mat, ultimo, br, pc, insp=None):
         insp["dia_p"] = _dia_producao(insp)
     ins_n = insp.groupby(["equipe", "dia_p"]).size().to_dict()
     tem_area = "Área" in base
+    col_placa = next((c for c in base.columns
+                      if any(k in str(c).lower() for k in ("placa", "veículo", "veiculo"))
+                      and "motivo" not in str(c).lower()), None)
     mats = _materiais(base, mat)
     equipes = []
     for eq, g in base.groupby("equipe"):
@@ -105,15 +119,20 @@ def montar(base, mat, ultimo, br, pc, insp=None):
         por_dia = g.groupby("dia_p")
         # por dia: [0 OS, 1 fora, 2 executadas, 3 mat. incluído, 4 retirado, 5 luminárias, 6 relés,
         #           7 transf. em obra, 8 via especial, 9 inspeções, 10 concessionária, 11 encontrado normal]
-        dias, zonas = [], []
+        dias, zonas, placas = [], [], []
         for d in range(1, n_dias + 1):
             x = por_dia.get_group(d) if d in por_dia.groups else g.iloc[0:0]
             dias.append([len(x), int((~x["prazo"]).sum()), int(x["exec"].sum())] + mats.get((eq, d), [0, 0, 0, 0])
                         + [int(x["obra_t"].sum()), int(x["esp"].sum()), int(ins_n.get((eq, d), 0)),
                            int(x["conc"].sum()), int(x["normal"].sum())])
             zonas.append(_zona(x["Área"]) if tem_area else "")
+            if col_placa:
+                v = x[col_placa].dropna().astype(str).str.strip()
+                v = v[v != ""]
+                placas.append(v.mode().iloc[0] if len(v) else "")
         if _grupo(turno) in ORDEM_GRUPOS or turno == "Apoio":  # 3 turnos + apoio 2 e 5 (APOIO_NO_QUADRO)
-            equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias, "zonas": zonas})
+            equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias, "zonas": zonas,
+                            "veiculo": VEICULOS.get(str(eq).strip().upper(), ""), "placas": placas if any(placas) else []})
     equipes.sort(key=lambda e: (_ordem(e["grupo"]), e["nome"]))
     grupos = [g for g in ORDEM_GRUPOS + ["Apoio", "Obras"] if any(e["grupo"] == g for e in equipes)]
     dados = {

@@ -438,7 +438,7 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 .bol-l{display:flex;justify-content:space-between;border-top:1px dashed var(--line);padding:2px 0}
 .bol-l span{color:var(--muted)}.bol-l b{font-variant-numeric:tabular-nums}
 .bol-l:first-of-type span{color:var(--accent);font-weight:600}
-.bol-zona{font-size:12px;color:var(--muted);margin:-2px 0 4px}.bol-zona b{color:var(--bad)}
+.bol-zona{font-size:12px;color:var(--muted);margin:-2px 0 4px}.bol-zona i{font-style:normal;opacity:.7}.bol-zona b{color:var(--bad)}
 .bol-sem{color:var(--bad);font-size:12px;font-weight:600;margin-top:2px}
 .bol-eq.bol-resumo{--c:var(--navy);border:1px solid var(--navy);border-top:4px solid var(--bad);background:color-mix(in srgb,var(--navy) 8%,var(--card));font-weight:600}
 .bol-resumo .bol-nome span{color:var(--navy);font-weight:800}.bol-resumo .bol-nome span::before{display:none}
@@ -1031,11 +1031,11 @@ function montarProducao(c, d){
       const t = zero();
       txt += `\n${cab}${g.supervisor ? ' Supervisor ' + g.supervisor : ''}\n`;
       const cards = es.map(e => {
-        const v = linhaDia(e.dias[diaB]), zona = (e.zonas || [])[diaB] || '';
+        const v = linhaDia(e.dias[diaB]), zona = (e.zonas || [])[diaB] || '', veic = (e.placas || [])[diaB] || e.veiculo || '';
         soma2(t, v);
-        txt += `\n${nomeEq(e.nome).toUpperCase()}${zona ? '\nZONA: ' + zona : ''}\n` + LINHAS.map(([k, n]) => `  ${n} = ${dd(v[k])}`).join('\n') + `\n  Total = ${dd(v.t)}\n`;
+        txt += `\n${nomeEq(e.nome).toUpperCase()}${veic ? ' – ' + veic : ''}${zona ? '\nZONA: ' + zona : ''}\n` + LINHAS.map(([k, n]) => `  ${n} = ${dd(v[k])}`).join('\n') + `\n  Total = ${dd(v.t)}\n`;
         return `<div class="bol-eq${v.t ? '' : ' zero'}" style="--c:${COR[e.nome]}"><div class="bol-nome"><span>${escE(nomeEq(e.nome))}</span>${nomeEq(e.nome) !== e.nome ? ` <small>${escE(e.nome)}</small>` : ''}
-          <b class="bol-tot">TOTAL = ${dd(v.t)}</b></div>${zona ? `<div class="bol-zona"><b>ZONA:</b> ${escE(zona)}</div>` : ''}
+          <b class="bol-tot">TOTAL = ${dd(v.t)}</b></div><div class="bol-zona"><b>VEÍCULO:</b> ${veic ? escE(veic) : '<i>não informado</i>'}</div>${zona ? `<div class="bol-zona"><b>ZONA:</b> ${escE(zona)}</div>` : ''}
           ${linhasHtml(v)}${v.t ? '' : '<div class="bol-sem">Sem fechamento no dia</div>'}</div>`;
       }).join('');
       soma2(tot, t);
