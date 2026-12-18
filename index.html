@@ -1034,18 +1034,18 @@ function montarProducao(c, d){
         const v = linhaDia(e.dias[diaB]), zona = (e.zonas || [])[diaB] || '';
         soma2(t, v);
         txt += `\n${nomeEq(e.nome).toUpperCase()}${zona ? '\nZONA: ' + zona : ''}\n` + LINHAS.map(([k, n]) => `  ${n} = ${dd(v[k])}`).join('\n') + `\n  Total = ${dd(v.t)}\n`;
-        return `<div class="bol-eq${v.t ? '' : ' zero'}" style="--c:${COR[e.nome]}"><div class="bol-nome"><span>${escE(nomeEq(e.nome))}</span> <small>${escE(e.nome)}</small>
+        return `<div class="bol-eq${v.t ? '' : ' zero'}" style="--c:${COR[e.nome]}"><div class="bol-nome"><span>${escE(nomeEq(e.nome))}</span>${nomeEq(e.nome) !== e.nome ? ` <small>${escE(e.nome)}</small>` : ''}
           <b class="bol-tot">TOTAL = ${dd(v.t)}</b></div>${zona ? `<div class="bol-zona"><b>ZONA:</b> ${escE(zona)}</div>` : ''}
           ${linhasHtml(v)}${v.t ? '' : '<div class="bol-sem">Sem fechamento no dia</div>'}</div>`;
       }).join('');
       soma2(tot, t);
-      txt += `\nTOTAL DO TURNO: ` + LINHAS.map(([k, n]) => `${n} = ${dd(t[k])}`).join(' – ') + `\n(TOTAL = ${dd(t.t)})\n`;
+      txt += `\nTOTAL ${g.nome.startsWith('Turno ') ? 'DO TURNO' : 'DO APOIO'}: ` + LINHAS.map(([k, n]) => `${n} = ${dd(t[k])}`).join(' – ') + `\n(TOTAL = ${dd(t.t)})\n`;
       html += `<div class="bol-turno"><div class="bol-tcab">${escE(cab)}${g.supervisor ? ` · Supervisor <b>${escE(g.supervisor)}</b>` : ''}</div>
         <div class="bol-grade">${cards}
-          <div class="bol-eq bol-resumo"><div class="bol-nome"><span>Total do turno</span><b class="bol-tot">TOTAL = ${dd(t.t)}</b></div>${linhasHtml(t)}</div>
+          <div class="bol-eq bol-resumo"><div class="bol-nome"><span>${g.nome.startsWith('Turno ') ? 'Total do turno' : 'Total do apoio'}</span><b class="bol-tot">TOTAL = ${dd(t.t)}</b></div>${linhasHtml(t)}</div>
         </div></div>`;
     });
-    if (gs.length > 1) html += `<div class="bol-geral"><div class="bol-gt">Total do dia<small>todos os turnos</small></div>
+    if (gs.length > 1) html += `<div class="bol-geral"><div class="bol-gt">Total do dia<small>turnos e apoio</small></div>
       <div><small>TOTAL</small><b class="bol-tot">${fmt(tot.t)}</b></div>${LINHAS.map(([k, n]) => `<div><small>${n}</small><b>${fmt(tot[k])}</b></div>`).join('')}</div>`;
     $p('.prod-bol-corpo').innerHTML = html || '<p class="prod-rod">Nenhuma equipe neste filtro.</p>';
     boletim.texto = txt;

@@ -107,7 +107,7 @@ def montar(base, mat, ultimo, br, pc, insp=None):
                         + [int(x["obra_t"].sum()), int(x["esp"].sum()), int(ins_n.get((eq, d), 0)),
                            int(x["conc"].sum()), int(x["normal"].sum())])
             zonas.append(_zona(x["Área"]) if tem_area else "")
-        if _grupo(turno) in ORDEM_GRUPOS:  # só as equipes de manutenção dos turnos (sem obra e sem apoio)
+        if _grupo(turno) != "Obras":  # equipes dos 3 turnos e de apoio (as de obra ficam fora)
             equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias, "zonas": zonas})
     equipes.sort(key=lambda e: (_ordem(e["grupo"]), e["nome"]))
     grupos = [g for g in ORDEM_GRUPOS + ["Apoio", "Obras"] if any(e["grupo"] == g for e in equipes)]
@@ -119,7 +119,7 @@ def montar(base, mat, ultimo, br, pc, insp=None):
 
     # versão em texto (doc e site sem JavaScript): resumo por turno
     S = ["## Produção por equipe",
-         "OS fechadas no mês pelas equipes de manutenção dos 3 turnos (sem equipes de obra e de apoio), na mesma base do IPA "
+         "OS fechadas no mês pelas equipes dos 3 turnos e de apoio (sem as equipes de obra), na mesma base do IPA "
          "(sem origem Obra). As inspeções não entram no IPA, mas entram no boletim de produção do dia. "
          "Materiais em unidades, só das OS da base, atribuídos à equipe do último fechamento. "
          "O 3º turno (22h às 07h24) conta a madrugada no dia em que o turno começou.",
