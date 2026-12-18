@@ -1,10 +1,10 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "18/12/2026 10h04",
+ "atualizado_em": "18/12/2026 11h04",
  "periodo": "01/12 a 18/12/2026",
  "mes": "12/2026",
- "os_fechadas": 2730,
- "no_prazo": 2666,
+ "os_fechadas": 2731,
+ "no_prazo": 2667,
  "fora_do_prazo": 64,
  "ipa": 97.66,
  "nota": "1,0",
@@ -99,7 +99,7 @@
   },
   {
    "dia": "18",
-   "os": 100,
+   "os": 101,
    "atrasos": 1
   }
  ],
@@ -142,7 +142,7 @@
     0
    ],
    "OBRAS LEVES - 05 - MOT. EDUARDO": [
-    50,
+    51,
     0
    ],
    "TURNO 1-1": [
@@ -198,11 +198,11 @@
     5
    ]
   },
-  "abertas": 210,
+  "abertas": 221,
   "vencidas": 10,
   "venc_esp": 2,
-  "sem_equipe": 133,
-  "venc_sem_equipe": 10,
+  "sem_equipe": 37,
+  "venc_sem_equipe": 9,
   "esp": [
    94.86,
    98.07
@@ -13583,7 +13583,7 @@
     "216455",
     "RUA DOUTOR THOMAS",
     "25/10, 12/12",
-    "TURNO 1-3, TURNO 1-1"
+    "TURNO 1-3, TURNO 2-1"
    ],
    [
     -3.08139,
@@ -26212,7 +26212,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-18T10:04:00-04:00",
+  "atualizado": "2026-12-18T11:04:00-04:00",
   "abertas": [
    {
     "os": "510517",
@@ -26259,8 +26259,8 @@
     "ab": "2026-12-17T20:12:00-04:00",
     "venc": "2026-12-18T20:12:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "511384",
@@ -26271,8 +26271,8 @@
     "ab": "2026-12-16T21:11:00-04:00",
     "venc": "2026-12-18T21:11:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511386",
@@ -26295,8 +26295,8 @@
     "ab": "2026-12-18T08:35:00-04:00",
     "venc": "2026-12-19T08:35:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511768",
@@ -26307,8 +26307,8 @@
     "ab": "2026-12-18T08:36:00-04:00",
     "venc": "2026-12-19T08:36:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511776",
@@ -26319,8 +26319,8 @@
     "ab": "2026-12-18T08:44:00-04:00",
     "venc": "2026-12-19T08:44:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511510",
@@ -26331,8 +26331,8 @@
     "ab": "2026-12-17T11:50:00-04:00",
     "venc": "2026-12-19T11:50:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511511",
@@ -26343,8 +26343,8 @@
     "ab": "2026-12-17T11:51:00-04:00",
     "venc": "2026-12-19T11:51:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511512",
@@ -26355,8 +26355,8 @@
     "ab": "2026-12-17T11:51:00-04:00",
     "venc": "2026-12-19T11:51:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511513",
@@ -26367,8 +26367,8 @@
     "ab": "2026-12-17T11:52:00-04:00",
     "venc": "2026-12-19T11:52:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511514",
@@ -26379,8 +26379,8 @@
     "ab": "2026-12-17T11:53:00-04:00",
     "venc": "2026-12-19T11:53:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511517",
@@ -26391,8 +26391,8 @@
     "ab": "2026-12-17T11:57:00-04:00",
     "venc": "2026-12-19T11:57:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511587",
@@ -26403,8 +26403,8 @@
     "ab": "2026-12-17T18:52:00-04:00",
     "venc": "2026-12-19T18:52:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "511590",
@@ -26415,8 +26415,8 @@
     "ab": "2026-12-17T18:55:00-04:00",
     "venc": "2026-12-19T18:55:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "511598",
@@ -26427,8 +26427,8 @@
     "ab": "2026-12-17T18:57:00-04:00",
     "venc": "2026-12-19T18:57:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "511601",
@@ -26439,8 +26439,8 @@
     "ab": "2026-12-17T19:03:00-04:00",
     "venc": "2026-12-19T19:03:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "511608",
@@ -26451,8 +26451,8 @@
     "ab": "2026-12-17T19:29:00-04:00",
     "venc": "2026-12-19T19:29:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511609",
@@ -26463,8 +26463,8 @@
     "ab": "2026-12-17T19:33:00-04:00",
     "venc": "2026-12-19T19:33:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-2",
+    "status": "Andamento"
    },
    {
     "os": "511619",
@@ -26475,8 +26475,8 @@
     "ab": "2026-12-17T20:12:00-04:00",
     "venc": "2026-12-19T20:12:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "511630",
@@ -26487,8 +26487,8 @@
     "ab": "2026-12-17T20:31:00-04:00",
     "venc": "2026-12-19T20:31:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-3",
+    "status": "Andamento"
    },
    {
     "os": "511637",
