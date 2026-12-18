@@ -621,7 +621,10 @@ def analisar(df, mat, abertas, agora, ant):
 
     # ---------- PRODUÇÃO POR EQUIPE (quadro com filtros no site; nunca derruba o IPA) ----------
     try:
-        sec_prod, R_prod = producao.montar(base, mat, ultimo, br, pc)
+        insp = dfm[(dfm["Tipo"] == "Inspeção") & sem_obra_mask(dfm)].copy()
+        insp["equipe"] = insp["Equipe"].astype(str).str.strip()
+        insp["turno"] = insp["Equipe"].map(turno_de)
+        sec_prod, R_prod = producao.montar(base, mat, ultimo, br, pc, insp)
         S.append(sec_prod)
     except Exception as e:
         R_prod = None

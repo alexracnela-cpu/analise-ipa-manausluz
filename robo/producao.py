@@ -62,27 +62,53 @@ def _materiais(base, mat):
     return out
 
 
-def montar(base, mat, ultimo, br, pc):
-    """base = OS do IPA (colunas equipe, turno, prazo, exec, esp, fech). Devolve (markdown, dados do site)."""
+def _dia_producao(d):
+    """Dia de produção: a madrugada do 3º turno conta no dia em que o turno começou."""
+    madrugada = d["turno"].eq("Turno 3") & (d["fech"].dt.hour < VIRADA_3T)
+    dia = (d["fech"] - pd.to_timedelta(madrugada.astype(int), unit="D")).dt.day
+    return dia.where(d["fech"].dt.day >= dia, 1)  # madrugada do dia 01 (turno começou no mês anterior)
+
+
+def _zona(s):
+    v = s.dropna().astype(str).str.strip()
+    v = v[v.str.upper().str.startswith("ZONA")]
+    return v.mode().iloc[0].title() if len(v) else ""
+
+
+def montar(base, mat, ultimo, br, pc, insp=None):
+    """base = OS do IPA (colunas equipe, turno, prazo, exec, esp, fech); insp = inspeções fechadas no mês
+    (colunas equipe, turno, fech), que entram só no boletim de produção. Devolve (markdown, dados do site)."""
     n_dias = ultimo.day
     base = base.copy()
-    madrugada = base["turno"].eq("Turno 3") & (base["fech"].dt.hour < VIRADA_3T)
-    base["dia_p"] = (base["fech"] - pd.to_timedelta(madrugada.astype(int), unit="D")).dt.day
-    base.loc[base["fech"].dt.day < base["dia_p"], "dia_p"] = 1  # madrugada do dia 01 (turno começou no mês anterior)
+    base["dia_p"] = _dia_producao(base)
     mot = base.get("Motivos não realização", pd.Series("", index=base.index)).fillna("").astype(str).str.lower()
-    base["obra_t"] = ~base["exec"] & mot.str.contains("transformar em obra")
+    nexe = ~base["exec"]
+    base["obra_t"] = nexe & mot.str.contains("transformar em obra")
+    base["conc"] = nexe & mot.str.contains("concession|fornecimento de energia")
+    base["normal"] = nexe & mot.str.contains("encontrado normal")
+    if insp is None or insp.empty:
+        insp = pd.DataFrame(columns=["equipe", "dia_p"])
+    else:
+        insp = insp.copy()
+        insp["dia_p"] = _dia_producao(insp)
+    ins_n = insp.groupby(["equipe", "dia_p"]).size().to_dict()
+    tem_area = "Área" in base
     mats = _materiais(base, mat)
     equipes = []
     for eq, g in base.groupby("equipe"):
         turno = g["turno"].iloc[0]
         por_dia = g.groupby("dia_p")
-        dias = []  # por dia: [OS, fora, executadas, mat. incluído, retirado, luminárias, relés, transf. em obra, via especial]
+        # por dia: [0 OS, 1 fora, 2 executadas, 3 mat. incluído, 4 retirado, 5 luminárias, 6 relés,
+        #           7 transf. em obra, 8 via especial, 9 inspeções, 10 concessionária, 11 encontrado normal]
+        dias, zonas = [], []
         for d in range(1, n_dias + 1):
             x = por_dia.get_group(d) if d in por_dia.groups else g.iloc[0:0]
             dias.append([len(x), int((~x["prazo"]).sum()), int(x["exec"].sum())] + mats.get((eq, d), [0, 0, 0, 0])
-                        + [int(x["obra_t"].sum()), int(x["esp"].sum())])
+                        + [int(x["obra_t"].sum()), int(x["esp"].sum()), int(ins_n.get((eq, d), 0)),
+                           int(x["conc"].sum()), int(x["normal"].sum())])
+            zonas.append(_zona(x["Área"]) if tem_area else "")
         if _grupo(turno) in ORDEM_GRUPOS:  # só as equipes de manutenção dos turnos (sem obra e sem apoio)
-            equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias})
+            equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias, "zonas": zonas})
     equipes.sort(key=lambda e: (_ordem(e["grupo"]), e["nome"]))
     grupos = [g for g in ORDEM_GRUPOS + ["Apoio", "Obras"] if any(e["grupo"] == g for e in equipes)]
     dados = {
@@ -93,7 +119,8 @@ def montar(base, mat, ultimo, br, pc):
 
     # versão em texto (doc e site sem JavaScript): resumo por turno
     S = ["## Produção por equipe",
-         "OS fechadas no mês pelas equipes de manutenção dos 3 turnos (sem equipes de obra e de apoio), na mesma base do IPA (sem origem Obra e sem inspeções). "
+         "OS fechadas no mês pelas equipes de manutenção dos 3 turnos (sem equipes de obra e de apoio), na mesma base do IPA "
+         "(sem origem Obra). As inspeções não entram no IPA, mas entram no boletim de produção do dia. "
          "Materiais em unidades, só das OS da base, atribuídos à equipe do último fechamento. "
          "O 3º turno (22h às 07h24) conta a madrugada no dia em que o turno começou.",
          "<!-- PRODUCAO -->"]
