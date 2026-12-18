@@ -14,6 +14,9 @@ SUPERVISORES = {
 
 ORDEM_GRUPOS = ["Turno 1", "Turno 2", "Turno 3"]
 
+# Equipes de apoio que entram no quadro (Alex, 18/12/2026: só a apoio 2 e a apoio 5). Busca pelo início do nome.
+APOIO_NO_QUADRO = ["EQUIPE APOIO 2", "EQUIPE APOIO 5"]
+
 # Horário de cada turno (Alex, 17/12/2026). Os turnos se sobrepõem, mas a OS vai para o turno pela equipe
 # que fechou (prefixo TURNO x-y), não pela hora. O 3º turno vira a noite: o que ele fecha de madrugada
 # (antes de VIRADA_3T h) conta no dia em que o turno começou (turno de 16/12 22h às 17/12 07h24 = dia 16).
@@ -97,6 +100,8 @@ def montar(base, mat, ultimo, br, pc, insp=None):
     equipes = []
     for eq, g in base.groupby("equipe"):
         turno = g["turno"].iloc[0]
+        if str(eq).upper().startswith(tuple(APOIO_NO_QUADRO)):
+            turno = "Apoio"
         por_dia = g.groupby("dia_p")
         # por dia: [0 OS, 1 fora, 2 executadas, 3 mat. incluído, 4 retirado, 5 luminárias, 6 relés,
         #           7 transf. em obra, 8 via especial, 9 inspeções, 10 concessionária, 11 encontrado normal]
@@ -107,7 +112,7 @@ def montar(base, mat, ultimo, br, pc, insp=None):
                         + [int(x["obra_t"].sum()), int(x["esp"].sum()), int(ins_n.get((eq, d), 0)),
                            int(x["conc"].sum()), int(x["normal"].sum())])
             zonas.append(_zona(x["Área"]) if tem_area else "")
-        if _grupo(turno) != "Obras":  # equipes dos 3 turnos e de apoio (as de obra ficam fora)
+        if _grupo(turno) in ORDEM_GRUPOS or turno == "Apoio":  # 3 turnos + apoio 2 e 5 (APOIO_NO_QUADRO)
             equipes.append({"nome": eq, "grupo": _grupo(turno), "dias": dias, "zonas": zonas})
     equipes.sort(key=lambda e: (_ordem(e["grupo"]), e["nome"]))
     grupos = [g for g in ORDEM_GRUPOS + ["Apoio", "Obras"] if any(e["grupo"] == g for e in equipes)]
@@ -119,7 +124,7 @@ def montar(base, mat, ultimo, br, pc, insp=None):
 
     # versão em texto (doc e site sem JavaScript): resumo por turno
     S = ["## Produção por equipe",
-         "OS fechadas no mês pelas equipes dos 3 turnos e de apoio (sem as equipes de obra), na mesma base do IPA "
+         "OS fechadas no mês pelas equipes dos 3 turnos e pelas equipes de apoio 2 e 5, na mesma base do IPA "
          "(sem origem Obra). As inspeções não entram no IPA, mas entram no boletim de produção do dia. "
          "Materiais em unidades, só das OS da base, atribuídos à equipe do último fechamento. "
          "O 3º turno (22h às 07h24) conta a madrugada no dia em que o turno começou.",
