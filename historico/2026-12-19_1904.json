@@ -1,12 +1,12 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "19/12/2026 18h03",
+ "atualizado_em": "19/12/2026 19h04",
  "periodo": "01/12 a 19/12/2026",
  "mes": "12/2026",
- "os_fechadas": 2976,
- "no_prazo": 2902,
+ "os_fechadas": 2978,
+ "no_prazo": 2904,
  "fora_do_prazo": 74,
- "ipa": 97.51,
+ "ipa": 97.52,
  "nota": "1,0",
  "ipa_anterior": 97.7,
  "atualizado_anterior": "18/12/2026 23h03",
@@ -104,7 +104,7 @@
   },
   {
    "dia": "19",
-   "os": 149,
+   "os": 151,
    "atrasos": 8
   }
  ],
@@ -171,7 +171,7 @@
     16
    ],
    "TURNO 2-1": [
-    160,
+    162,
     8
    ],
    "TURNO 2-2": [
@@ -207,16 +207,16 @@
     7
    ]
   },
-  "abertas": 95,
-  "vencidas": 16,
+  "abertas": 110,
+  "vencidas": 20,
   "venc_esp": 5,
-  "sem_equipe": 78,
-  "venc_sem_equipe": 13,
+  "sem_equipe": 95,
+  "venc_sem_equipe": 17,
   "esp": [
    94.26,
    97.97
   ],
-  "erros": 24.4,
+  "erros": 24.3,
   "reinc_pontos": 2196,
   "reinc_os": 5285,
   "reinc_3mais": 571,
@@ -13892,7 +13892,7 @@
     "216455",
     "RUA DOUTOR THOMAS",
     "25/10, 12/12",
-    "TURNO 1-3, TURNO 2-1"
+    "TURNO 1-3, TURNO 1-1"
    ],
    [
     -3.08139,
@@ -20527,8 +20527,8 @@
     1,
     "150875",
     "ROTATORIA DA AVENIDA COMENDADOR JOSE CRUZ",
-    "23/10, 18/12, 19/12",
-    "TURNO 2-4, TURNO 1-2, TURNO 2-1"
+    "23/10, 19/12, 19/12",
+    "TURNO 2-4, TURNO 2-1"
    ],
    [
     -3.01225,
@@ -26581,7 +26581,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-19T18:03:00-04:00",
+  "atualizado": "2026-12-19T19:04:00-04:00",
   "abertas": [
    {
     "os": "510517",
@@ -28340,13 +28340,13 @@
       0
      ],
      [
-      7,
+      9,
       0,
-      4,
-      12,
-      6,
+      5,
+      13,
+      7,
       2,
-      4,
+      5,
       0,
       0,
       0,
