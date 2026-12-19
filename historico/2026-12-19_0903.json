@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "19/12/2026 08h03",
+ "atualizado_em": "19/12/2026 09h03",
  "periodo": "01/12 a 19/12/2026",
  "mes": "12/2026",
  "os_fechadas": 2918,
@@ -110,7 +110,7 @@
  ],
  "auto": true,
  "extra": {
-  "ritmo": 2.4,
+  "ritmo": 2.3,
   "fila_demais": 10.6,
   "sem_exec": 26.3,
   "equipes": {
@@ -208,10 +208,10 @@
    ]
   },
   "abertas": 112,
-  "vencidas": 17,
+  "vencidas": 18,
   "venc_esp": 7,
   "sem_equipe": 39,
-  "venc_sem_equipe": 9,
+  "venc_sem_equipe": 10,
   "esp": [
    95.01,
    98.01
@@ -26473,7 +26473,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-19T08:03:00-04:00",
+  "atualizado": "2026-12-19T09:03:00-04:00",
   "abertas": [
    {
     "os": "510517",
