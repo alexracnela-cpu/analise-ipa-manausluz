@@ -450,7 +450,38 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
 .bol-gt{font-weight:800;color:var(--bad);font-size:15px;background:color-mix(in srgb,var(--bad) 6%,var(--card))}.bol-gt small{text-transform:none;letter-spacing:0}
 @media (max-width:900px){.bol-geral{grid-template-columns:repeat(4,1fr)}.bol-geral > div{border-top:1px solid var(--line)}}
 .prod-rod{font-size:13px;color:var(--muted);margin:10px 2px 0}
-@media (max-width:900px){@media (max-width:520px){</style>
+/* ===== páginas (Painel + seções da análise) ===== */
+.paginas{display:flex;gap:6px;flex-wrap:wrap;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:6px;margin-bottom:16px;
+  box-shadow:0 6px 18px var(--sombra);position:sticky;top:8px;z-index:20;backdrop-filter:blur(6px)}
+.paginas a{display:flex;align-items:center;gap:7px;padding:8px 13px;border-radius:8px;color:var(--titulo);text-decoration:none;font:600 13.5px Inter,system-ui,sans-serif;white-space:nowrap}
+.paginas a svg{width:16px;height:16px;flex:none;opacity:.8}
+.paginas a:hover{background:var(--hover)}
+.paginas a.ativa{background:var(--th);color:#fff}
+.paginas a.ativa svg{opacity:1}
+.paginas a .qt{font-size:10.5px;font-weight:700;border-radius:999px;padding:1px 7px;background:var(--bad);color:#fff}
+body[data-pag]:not([data-pag="inicio"]) #kpis,body[data-pag]:not([data-pag="inicio"]) #grafico,body[data-pag]:not([data-pag="inicio"]) #atalhos{display:none}
+body[data-pag="inicio"] #conteudo{display:none}
+#conteudo .pagina{display:none}
+#conteudo .pagina.ativa{display:block}
+#conteudo .pagina > :first-child,#conteudo .pagina > section:first-child > h2:first-child{margin-top:0}
+.atalhos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.atalho{display:flex;gap:12px;align-items:flex-start;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+  text-decoration:none;color:var(--text);box-shadow:0 6px 18px var(--sombra);transition:transform .12s,border-color .12s}
+.atalho:hover{transform:translateY(-2px);border-color:var(--accent)}
+.atalho .ic{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:var(--th);color:#fff;flex:none}
+.atalho .ic svg{width:19px;height:19px}
+.atalho b{display:block;color:var(--titulo);font-size:14.5px;margin-bottom:2px}
+.atalho span{display:block;color:var(--muted);font-size:12.5px;line-height:1.4}
+.atalho .dado{margin-top:6px;color:var(--titulo);font-weight:600}
+.atalho .dado.ruim{color:var(--bad)}
+.pag-rodape{display:flex;justify-content:space-between;gap:12px;margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:13px}
+.pag-rodape a{color:var(--accent);text-decoration:none;font-weight:600}
+.pag-rodape a:hover{text-decoration:underline}
+@media (max-width:1100px){.atalhos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.atalhos{grid-template-columns:1fr}
+  .paginas{flex-wrap:nowrap;overflow-x:auto;top:0;border-radius:10px;scrollbar-width:none}.paginas::-webkit-scrollbar{display:none}
+  .paginas a{padding:8px 11px;font-size:13px}}
+</style>
 </head>
 <body>
 <!-- ============ ENTRAR ============ -->
@@ -537,8 +568,10 @@ html.natal footer::after{content:"🎄 Boas Festas! — Equipe Manaus Luz";displ
     <nav class="abas" id="abas"></nav>
   </aside>
   <main id="principal">
+    <nav class="paginas" id="paginas" aria-label="Páginas"></nav>
     <section class="kpis" id="kpis"></section>
     <section class="card" id="grafico" aria-label="Gráfico do IPA acumulado"></section>
+    <section class="atalhos" id="atalhos" aria-label="Outras páginas"></section>
     <article class="card" id="conteudo"></article>
   </main>
 </div>
@@ -657,6 +690,101 @@ function grafico(d){
 }
 
 let INDICE=[], ULTIMO=null;
+// ===== páginas: o Painel (cartões + gráfico) abre primeiro; o resto da análise fica dividido por assunto =====
+// Cada seção "## ..." do texto vai para a página cujo padrão casa com o título; seção nova sem padrão fica na página anterior.
+const IC = {
+  inicio:'<path d="M3 13h8V3H3zM13 21h8V11h-8zM3 21h8v-6H3zM13 3v6h8V3z"/>',
+  resumo:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',
+  ipa:'<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/>',
+  abertas:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  equipes:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5c2.4.2 4 1.8 4.5 4.5"/>',
+  materiais:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+  reinc:'<path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'
+};
+const PAGINAS = [
+  {id:'inicio',    nome:'Painel'},
+  {id:'resumo',    nome:'Resumo e plano', re:/resumo executivo|plano de a[cç][aã]o/i,
+   desc:'Resumo executivo, atrasos de ontem e de hoje, alerta do dia, meta do mês e plano de ação.'},
+  {id:'ipa',       nome:'Análise do IPA', re:/recortes|causa raiz|metas e premissas/i,
+   desc:'IPA por origem, prioridade, zona e execução; causa raiz fila x campo; metas e premissas.'},
+  {id:'abertas',   nome:'OS em aberto', re:/reclamantes especiais|backlog/i,
+   desc:'Reclamantes especiais (UGPM e AGEMAN), backlog atual e orçamento de atrasos do mês.'},
+  {id:'equipes',   nome:'Equipes', re:/turnos e equipes|produ[cç][aã]o por equipe/i,
+   desc:'Boletim de produção do dia, IPA por turno e equipe, motivos de não execução e OS repetidas.'},
+  {id:'materiais', nome:'Materiais', re:/materiais/i,
+   desc:'Materiais incluídos e retirados e erros de lançamento por equipe.'},
+  {id:'reinc',     nome:'Reincidência', re:/reincid[eê]ncia/i,
+   desc:'Mapa dos pontos com mais de uma OS nos últimos 90 dias.'}
+];
+let PAG = 'inicio';
+const svgIc = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
+function hashDe(pag, id){
+  const v = id && INDICE.length && id !== INDICE[0].id ? id : '';
+  return pag === 'inicio' ? (v ? '#' + v : '') : '#' + pag + (v ? '/' + v : '');
+}
+function lerHash(){
+  const [a, b] = location.hash.slice(1).split('/');
+  if (PAGINAS.some(p => p.id === a)) return {pag:a, id:b || null};
+  return {pag:'inicio', id:a || null};
+}
+function dividirPaginas(c){
+  const caixas = {};
+  PAGINAS.slice(1).forEach(p => { const div = document.createElement('div'); div.className = 'pagina'; div.dataset.pag = p.id; caixas[p.id] = div; });
+  let atual = 'resumo';
+  [...c.children].forEach(el => {
+    const h = el.tagName === 'H2' ? el : (el.firstElementChild && el.firstElementChild.tagName === 'H2' ? el.firstElementChild : null);
+    if (h) { const p = PAGINAS.find(x => x.re && x.re.test(h.textContent)); if (p) atual = p.id; }
+    caixas[atual].appendChild(el);
+  });
+  c.innerHTML = '';
+  PAGINAS.slice(1).forEach((p, i) => {
+    const div = caixas[p.id];
+    if (!div.children.length) { div.innerHTML = '<p class="nota-plano">Esta atualização não tem esta parte da análise.</p>'; }
+    const ant = PAGINAS[i], prox = PAGINAS[i + 2];
+    div.insertAdjacentHTML('beforeend', `<nav class="pag-rodape"><a href="#" data-ir="${ant.id}">← ${ant.nome}</a>${prox ? `<a href="#" data-ir="${prox.id}">${prox.nome} →</a>` : '<span></span>'}</nav>`);
+    c.appendChild(div);
+  });
+}
+function montarPaginas(d){
+  const x = d.extra || {}, E = d.especiais || {};
+  const n = v => v == null ? null : fmt(v);
+  const atrasEsp = (E.abertas || []).filter(o => o.venc && new Date(o.venc).getTime() < Date.now()).length;
+  document.getElementById('paginas').innerHTML = PAGINAS.map(p =>
+    `<a href="#" data-ir="${p.id}"${p.id === PAG ? ' class="ativa" aria-current="page"' : ''}>${svgIc(p.id)}${p.nome}${p.id === 'abertas' && x.vencidas ? `<span class="qt" title="OS em aberto já vencidas">${fmt(x.vencidas)}</span>` : ''}</a>`).join('');
+  const dado = {
+    resumo: `IPA ${fmt(100 * d.no_prazo / d.os_fechadas, 2)}% · nota ${d.nota}`,
+    ipa: `${n(d.fora_do_prazo)} OS fora do prazo no mês`,
+    abertas: x.abertas != null ? `${n(x.abertas)} em aberto · ${n(x.vencidas)} vencidas` + (atrasEsp ? ` · ${atrasEsp} de especiais atrasadas` : '') : '',
+    equipes: d.producao && d.producao.equipes ? `${d.producao.equipes.length} equipes no quadro` : '',
+    materiais: '', reinc: d.reinc && d.reinc.pontos ? `${n(d.reinc.pontos.length)} pontos com 2 ou mais OS` : ''
+  };
+  const ruim = {abertas: !!x.vencidas};
+  document.getElementById('atalhos').innerHTML = PAGINAS.slice(1).map(p =>
+    `<a class="atalho" href="#" data-ir="${p.id}"><span class="ic">${svgIc(p.id)}</span><span><b>${p.nome}</b><span>${p.desc}</span>${dado[p.id] ? `<span class="dado${ruim[p.id] ? ' ruim' : ''}">${dado[p.id]}</span>` : ''}</span></a>`).join('');
+}
+function irPagina(pag, rolar){
+  if (!PAGINAS.some(p => p.id === pag)) pag = 'inicio';
+  PAG = pag;
+  document.body.dataset.pag = pag;
+  document.querySelectorAll('#paginas a').forEach(a => { const at = a.dataset.ir === pag; a.classList.toggle('ativa', at); if (at) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('#conteudo .pagina').forEach(div => div.classList.toggle('ativa', div.dataset.pag === pag));
+  const id = document.querySelector('.aba.ativa') && document.querySelector('.aba.ativa').dataset.id;
+  const h = hashDe(pag, id);
+  if (location.hash !== h) history.replaceState(null, '', h || location.pathname);
+  if (pag === 'reinc' && MAPA_R && MAPA_R._ajusta) setTimeout(() => { try { MAPA_R._ajusta(); } catch(e) {} }, 30);
+  if (rolar) window.scrollTo({top: 0, behavior: 'smooth'});
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-ir]'); if (!a) return;
+  e.preventDefault(); irPagina(a.dataset.ir, true);
+});
+window.addEventListener('hashchange', () => {
+  const {pag, id} = lerHash();
+  const ativa = document.querySelector('.aba.ativa');
+  if (id && INDICE.some(x => x.id === id) && (!ativa || ativa.dataset.id !== id)) { PAG = pag; abrir(id); }
+  else irPagina(pag);
+});
+
 function ligarDica(d){
   const g=document.getElementById('grafico'), svg=g.querySelector('svg');
   const mes=(d.mes||'').split('/')[0];
@@ -798,8 +926,10 @@ async function abrir(id){
     montarEspeciais(c, d);
     montarProducao(c, d);
     montarReinc(c, d);
+    dividirPaginas(c);
+    montarPaginas(d);
+    irPagina(PAG);
     document.getElementById('rodape').innerHTML = `Fonte: GisWorks (Manaus Luz) · análise completa e histórico no <a href="${d.doc}" target="_blank" rel="noopener">doc do IPA</a>`;
-    if(location.hash.slice(1)!==id) history.replaceState(null,'', id===INDICE[0].id ? location.pathname : '#'+id);
   }catch(e){
     document.getElementById('sub').innerHTML = '<span class="erro">Não foi possível carregar esta atualização.</span>';
     console.error(e);
@@ -1212,6 +1342,9 @@ async function montarReinc(c, d){
       .bindTooltip(`Poste ${esc(p.poste)} · ${p.n} OS`)
       .on('click', () => seleciona(p.i, false)));
     mapa.fitBounds(limitesReinc(P), {padding: [20, 20]});
+    // o mapa pode nascer com a página escondida: ao abrir a página, acerta o tamanho e o enquadramento uma vez
+    mapa._ajusta = () => { mapa.invalidateSize(); if (!mapa._ajustado) { mapa._ajustado = true; mapa.fitBounds(limitesReinc(P), {padding: [20, 20]}); } };
+    if (PAG === 'reinc') mapa._ajusta();
   }
   function desenha(){
     const vis = ordem.filter(passa);
@@ -1263,8 +1396,9 @@ async function carregar(){
       return `<details class="grupo"${gi===0?' open':''}><summary>${nome}<span class="n">${g.itens.length}</span></summary><div class="itens">${g.itens.join('')}</div></details>`;
     }).join('');
     document.querySelectorAll('.aba').forEach(b=>b.addEventListener('click',()=>{abrir(b.dataset.id); window.scrollTo({top:0,behavior:'smooth'});}));
-    const h = location.hash.slice(1);
-    abrir(INDICE.some(x=>x.id===h) ? h : INDICE[0].id);
+    const {pag, id} = lerHash();
+    PAG = PAGINAS.some(p => p.id === pag) ? pag : 'inicio';
+    abrir(INDICE.some(x=>x.id===id) ? id : INDICE[0].id);
   }catch(e){
     document.getElementById('sub').innerHTML = '<span class="erro">Não foi possível carregar os dados.</span>';
     console.error(e);
