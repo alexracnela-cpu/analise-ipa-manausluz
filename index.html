@@ -736,6 +736,9 @@ function dividirPaginas(c){
     if (h) { const p = PAGINAS.find(x => x.re && x.re.test(h.textContent)); if (p) atual = p.id; }
     caixas[atual].appendChild(el);
   });
+  // na página Equipes, o quadro de produção (boletim do dia) vem primeiro
+  const prod = caixas.equipes.querySelector(':scope > .secao-prod');
+  if (prod) caixas.equipes.prepend(prod);
   c.innerHTML = '';
   PAGINAS.slice(1).forEach((p, i) => {
     const div = caixas[p.id];
