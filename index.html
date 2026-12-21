@@ -523,6 +523,13 @@ html.natal #app header{padding-top:0;z-index:40}
 .lateral .paginas{flex-direction:column;flex-wrap:nowrap;position:static;margin:0;padding:8px;gap:3px;border-radius:12px}
 .lateral .paginas a{padding:10px 12px;font-size:14px}
 .lateral .paginas a .qt{margin-left:auto}
+@media (min-width:901px){
+  /* barra lateral de altura total: vai do topo da área até o fim da página; o menu acompanha a rolagem */
+  .layout{align-items:stretch;min-height:calc(100vh - 100px)}
+  #principal{align-self:start}
+  .lateral{position:static;align-self:stretch;background:var(--card2);border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 18px var(--sombra)}
+  .lateral .paginas{position:sticky;top:82px;background:transparent;border:0;box-shadow:none;backdrop-filter:none}
+}
 @media (max-width:900px){
   #app header .wrap{flex-wrap:wrap;gap:8px 12px}
   #app header .logo.farol{height:40px}
