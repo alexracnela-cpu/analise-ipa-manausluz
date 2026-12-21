@@ -481,6 +481,69 @@ body[data-pag="inicio"] #conteudo{display:none}
 @media (max-width:720px){.atalhos{grid-template-columns:1fr}
   .paginas{flex-wrap:nowrap;overflow-x:auto;top:0;border-radius:10px;scrollbar-width:none}.paginas::-webkit-scrollbar{display:none}
   .paginas a{padding:8px 11px;font-size:13px}}
+
+/* ===== barra superior + menu lateral (dez/2026) ===== */
+#app header{position:sticky;top:0;z-index:40;padding:0;background:var(--card2);border-bottom:1px solid var(--line);
+  box-shadow:0 4px 16px var(--sombra);backdrop-filter:blur(8px)}
+html.natal #app header{padding-top:0;z-index:40}
+#app header .natal-varal{display:none}
+#app header .wrap{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:8px 16px;min-height:64px}
+#app header .logo-box{flex:none}
+#app header .logo.farol{height:48px}
+#app header .titulos{padding:0;text-align:left;display:flex;align-items:center;gap:18px;flex-wrap:nowrap;min-width:0;flex:1}
+#app header .marca-txt{white-space:nowrap}
+@media (max-width:1380px){#app header .natal-faixa{display:none}}
+@media (max-width:1100px){#app header #sub{display:none}}
+#app header .marca{margin:0;align-items:flex-start;text-align:left}
+#app header .marca h1{font-size:21px}
+#app header .marca-sub{font-size:11.5px;margin-top:1px}
+#app header #sub{font-size:12.5px;padding-left:18px;border-left:1px solid var(--line)}
+#app header .natal-faixa{margin:0;padding:4px 12px 4px 8px;font-size:12px;white-space:nowrap;flex:none}
+#app header #sub{min-width:0}
+#app .topo-acoes{position:static;flex-direction:row;align-items:center;gap:8px;margin-left:auto}
+#app .topo-acoes .tema{position:static}
+.hist{position:relative}
+.hist-btn{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--aba);color:var(--titulo);
+  font:600 13px Inter,system-ui,sans-serif;padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.hist-btn svg{width:16px;height:16px;flex:none}
+.hist-btn .seta{width:13px;height:13px;opacity:.7;transition:transform .15s}
+.hist-btn[aria-expanded="true"] .seta{transform:rotate(180deg)}
+.hist-btn:hover{border-color:var(--accent)}
+.hist-btn .atual{font-size:10px;font-weight:700;background:var(--ok);color:#fff;border-radius:6px;padding:1px 6px}
+.hist-btn.antiga{background:color-mix(in srgb,var(--warn) 14%,var(--card));border-color:var(--warn)}
+.hist-btn.antiga .atual{background:var(--warn)}
+.hist-pop{position:absolute;right:0;top:calc(100% + 8px);width:270px;max-height:min(70vh,560px);display:flex;flex-direction:column;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 36px rgba(10,30,60,.22);overflow:hidden;z-index:60}
+.hist-pop[hidden]{display:none}
+.hist-cab{display:flex;align-items:center;gap:8px;padding:11px 14px;background:var(--th);color:#fff;font-weight:700;font-size:13.5px}
+.hist-cab .cont{margin-left:auto;font-size:11px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:1px 8px}
+.hist-pop .abas{padding:8px;overflow-y:auto;min-height:0}
+.layout{margin-top:18px}
+.lateral{position:sticky;top:82px}
+.lateral .paginas{flex-direction:column;flex-wrap:nowrap;position:static;margin:0;padding:8px;gap:3px;border-radius:12px}
+.lateral .paginas a{padding:10px 12px;font-size:14px}
+.lateral .paginas a .qt{margin-left:auto}
+@media (max-width:900px){
+  #app header .wrap{flex-wrap:wrap;gap:8px 12px}
+  #app header .logo.farol{height:40px}
+  #app header .titulos{flex-wrap:wrap;gap:4px 12px}
+  #app header #sub{display:block;border-left:0;padding-left:0;flex-basis:100%}
+  #app header .natal-faixa{display:none}
+  .lateral{position:sticky;top:0;z-index:30}
+  .lateral .paginas{flex-direction:row;overflow-x:auto;scrollbar-width:none}
+  .lateral .paginas::-webkit-scrollbar{display:none}
+  .lateral .paginas a{padding:8px 11px;font-size:13px}
+}
+@media (max-width:720px){#app header{position:static}
+  #app header .wrap{flex-direction:row;align-items:center;padding:10px 14px}
+  #app header .logo-box{justify-content:flex-start}
+  #app header .logo.farol{height:38px}
+  #app header .marca h1{font-size:19px}
+  #app header .titulos{flex:1 1 0}
+  #app .topo-acoes{position:static;flex-basis:100%;margin:0}
+  #app .topo-acoes .hist{flex:1}
+  .hist-btn{width:100%;justify-content:center}
+  .hist-pop{position:fixed;left:12px;right:12px;top:70px;width:auto}}
 </style>
 </head>
 <body>
@@ -548,6 +611,16 @@ body[data-pag="inicio"] #conteudo{display:none}
     <p id="sub">Carregando…</p>
   </div>
   <div class="topo-acoes">
+    <div class="hist">
+      <button class="hist-btn" id="hist-btn" type="button" aria-haspopup="true" aria-expanded="false" title="Ver atualizações anteriores">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></svg>
+        <span id="hist-rot">Carregando…</span><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="hist-pop" id="hist-pop" hidden>
+        <div class="hist-cab">Histórico de atualizações<span class="cont" id="cont"></span></div>
+        <nav class="abas" id="abas"></nav>
+      </div>
+    </div>
     <button class="tema" id="tema" type="button" aria-label="Alternar modo escuro"></button>
     <button class="conta" id="conta" type="button" aria-haspopup="true" aria-expanded="false" hidden>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span id="conta-nome"></span>
@@ -563,12 +636,10 @@ body[data-pag="inicio"] #conteudo{display:none}
 </header>
 
 <div class="layout">
-  <aside class="versoes" aria-label="Versões">
-    <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Histórico<span class="cont" id="cont"></span></h2>
-    <nav class="abas" id="abas"></nav>
+  <aside class="lateral" aria-label="Menu">
+    <nav class="paginas" id="paginas" aria-label="Páginas"></nav>
   </aside>
   <main id="principal">
-    <nav class="paginas" id="paginas" aria-label="Páginas"></nav>
     <section class="kpis" id="kpis"></section>
     <section class="card" id="grafico" aria-label="Gráfico do IPA acumulado"></section>
     <section class="atalhos" id="atalhos" aria-label="Outras páginas"></section>
@@ -717,6 +788,23 @@ const PAGINAS = [
    desc:'Mapa dos pontos com mais de uma OS nos últimos 90 dias.'}
 ];
 let PAG = 'inicio';
+// ===== seletor do histórico na barra superior =====
+(function(){
+  const btn = document.getElementById('hist-btn'), pop = document.getElementById('hist-pop');
+  const fecha = () => { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
+  btn.addEventListener('click', e => { e.stopPropagation(); const abre = pop.hidden; pop.hidden = !abre; btn.setAttribute('aria-expanded', String(abre));
+    if (abre) { const at = pop.querySelector('.aba.ativa'); if (at) at.scrollIntoView({block:'nearest'}); } });
+  pop.addEventListener('click', e => { if (e.target.closest('.aba')) fecha(); });
+  document.addEventListener('click', e => { if (!pop.hidden && !e.target.closest('.hist')) fecha(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !pop.hidden) { fecha(); btn.focus(); } });
+})();
+function rotuloHist(id){
+  const btn = document.getElementById('hist-btn'), it = INDICE.find(x => x.id === id), atual = INDICE.length && INDICE[0].id === id;
+  document.getElementById('hist-rot').innerHTML = `${esc(it ? it.rotulo : id)} <span class="atual">${atual ? 'ATUAL' : 'ANTIGA'}</span>`;
+  btn.classList.toggle('antiga', !atual);
+  btn.title = atual ? 'Você está vendo a atualização mais recente. Clique para ver as anteriores.' : 'Você está vendo uma atualização antiga. Clique para escolher outra.';
+}
+
 const svgIc = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
 function hashDe(pag, id){
   const v = id && INDICE.length && id !== INDICE[0].id ? id : '';
@@ -878,7 +966,7 @@ async function abrir(id){
   try{
     const [d, md] = await abaDados(id);
     document.querySelectorAll('.aba').forEach(b=>b.classList.toggle('ativa', b.dataset.id===id));
-    const at=document.querySelector('.aba.ativa'); if(at){ const g=at.closest('details'); if(g) g.open=true; } if(at) at.scrollIntoView({block:'nearest',inline:'nearest'});
+    const at=document.querySelector('.aba.ativa'); if(at){ const g=at.closest('details'); if(g) g.open=true; } 
     document.getElementById('sub').textContent = `Fechamentos de ${d.periodo} · atualizado em ${d.atualizado_em}`;
     const ipa = 100*d.no_prazo/d.os_fechadas;
     const delta = d.ipa_anterior!=null ? ipa - d.ipa_anterior : null;
@@ -930,6 +1018,7 @@ async function abrir(id){
     montarProducao(c, d);
     montarReinc(c, d);
     dividirPaginas(c);
+    rotuloHist(id);
     montarPaginas(d);
     irPagina(PAG);
     document.getElementById('rodape').innerHTML = `Fonte: GisWorks (Manaus Luz) · análise completa e histórico no <a href="${d.doc}" target="_blank" rel="noopener">doc do IPA</a>`;
