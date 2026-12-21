@@ -768,7 +768,7 @@ const IC = {
   resumo:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',
   ipa:'<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/>',
   abertas:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-  equipes:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5c2.4.2 4 1.8 4.5 4.5"/>',
+  produtividade:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5c2.4.2 4 1.8 4.5 4.5"/>',
   materiais:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
   reinc:'<path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'
 };
@@ -780,7 +780,7 @@ const PAGINAS = [
    desc:'IPA por origem, prioridade, zona e execução; causa raiz fila x campo; metas e premissas.'},
   {id:'abertas',   nome:'OS em aberto', re:/reclamantes especiais|backlog/i,
    desc:'Reclamantes especiais (UGPM e AGEMAN), backlog atual e orçamento de atrasos do mês.'},
-  {id:'equipes',   nome:'Equipes', re:/turnos e equipes|produ[cç][aã]o por equipe/i,
+  {id:'produtividade', nome:'Produtividade', re:/turnos e equipes|produ[cç][aã]o por equipe/i,
    desc:'Boletim de produção do dia, IPA por turno e equipe, motivos de não execução e OS repetidas.'},
   {id:'materiais', nome:'Materiais', re:/materiais/i,
    desc:'Materiais incluídos e retirados e erros de lançamento por equipe.'},
@@ -811,7 +811,8 @@ function hashDe(pag, id){
   return pag === 'inicio' ? (v ? '#' + v : '') : '#' + pag + (v ? '/' + v : '');
 }
 function lerHash(){
-  const [a, b] = location.hash.slice(1).split('/');
+  let [a, b] = location.hash.slice(1).split('/');
+  if (a === 'equipes') a = 'produtividade';   // link antigo
   if (PAGINAS.some(p => p.id === a)) return {pag:a, id:b || null};
   return {pag:'inicio', id:a || null};
 }
@@ -825,8 +826,8 @@ function dividirPaginas(c){
     caixas[atual].appendChild(el);
   });
   // na página Equipes, o quadro de produção (boletim do dia) vem primeiro
-  const prod = caixas.equipes.querySelector(':scope > .secao-prod');
-  if (prod) caixas.equipes.prepend(prod);
+  const prod = caixas.produtividade.querySelector(':scope > .secao-prod');
+  if (prod) caixas.produtividade.prepend(prod);
   c.innerHTML = '';
   PAGINAS.slice(1).forEach((p, i) => {
     const div = caixas[p.id];
@@ -846,7 +847,7 @@ function montarPaginas(d){
     resumo: `IPA ${fmt(100 * d.no_prazo / d.os_fechadas, 2)}% · nota ${d.nota}`,
     ipa: `${n(d.fora_do_prazo)} OS fora do prazo no mês`,
     abertas: x.abertas != null ? `${n(x.abertas)} em aberto · ${n(x.vencidas)} vencidas` + (atrasEsp ? ` · ${atrasEsp} de especiais atrasadas` : '') : '',
-    equipes: d.producao && d.producao.equipes ? `${d.producao.equipes.length} equipes no quadro` : '',
+    produtividade: d.producao && d.producao.equipes ? `${d.producao.equipes.length} equipes no quadro` : '',
     materiais: '', reinc: d.reinc && d.reinc.pontos ? `${n(d.reinc.pontos.length)} pontos com 2 ou mais OS` : ''
   };
   const ruim = {abertas: !!x.vencidas};
