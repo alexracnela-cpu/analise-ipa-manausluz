@@ -89,7 +89,37 @@ def _zona(s):
     return v.mode().iloc[0].title() if len(v) else ""
 
 
-def montar(base, mat, ultimo, br, pc, insp=None):
+def _recebidas(base, abertas, ini_mes, fim):
+    """OS que cada equipe recebeu (lote despachado) por dia: as já fechadas no mês (base) e as que ainda
+    estão em aberto com equipe. Uma OS conta uma vez por equipe, no dia do lote (mesma regra do 3º turno)."""
+    partes = []
+    if "lote" in base:
+        partes.append(base[["ID", "equipe", "lote"]].assign(ID=base["ID"].astype(str).str.strip()))
+    if abertas is not None and not abertas.empty and "Equipe" in abertas and "Data Lote" in abertas:
+        ab = abertas
+        if "Tipo" in ab:
+            ab = ab[ab["Tipo"].astype(str).str.contains("Ordem", case=False)]
+        if "Origem" in ab:
+            ab = ab[~ab["Origem"].astype(str).str.strip().eq("Obra")]
+        if "Reclamante" in ab:
+            ab = ab[~ab["Reclamante"].astype(str).str.strip().str.upper().eq("OBRA")]
+        col_id = "ID" if "ID" in ab else "Número da OS" if "Número da OS" in ab else None
+        if col_id:
+            eq = ab["Equipe"].astype(str).str.strip()
+            partes.append(pd.DataFrame({"ID": ab[col_id].astype(str).str.strip(), "equipe": eq,
+                                        "lote": pd.to_datetime(ab["Data Lote"], dayfirst=True, errors="coerce")}))
+    if not partes:
+        return {}
+    r = pd.concat(partes, ignore_index=True)
+    r = r[r["lote"].notna() & (r["lote"] >= ini_mes) & (r["lote"] <= fim)
+          & ~r["equipe"].isin(["", "nan", "None"])].drop_duplicates(["ID", "equipe"])
+    r["fech"] = r["lote"]
+    r["turno"] = r["equipe"].str.upper().map(lambda e: "Turno 3" if e.startswith("TURNO 3") else "")
+    r["dia_p"] = _dia_producao(r)
+    return r.groupby(["equipe", "dia_p"]).size().to_dict()
+
+
+def montar(base, mat, ultimo, br, pc, insp=None, abertas=None):
     """base = OS do IPA (colunas equipe, turno, prazo, exec, esp, fech); insp = inspeções fechadas no mês
     (colunas equipe, turno, fech), que entram só no boletim de produção. Devolve (markdown, dados do site)."""
     n_dias = ultimo.day
@@ -106,6 +136,11 @@ def montar(base, mat, ultimo, br, pc, insp=None):
         insp = insp.copy()
         insp["dia_p"] = _dia_producao(insp)
     ins_n = insp.groupby(["equipe", "dia_p"]).size().to_dict()
+    try:
+        rec_n = _recebidas(base, abertas, pd.Timestamp(ultimo.year, ultimo.month, 1), base["fech"].max())
+    except Exception as e:  # nunca derruba o quadro
+        print(f"Aviso: OS recebidas por equipe não calculadas ({type(e).__name__}: {e})")
+        rec_n = {}
     tem_area = "Área" in base
     col_placa = next((c for c in base.columns
                       if any(k in str(c).lower() for k in ("placa", "veículo", "veiculo"))
@@ -118,13 +153,14 @@ def montar(base, mat, ultimo, br, pc, insp=None):
             turno = "Apoio"
         por_dia = g.groupby("dia_p")
         # por dia: [0 OS, 1 fora, 2 executadas, 3 mat. incluído, 4 retirado, 5 luminárias, 6 relés,
-        #           7 transf. em obra, 8 via especial, 9 inspeções, 10 concessionária, 11 encontrado normal]
+        #           7 transf. em obra, 8 via especial, 9 inspeções, 10 concessionária, 11 encontrado normal,
+        #           12 OS recebidas (lote despachado para a equipe no dia)]
         dias, zonas, placas = [], [], []
         for d in range(1, n_dias + 1):
             x = por_dia.get_group(d) if d in por_dia.groups else g.iloc[0:0]
             dias.append([len(x), int((~x["prazo"]).sum()), int(x["exec"].sum())] + mats.get((eq, d), [0, 0, 0, 0])
                         + [int(x["obra_t"].sum()), int(x["esp"].sum()), int(ins_n.get((eq, d), 0)),
-                           int(x["conc"].sum()), int(x["normal"].sum())])
+                           int(x["conc"].sum()), int(x["normal"].sum()), int(rec_n.get((eq, d), 0))])
             zonas.append(_zona(x["Área"]) if tem_area else "")
             if col_placa:
                 v = x[col_placa].dropna().astype(str).str.strip()

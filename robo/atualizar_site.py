@@ -624,7 +624,7 @@ def analisar(df, mat, abertas, agora, ant):
         insp = dfm[(dfm["Tipo"] == "Inspeção") & sem_obra_mask(dfm)].copy()
         insp["equipe"] = insp["Equipe"].astype(str).str.strip()
         insp["turno"] = insp["Equipe"].map(turno_de)
-        sec_prod, R_prod = producao.montar(base, mat, ultimo, br, pc, insp)
+        sec_prod, R_prod = producao.montar(base, mat, ultimo, br, pc, insp, abertas)
         S.append(sec_prod)
     except Exception as e:
         R_prod = None
