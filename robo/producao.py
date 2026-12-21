@@ -89,12 +89,25 @@ def _zona(s):
     return v.mode().iloc[0].title() if len(v) else ""
 
 
+def _recebida_em(base):
+    """Quando a equipe recebeu cada OS fechada: Data Lote; sem lote, o início da execução ou o fechamento.
+    Lote lançado depois do fechamento (registro atrasado) não passa do fechamento."""
+    rec = base["lote"] if "lote" in base else pd.Series(pd.NaT, index=base.index)
+    if "iexec" in base:
+        rec = rec.fillna(base["iexec"])
+    rec = rec.fillna(base["fech"])
+    return rec.where(rec <= base["fech"], base["fech"])
+
+
 def _recebidas(base, abertas, ini_mes, fim):
     """OS que cada equipe recebeu (lote despachado) por dia: as já fechadas no mês (base) e as que ainda
-    estão em aberto com equipe. Uma OS conta uma vez por equipe, no dia do lote (mesma regra do 3º turno)."""
+    estão em aberto com equipe. Fechada sem lote conta no início da execução (ou no fechamento); lote lançado depois do fechamento conta no fechamento. Uma OS conta uma vez por equipe e dia, no dia do lote (mesma regra do 3º turno)."""
     partes = []
     if "lote" in base:
-        partes.append(base[["ID", "equipe", "lote"]].assign(ID=base["ID"].astype(str).str.strip()))
+        # OS fechada sem lote (a equipe pegou direto, sem despacho em lote): conta como recebida
+        # no início da execução ou, sem ele, no fechamento
+        lote = _recebida_em(base)
+        partes.append(pd.DataFrame({"ID": base["ID"].astype(str).str.strip(), "equipe": base["equipe"], "lote": lote}))
     if abertas is not None and not abertas.empty and "Equipe" in abertas and "Data Lote" in abertas:
         ab = abertas
         if "Tipo" in ab:
@@ -112,10 +125,12 @@ def _recebidas(base, abertas, ini_mes, fim):
         return {}
     r = pd.concat(partes, ignore_index=True)
     r = r[r["lote"].notna() & (r["lote"] >= ini_mes) & (r["lote"] <= fim)
-          & ~r["equipe"].isin(["", "nan", "None"])].drop_duplicates(["ID", "equipe"])
+          & ~r["equipe"].isin(["", "nan", "None"])].copy()
     r["fech"] = r["lote"]
     r["turno"] = r["equipe"].str.upper().map(lambda e: "Turno 3" if e.startswith("TURNO 3") else "")
     r["dia_p"] = _dia_producao(r)
+    # uma vez por OS, equipe e dia: OS redespachada à mesma equipe em outro dia conta de novo
+    r = r.drop_duplicates(["ID", "equipe", "dia_p"])
     return r.groupby(["equipe", "dia_p"]).size().to_dict()
 
 
@@ -136,6 +151,11 @@ def montar(base, mat, ultimo, br, pc, insp=None, abertas=None):
         insp = insp.copy()
         insp["dia_p"] = _dia_producao(insp)
     ins_n = insp.groupby(["equipe", "dia_p"]).size().to_dict()
+    # OS fechadas no dia que a equipe tinha recebido em dia anterior (para a conta recebidas x fechadas fechar)
+    rec_t = _recebida_em(base)
+    ini = pd.Timestamp(ultimo.year, ultimo.month, 1)
+    dia_rec = _dia_producao(pd.DataFrame({"fech": rec_t, "turno": base["turno"]}))
+    base["antes"] = (rec_t < ini) | (dia_rec < base["dia_p"])
     try:
         rec_n = _recebidas(base, abertas, pd.Timestamp(ultimo.year, ultimo.month, 1), base["fech"].max())
     except Exception as e:  # nunca derruba o quadro
@@ -154,13 +174,13 @@ def montar(base, mat, ultimo, br, pc, insp=None, abertas=None):
         por_dia = g.groupby("dia_p")
         # por dia: [0 OS, 1 fora, 2 executadas, 3 mat. incluído, 4 retirado, 5 luminárias, 6 relés,
         #           7 transf. em obra, 8 via especial, 9 inspeções, 10 concessionária, 11 encontrado normal,
-        #           12 OS recebidas (lote despachado para a equipe no dia)]
+        #           12 OS recebidas (lote despachado para a equipe no dia), 13 fechadas que vieram de dias anteriores]
         dias, zonas, placas = [], [], []
         for d in range(1, n_dias + 1):
             x = por_dia.get_group(d) if d in por_dia.groups else g.iloc[0:0]
             dias.append([len(x), int((~x["prazo"]).sum()), int(x["exec"].sum())] + mats.get((eq, d), [0, 0, 0, 0])
                         + [int(x["obra_t"].sum()), int(x["esp"].sum()), int(ins_n.get((eq, d), 0)),
-                           int(x["conc"].sum()), int(x["normal"].sum()), int(rec_n.get((eq, d), 0))])
+                           int(x["conc"].sum()), int(x["normal"].sum()), int(rec_n.get((eq, d), 0)), int(x["antes"].sum())])
             zonas.append(_zona(x["Área"]) if tem_area else "")
             if col_placa:
                 v = x[col_placa].dropna().astype(str).str.strip()
