@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "22/12/2026 12h03",
+ "atualizado_em": "22/12/2026 13h03",
  "periodo": "01/12 a 22/12/2026",
  "mes": "12/2026",
  "os_fechadas": 3294,
@@ -222,11 +222,6 @@
     7
    ]
   },
-  "abertas": 171,
-  "vencidas": 18,
-  "venc_esp": 1,
-  "sem_equipe": 25,
-  "venc_sem_equipe": 2,
   "esp": [
    93.92,
    97.92
@@ -13175,7 +13170,7 @@
     "216455",
     "RUA DOUTOR THOMAS",
     "25/10, 12/12",
-    "TURNO 1-3, TURNO 2-1"
+    "TURNO 1-3, TURNO 1-1"
    ],
    [
     -3.06424,
@@ -26056,218 +26051,13 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-22T12:03:00-04:00",
-  "abertas": [
-   {
-    "os": "510517",
-    "quem": "Everaldo Santarém Leal",
-    "atuacao": "AGEMAN",
-    "local": "RUA LUIS MOREIRA, PARQUE DEZ DE NOVEMBRO",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-14T19:46:00-04:00",
-    "venc": "2026-12-16T19:46:00-04:00",
-    "esp": false,
-    "equipe": "DANIEL MARCIEL",
-    "status": "Andamento"
-   },
-   {
-    "os": "511384",
-    "quem": "Sidney",
-    "atuacao": "UGPM Energia",
-    "local": "PRACA FLORIANO PEIXOTO, CENTRO",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-16T21:11:00-04:00",
-    "venc": "2026-12-18T21:11:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 2-3",
-    "status": "Andamento"
-   },
-   {
-    "os": "512419",
-    "quem": "Igor Almeida",
-    "atuacao": "UGPM Energia",
-    "local": "AVENIDA LAGUNA, LIRIO DO VALE II",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T20:07:00-04:00",
-    "venc": "2026-12-22T20:07:00-04:00",
-    "esp": true,
-    "equipe": "TURNO 1-1",
-    "status": "Andamento"
-   },
-   {
-    "os": "512207",
-    "quem": "Antonio Amaranto",
-    "atuacao": "AGEMAN",
-    "local": "AVENIDA MARIO YPIRANGA, PARQUE DEZ DE NOVEMBRO",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T08:21:00-04:00",
-    "venc": "2026-12-23T08:21:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-3",
-    "status": "Andamento"
-   },
-   {
-    "os": "512208",
-    "quem": "Antonio Amaranto",
-    "atuacao": "AGEMAN",
-    "local": "AVENIDA MARIO YPIRANGA, PARQUE DEZ DE NOVEMBRO",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T08:22:00-04:00",
-    "venc": "2026-12-23T08:22:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-3",
-    "status": "Andamento"
-   },
-   {
-    "os": "512214",
-    "quem": "Alexander Batista",
-    "atuacao": "AGEMAN",
-    "local": "RUA 42, NOVA CIDADE",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T08:28:00-04:00",
-    "venc": "2026-12-23T08:28:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 2-4",
-    "status": "Andamento"
-   },
-   {
-    "os": "512216",
-    "quem": "Alexander Batista",
-    "atuacao": "AGEMAN",
-    "local": "RUA 42, NOVA CIDADE",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T08:28:00-04:00",
-    "venc": "2026-12-23T08:28:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 2-4",
-    "status": "Andamento"
-   },
-   {
-    "os": "512219",
-    "quem": "Antonio Amaranto",
-    "atuacao": "AGEMAN",
-    "local": "RUA VEIGA MIRANDA, EDUCANDOS",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T08:33:00-04:00",
-    "venc": "2026-12-23T08:33:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-1",
-    "status": "Andamento"
-   },
-   {
-    "os": "512470",
-    "quem": "Antonio Amaranto",
-    "atuacao": "AGEMAN",
-    "local": "AVENIDA PROFESSOR NILTON LINS, FLORES",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-22T08:48:00-04:00",
-    "venc": "2026-12-23T08:48:00-04:00",
-    "esp": true,
-    "equipe": "TURNO 2-3",
-    "status": "Andamento"
-   },
-   {
-    "os": "512471",
-    "quem": "Antonio Amaranto",
-    "atuacao": "AGEMAN",
-    "local": "AVENIDA PROFESSOR NILTON LINS, FLORES",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-22T08:49:00-04:00",
-    "venc": "2026-12-23T08:49:00-04:00",
-    "esp": true,
-    "equipe": "TURNO 2-3",
-    "status": "Andamento"
-   },
-   {
-    "os": "512297",
-    "quem": "Antonio Amaranto",
-    "atuacao": "AGEMAN",
-    "local": "RUA EPAMINONDAS BARAÚNA, PARQUE 10 DE NOVEMBRO",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T10:56:00-04:00",
-    "venc": "2026-12-23T10:56:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-1",
-    "status": "Andamento"
-   },
-   {
-    "os": "512345",
-    "quem": "Alexander Batista",
-    "atuacao": "AGEMAN",
-    "local": "RUA ESPERANCA, SAO JOSE - COM. NOVO REINO II",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T11:41:00-04:00",
-    "venc": "2026-12-23T11:41:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-2",
-    "status": "Andamento"
-   },
-   {
-    "os": "512369",
-    "quem": "Igor Almeida",
-    "atuacao": "UGPM Energia",
-    "local": "RUA A, PLANALTO",
-    "servico": "Luminaria caida",
-    "ab": "2026-12-21T13:52:00-04:00",
-    "venc": "2026-12-23T13:52:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-1",
-    "status": "Andamento"
-   },
-   {
-    "os": "512370",
-    "quem": "Igor Almeida",
-    "atuacao": "UGPM Energia",
-    "local": "RUA A, PLANALTO",
-    "servico": "Luminaria caida",
-    "ab": "2026-12-21T13:52:00-04:00",
-    "venc": "2026-12-23T13:52:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-1",
-    "status": "Andamento"
-   },
-   {
-    "os": "512447",
-    "quem": "Antonio Amaranto",
-    "atuacao": "AGEMAN",
-    "local": "RUA PROFESSOR MARCIANO ARMOND, ADRIANOPOLIS",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T21:38:00-04:00",
-    "venc": "2026-12-23T21:38:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-3",
-    "status": "Andamento"
-   },
-   {
-    "os": "512445",
-    "quem": "Sidney",
-    "atuacao": "UGPM Energia",
-    "local": "PRACA RUA ITIQUIRA, CIDADE NOVA",
-    "servico": "Lâmpada apagada",
-    "ab": "2026-12-21T22:03:00-04:00",
-    "venc": "2026-12-23T22:03:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 2-4",
-    "status": "Andamento"
-   },
-   {
-    "os": "512672",
-    "quem": "Antonio Amaranto",
-    "atuacao": "AGEMAN",
-    "local": "RUA CUMUCIM, ALEIXO",
-    "servico": "Lâmpada oscilando",
-    "ab": "2026-12-22T10:45:00-04:00",
-    "venc": "2026-12-24T10:45:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 2-3",
-    "status": "Andamento"
-   }
-  ],
+  "atualizado": "2026-12-22T13:03:00-04:00",
+  "abertas": [],
   "pessoas": [
    {
     "nome": "Igor Almeida",
     "atuacao": "UGPM Energia",
-    "abertas": 3,
+    "abertas": 0,
     "atrasadas": 0,
     "fechadas": 13,
     "no_prazo": 10
@@ -26275,8 +26065,8 @@
    {
     "nome": "Sidney",
     "atuacao": "UGPM Energia",
-    "abertas": 2,
-    "atrasadas": 1,
+    "abertas": 0,
+    "atrasadas": 0,
     "fechadas": 89,
     "no_prazo": 85
    },
@@ -26291,8 +26081,8 @@
    {
     "nome": "Everaldo Santarém Leal",
     "atuacao": "AGEMAN",
-    "abertas": 1,
-    "atrasadas": 1,
+    "abertas": 0,
+    "atrasadas": 0,
     "fechadas": 9,
     "no_prazo": 9
    },
@@ -26307,7 +26097,7 @@
    {
     "nome": "Alexander Batista",
     "atuacao": "AGEMAN",
-    "abertas": 3,
+    "abertas": 0,
     "atrasadas": 0,
     "fechadas": 6,
     "no_prazo": 6
@@ -26315,7 +26105,7 @@
    {
     "nome": "Antonio Amaranto",
     "atuacao": "AGEMAN",
-    "abertas": 8,
+    "abertas": 0,
     "atrasadas": 0,
     "fechadas": 147,
     "no_prazo": 145
@@ -26323,7 +26113,7 @@
   ],
   "fechadas": 340,
   "no_prazo": 327,
-  "tem_abertas": true
+  "tem_abertas": false
  },
  "producao": {
   "dias": [
@@ -26726,7 +26516,7 @@
       0,
       0,
       0,
-      38,
+      14,
       0
      ]
     ],
@@ -27133,7 +26923,7 @@
       0,
       0,
       0,
-      30,
+      4,
       0
      ]
     ],
@@ -27540,7 +27330,7 @@
       0,
       0,
       0,
-      25,
+      0,
       0
      ]
     ],
@@ -27947,7 +27737,7 @@
       0,
       0,
       0,
-      20,
+      1,
       0
      ]
     ],
@@ -28354,7 +28144,7 @@
       0,
       0,
       0,
-      2,
+      0,
       0
      ]
     ],
@@ -29168,7 +28958,7 @@
       0,
       0,
       0,
-      13,
+      0,
       0
      ]
     ],
@@ -29575,7 +29365,7 @@
       0,
       0,
       0,
-      29,
+      0,
       0
      ]
     ],
