@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "22/12/2026 18h03",
+ "atualizado_em": "22/12/2026 19h03",
  "periodo": "01/12 a 22/12/2026",
  "mes": "12/2026",
  "os_fechadas": 3386,
@@ -226,10 +226,10 @@
     7
    ]
   },
-  "abertas": 202,
+  "abertas": 220,
   "vencidas": 17,
   "venc_esp": 1,
-  "sem_equipe": 73,
+  "sem_equipe": 91,
   "venc_sem_equipe": 2,
   "esp": [
    94.12,
@@ -26264,7 +26264,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-22T18:03:00-04:00",
+  "atualizado": "2026-12-22T19:03:00-04:00",
   "abertas": [
    {
     "os": "510517",
@@ -26445,6 +26445,30 @@
     "esp": false,
     "equipe": "",
     "status": "Aberta"
+   },
+   {
+    "os": "512839",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "RUA JONATHAS PEDROSA, PRACA 14 DE JANEIRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T18:48:00-04:00",
+    "venc": "2026-12-24T18:48:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512840",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "RUA JONATHAS PEDROSA, PRACA 14 DE JANEIRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T18:48:00-04:00",
+    "venc": "2026-12-24T18:48:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
    }
   ],
   "pessoas": [
@@ -26459,7 +26483,7 @@
    {
     "nome": "Sidney",
     "atuacao": "UGPM Energia",
-    "abertas": 2,
+    "abertas": 4,
     "atrasadas": 1,
     "fechadas": 89,
     "no_prazo": 85
