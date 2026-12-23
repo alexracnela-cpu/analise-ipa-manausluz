@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "22/12/2026 20h03",
+ "atualizado_em": "22/12/2026 21h03",
  "periodo": "01/12 a 22/12/2026",
  "mes": "12/2026",
  "os_fechadas": 3386,
@@ -125,7 +125,7 @@
  ],
  "auto": true,
  "extra": {
-  "ritmo": 3.7,
+  "ritmo": 3.6,
   "fila_demais": 11.4,
   "sem_exec": 26.4,
   "equipes": {
@@ -226,10 +226,10 @@
     7
    ]
   },
-  "abertas": 261,
-  "vencidas": 20,
+  "abertas": 288,
+  "vencidas": 21,
   "venc_esp": 4,
-  "sem_equipe": 132,
+  "sem_equipe": 159,
   "venc_sem_equipe": 2,
   "esp": [
    94.12,
@@ -26264,7 +26264,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-22T20:03:00-04:00",
+  "atualizado": "2026-12-22T21:03:00-04:00",
   "abertas": [
    {
     "os": "510517",
@@ -26495,6 +26495,222 @@
     "status": "Aberta"
    },
    {
+    "os": "512887",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:03:00-04:00",
+    "venc": "2026-12-23T20:03:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512888",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:05:00-04:00",
+    "venc": "2026-12-23T20:05:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512889",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Luminaria caida",
+    "ab": "2026-12-22T20:08:00-04:00",
+    "venc": "2026-12-23T20:08:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512890",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Luminaria caida",
+    "ab": "2026-12-22T20:09:00-04:00",
+    "venc": "2026-12-23T20:09:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512891",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Luminaria caida",
+    "ab": "2026-12-22T20:12:00-04:00",
+    "venc": "2026-12-23T20:12:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512892",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Luminaria caida",
+    "ab": "2026-12-22T20:14:00-04:00",
+    "venc": "2026-12-23T20:14:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512900",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:35:00-04:00",
+    "venc": "2026-12-23T20:35:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512901",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:37:00-04:00",
+    "venc": "2026-12-23T20:37:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512902",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:39:00-04:00",
+    "venc": "2026-12-23T20:39:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512903",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:40:00-04:00",
+    "venc": "2026-12-23T20:40:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512904",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:40:00-04:00",
+    "venc": "2026-12-23T20:40:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512905",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:42:00-04:00",
+    "venc": "2026-12-23T20:42:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512906",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:43:00-04:00",
+    "venc": "2026-12-23T20:43:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512907",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:44:00-04:00",
+    "venc": "2026-12-23T20:44:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512908",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:44:00-04:00",
+    "venc": "2026-12-23T20:44:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512909",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE 10 DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:44:00-04:00",
+    "venc": "2026-12-23T20:44:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512910",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, NOVO ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:47:00-04:00",
+    "venc": "2026-12-23T20:47:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512911",
+    "quem": "Sidney",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, FLORES",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:49:00-04:00",
+    "venc": "2026-12-23T20:49:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
     "os": "512447",
     "quem": "Antonio Amaranto",
     "atuacao": "AGEMAN",
@@ -26579,7 +26795,7 @@
    {
     "nome": "Sidney",
     "atuacao": "UGPM Energia",
-    "abertas": 4,
+    "abertas": 16,
     "atrasadas": 1,
     "fechadas": 89,
     "no_prazo": 85
@@ -26587,7 +26803,7 @@
    {
     "nome": "Igo Colares",
     "atuacao": "UGPM Energia",
-    "abertas": 7,
+    "abertas": 13,
     "atrasadas": 0,
     "fechadas": 30,
     "no_prazo": 27
