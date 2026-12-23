@@ -1,12 +1,12 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "23/12/2026 08h03",
+ "atualizado_em": "23/12/2026 09h03",
  "periodo": "01/12 a 23/12/2026",
  "mes": "12/2026",
- "os_fechadas": 3529,
- "no_prazo": 3440,
+ "os_fechadas": 3540,
+ "no_prazo": 3451,
  "fora_do_prazo": 89,
- "ipa": 97.48,
+ "ipa": 97.49,
  "nota": "1,0",
  "ipa_anterior": 97.43,
  "atualizado_anterior": "22/12/2026 23h03",
@@ -124,15 +124,15 @@
   },
   {
    "dia": "23",
-   "os": 99,
+   "os": 110,
    "atrasos": 1
   }
  ],
  "auto": true,
  "extra": {
-  "ritmo": 3.9,
+  "ritmo": 3.8,
   "fila_demais": 11.4,
-  "sem_exec": 26.0,
+  "sem_exec": 25.9,
   "equipes": {
    "ADA AMORIM": [
     6,
@@ -144,6 +144,10 @@
    ],
    "DANIEL MARCIEL": [
     2,
+    0
+   ],
+   "Equipe apoio 2 - OBRA": [
+    1,
     0
    ],
    "Equipe apoio 5": [
@@ -175,11 +179,11 @@
     0
    ],
    "TURNO 1-1": [
-    226,
+    232,
     1
    ],
    "TURNO 1-2": [
-    207,
+    208,
     5
    ],
    "TURNO 1-3": [
@@ -215,7 +219,7 @@
     6
    ],
    "TURNO 3-2": [
-    279,
+    282,
     2
    ],
    "TURNO 3-4": [
@@ -231,19 +235,19 @@
     8
    ]
   },
-  "abertas": 247,
+  "abertas": 269,
   "vencidas": 15,
   "venc_esp": 1,
-  "sem_equipe": 76,
+  "sem_equipe": 74,
   "venc_sem_equipe": 5,
   "esp": [
    94.64,
-   97.91
+   97.92
   ],
-  "erros": 24.8,
+  "erros": 24.9,
   "reinc_pontos": 2187,
-  "reinc_os": 5274,
-  "reinc_3mais": 575,
+  "reinc_os": 5273,
+  "reinc_3mais": 574,
   "reinc_volta_exe": 1576
  },
  "reinc": {
@@ -6719,28 +6723,16 @@
     "TURNO 1-4, TURNO 3-5"
    ],
    [
-    -3.07158,
-    -60.05634,
+    -3.06799,
+    -59.92622,
     2,
     0,
     0,
     0,
-    "223369",
-    "RUA ISMAEL BENIGNO",
-    "06/11, 12/11",
-    "TURNO 2-3, OBRAS LEVES - 05 - MOT. EDUARDO"
-   ],
-   [
-    -3.05036,
-    -59.92021,
-    2,
-    0,
-    0,
-    0,
-    "265613",
-    "RUA SAPUPIRA",
-    "13/11, 13/11",
-    "TURNO 1-4, TURNO 2-3"
+    "324678",
+    "RUA GOLFO DO ALASCA",
+    "05/11, 12/11",
+    "TURNO 2-2, Equipe apoio 5"
    ],
    [
     -3.07774,
@@ -6827,28 +6819,28 @@
     "TURNO 2-3, OBRAS LEVES - 05 - MOT. EDUARDO"
    ],
    [
-    -3.09828,
-    -60.02402,
+    -3.07158,
+    -60.05634,
     2,
     0,
     0,
     0,
-    "328449",
-    "AVENIDA DJALMA BATISTA",
-    "13/11, 14/11",
-    "TURNO 2-2, TURNO 3-4"
+    "223369",
+    "RUA ISMAEL BENIGNO",
+    "06/11, 12/11",
+    "TURNO 2-3, OBRAS LEVES - 05 - MOT. EDUARDO"
    ],
    [
-    -3.06799,
-    -59.92622,
+    -3.05036,
+    -59.92021,
     2,
     0,
     0,
     0,
-    "324678",
-    "RUA GOLFO DO ALASCA",
-    "05/11, 12/11",
-    "TURNO 2-2, Equipe apoio 5"
+    "265613",
+    "RUA SAPUPIRA",
+    "13/11, 13/11",
+    "TURNO 1-4, TURNO 2-3"
    ],
    [
     -3.06364,
@@ -6923,28 +6915,28 @@
     "BRUNO PIMENTEL DE LIMA, TURNO 3-5"
    ],
    [
-    -3.13177,
-    -60.02406,
+    -3.10471,
+    -60.04474,
     2,
     0,
     0,
     0,
-    "339768",
-    "AVENIDA EDUARDO RIBEIRO",
-    "09/10, 16/11",
-    "TURNO 3-5"
+    "239103",
+    "AVENIDA SAO JORGE",
+    "10/11, 11/11",
+    "TURNO 2-1, Equipe apoio 2 - OBRA"
    ],
    [
-    -3.10276,
-    -59.96351,
+    -3.13178,
+    -60.02413,
     2,
     0,
     0,
     0,
-    "333079",
-    "RUA ALBERTO CARREIRA",
-    "13/11, 17/11",
-    "TURNO 1-3, OBRAS LEVES - 03 - MOT. LEANDRO"
+    "340050",
+    "AVENIDA EDUARDO RIBEIRO",
+    "24/10, 16/11",
+    "TURNO 3-1, TURNO 3-5"
    ],
    [
     -3.07016,
@@ -7031,28 +7023,28 @@
     "TURNO 2-1"
    ],
    [
-    -3.10471,
-    -60.04474,
+    -3.13177,
+    -60.02406,
     2,
     0,
     0,
     0,
-    "239103",
+    "339768",
+    "AVENIDA EDUARDO RIBEIRO",
+    "09/10, 16/11",
+    "TURNO 3-5"
+   ],
+   [
+    -3.10471,
+    -60.04461,
+    2,
+    0,
+    0,
+    0,
+    "239102",
     "AVENIDA SAO JORGE",
     "10/11, 11/11",
     "TURNO 2-1, Equipe apoio 2 - OBRA"
-   ],
-   [
-    -3.13178,
-    -60.02413,
-    2,
-    0,
-    0,
-    0,
-    "340050",
-    "AVENIDA EDUARDO RIBEIRO",
-    "24/10, 16/11",
-    "TURNO 3-1, TURNO 3-5"
    ],
    [
     -3.13197,
@@ -7127,28 +7119,28 @@
     "TURNO 2-2, TURNO 3-4"
    ],
    [
-    -3.12174,
-    -60.02776,
+    -3.09828,
+    -60.02402,
+    2,
+    0,
+    0,
+    0,
+    "328449",
+    "AVENIDA DJALMA BATISTA",
+    "13/11, 14/11",
+    "TURNO 2-2, TURNO 3-4"
+   ],
+   [
+    -3.11336,
+    -60.00632,
     2,
     0,
     1,
     0,
-    "259431",
-    "AVENIDA WALTER RAYOL",
-    "20/10, 06/11",
+    "336396",
+    "RUA SÁTIRO DIAS",
+    "30/10, 06/11",
     "TURNO 2-3, TURNO 2-1"
-   ],
-   [
-    -3.03211,
-    -59.9988,
-    2,
-    0,
-    2,
-    0,
-    "295923",
-    "RUA DOMINGOS DE BRIEGAS",
-    "07/11, 09/11",
-    "TURNO 3-2, TURNO 1-4"
    ],
    [
     -3.12891,
@@ -7235,28 +7227,28 @@
     "Equipe apoio 5, TURNO 3-2"
    ],
    [
-    -3.00441,
-    -59.98107,
-    2,
-    0,
-    0,
-    0,
-    "253117",
-    "RUA LENINGRADO",
-    "19/10, 09/11",
-    "TURNO 2-3, TURNO 2-1"
-   ],
-   [
-    -3.11336,
-    -60.00632,
+    -3.12174,
+    -60.02776,
     2,
     0,
     1,
     0,
-    "336396",
-    "RUA SÁTIRO DIAS",
-    "30/10, 06/11",
+    "259431",
+    "AVENIDA WALTER RAYOL",
+    "20/10, 06/11",
     "TURNO 2-3, TURNO 2-1"
+   ],
+   [
+    -3.03211,
+    -59.9988,
+    2,
+    0,
+    2,
+    0,
+    "295923",
+    "RUA DOMINGOS DE BRIEGAS",
+    "07/11, 09/11",
+    "TURNO 3-2, TURNO 1-4"
    ],
    [
     -3.13756,
@@ -7331,28 +7323,28 @@
     "TURNO 1-3, TURNO 2-4"
    ],
    [
-    -3.11603,
-    -59.98445,
+    -3.11292,
+    -59.97894,
     2,
     0,
     0,
     0,
-    "018198",
-    "RUA FRANCISCO JOSE",
-    "10/11, 10/11",
-    "TURNO 1-4, TURNO 2-2"
+    "017395",
+    "RUA CONEGO WALTER NOGUEIRA",
+    "01/11, 05/11",
+    "TURNO 3-1, BRUNO PIMENTEL DE LIMA"
    ],
    [
-    -3.10471,
-    -60.04461,
+    -3.05091,
+    -60.0021,
     2,
     0,
     0,
     0,
-    "239102",
-    "AVENIDA SAO JORGE",
-    "10/11, 11/11",
-    "TURNO 2-1, Equipe apoio 2 - OBRA"
+    "sem nº",
+    "RUA BARAO DE TEFE",
+    "07/11, 10/11",
+    "TURNO 1-3, TURNO 1-4"
    ],
    [
     -3.12041,
@@ -7439,28 +7431,28 @@
     "TURNO 1-3, TURNO 2-2"
    ],
    [
-    -3.01381,
-    -60.06027,
+    -3.11603,
+    -59.98445,
     2,
     0,
-    1,
     0,
-    "sem nº",
-    "AVENIDA DO TURISMO",
-    "17/11, 17/11",
-    "TURNO 1-1"
+    0,
+    "018198",
+    "RUA FRANCISCO JOSE",
+    "10/11, 10/11",
+    "TURNO 1-4, TURNO 2-2"
    ],
    [
-    -3.05091,
-    -60.0021,
+    -3.10276,
+    -59.96351,
     2,
     0,
     0,
     0,
-    "sem nº",
-    "RUA BARAO DE TEFE",
-    "07/11, 10/11",
-    "TURNO 1-3, TURNO 1-4"
+    "333079",
+    "RUA ALBERTO CARREIRA",
+    "13/11, 17/11",
+    "TURNO 1-3, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
     -3.12335,
@@ -7535,28 +7527,28 @@
     "BRUNO PIMENTEL DE LIMA, OBRAS LEVES - 05 - MOT. EDUARDO"
    ],
    [
-    -3.1123,
-    -59.98804,
+    -3.00441,
+    -59.98107,
     2,
     0,
     0,
     0,
-    "019888",
-    "RUA MONSENHOR PACELLI",
-    "11/11, 25/11",
-    "TURNO 2-2, Equipe apoio 5"
+    "253117",
+    "RUA LENINGRADO",
+    "19/10, 09/11",
+    "TURNO 2-3, TURNO 2-1"
    ],
    [
-    -3.07406,
-    -59.99887,
+    -3.11209,
+    -59.98792,
     2,
     0,
     0,
     0,
-    "310884",
-    "RUA PAUL ADAM",
-    "18/11, 26/11",
-    "TURNO 2-1, TURNO 1-3"
+    "018990",
+    "RUA MONSENHOR PACELLI",
+    "24/11, 25/11",
+    "TURNO 1-4, Equipe apoio 5"
    ],
    [
     -3.10429,
@@ -7643,28 +7635,28 @@
     "TURNO 1-4, Equipe apoio 5"
    ],
    [
-    -3.05661,
-    -60.04255,
+    -3.1123,
+    -59.98804,
     2,
     0,
     0,
     0,
-    "326232",
-    "RUA CAMPOS BRAVOS",
-    "26/11, 27/11",
-    "TURNO 1-4, TURNO 3-2"
+    "019888",
+    "RUA MONSENHOR PACELLI",
+    "11/11, 25/11",
+    "TURNO 2-2, Equipe apoio 5"
    ],
    [
-    -3.11209,
-    -59.98792,
+    -3.07406,
+    -59.99887,
     2,
     0,
     0,
     0,
-    "018990",
-    "RUA MONSENHOR PACELLI",
-    "24/11, 25/11",
-    "TURNO 1-4, Equipe apoio 5"
+    "310884",
+    "RUA PAUL ADAM",
+    "18/11, 26/11",
+    "TURNO 2-1, TURNO 1-3"
    ],
    [
     -2.98581,
@@ -7739,28 +7731,28 @@
     "TURNO 1-2, TURNO 2-4"
    ],
    [
-    -3.08129,
-    -60.05701,
+    -3.06637,
+    -60.08457,
     2,
     0,
     0,
     0,
-    "222916",
-    "RUA VIRGILIO FERREIRA",
-    "29/09, 30/11",
-    "TURNO 2-2, TURNO 1-2"
+    "330260",
+    "AVENIDA CECILIA MEIRELES",
+    "11/11, 23/11",
+    "TURNO 2-1, TURNO 3-5"
    ],
    [
-    -3.0751,
-    -59.93154,
+    -3.13594,
+    -60.01718,
     2,
     0,
     0,
-    1,
-    "326512",
-    "RUA RIO GUAPORE",
-    "26/11, 01/12",
-    "EQUIPE RODRIGO CASTRO, OBRAS LEVES - 05 - MOT. EDUARDO"
+    0,
+    "292014",
+    "RUA JONATHAS PEDROSA",
+    "09/10, 30/11",
+    "TURNO 3-1"
    ],
    [
     -3.07519,
@@ -7847,28 +7839,28 @@
     "TURNO 2-1"
    ],
    [
-    -3.06637,
-    -60.08457,
+    -3.08129,
+    -60.05701,
     2,
     0,
     0,
     0,
-    "330260",
-    "AVENIDA CECILIA MEIRELES",
-    "11/11, 23/11",
-    "TURNO 2-1, TURNO 3-5"
+    "222916",
+    "RUA VIRGILIO FERREIRA",
+    "29/09, 30/11",
+    "TURNO 2-2, TURNO 1-2"
    ],
    [
-    -3.13594,
-    -60.01718,
+    -2.97807,
+    -59.98289,
     2,
     0,
+    1,
     0,
-    0,
-    "292014",
-    "RUA JONATHAS PEDROSA",
-    "09/10, 30/11",
-    "TURNO 3-1"
+    "332344",
+    "RUA GEREZIM",
+    "20/11, 23/11",
+    "TURNO 1-4, JOÃO PEDRO"
    ],
    [
     -2.98022,
@@ -7943,28 +7935,28 @@
     "TURNO 1-3, TURNO 1-2"
    ],
    [
-    -3.03008,
-    -59.96934,
+    -3.05661,
+    -60.04255,
     2,
     0,
     0,
     0,
-    "338285",
-    "AVENIDA NOEL NUTELS",
-    "22/10, 18/11",
-    "TURNO 1-3, TURNO 3-2"
+    "326232",
+    "RUA CAMPOS BRAVOS",
+    "26/11, 27/11",
+    "TURNO 1-4, TURNO 3-2"
    ],
    [
-    -3.12005,
-    -59.97888,
+    -3.08753,
+    -60.03837,
     2,
     0,
     0,
     0,
-    "sem nº",
-    "AVENIDA MANAUS",
-    "11/11, 19/11",
-    "TURNO 1-3"
+    "290351",
+    "QUADRA C. E. L. GENERAL THAUMATURGO SOTEROVAZ",
+    "05/11, 18/11",
+    "TURNO 3-2, TURNO 2-1"
    ],
    [
     -3.10145,
@@ -8051,28 +8043,28 @@
     "TURNO 3-6, TURNO 3-2"
    ],
    [
-    -3.11308,
-    -59.98624,
+    -3.03008,
+    -59.96934,
     2,
     0,
     0,
     0,
-    "331249",
-    "RUA MARIA DE MEDICI",
-    "03/10, 19/11",
-    "JOÃO PEDRO, TURNO 2-2"
+    "338285",
+    "AVENIDA NOEL NUTELS",
+    "22/10, 18/11",
+    "TURNO 1-3, TURNO 3-2"
    ],
    [
-    -3.08753,
-    -60.03837,
+    -3.12005,
+    -59.97888,
     2,
     0,
     0,
     0,
-    "290351",
-    "QUADRA C. E. L. GENERAL THAUMATURGO SOTEROVAZ",
-    "05/11, 18/11",
-    "TURNO 3-2, TURNO 2-1"
+    "sem nº",
+    "AVENIDA MANAUS",
+    "11/11, 19/11",
+    "TURNO 1-3"
    ],
    [
     -3.13635,
@@ -8147,16 +8139,40 @@
     "TURNO 2-4, TURNO 1-1"
    ],
    [
-    -3.11292,
-    -59.97894,
+    -3.01381,
+    -60.06027,
+    2,
+    0,
+    1,
+    0,
+    "sem nº",
+    "AVENIDA DO TURISMO",
+    "17/11, 17/11",
+    "TURNO 1-1"
+   ],
+   [
+    -3.06304,
+    -60.00327,
+    2,
+    0,
+    1,
+    0,
+    "sem nº",
+    "RUA VISCONDE DA PEDRA BRANCA",
+    "03/11, 05/11",
+    "TURNO 1-3, TURNO 1-2"
+   ],
+   [
+    -3.11308,
+    -59.98624,
     2,
     0,
     0,
     0,
-    "017395",
-    "RUA CONEGO WALTER NOGUEIRA",
-    "01/11, 05/11",
-    "TURNO 3-1, BRUNO PIMENTEL DE LIMA"
+    "331249",
+    "RUA MARIA DE MEDICI",
+    "03/10, 19/11",
+    "JOÃO PEDRO, TURNO 2-2"
    ],
    [
     -3.12736,
@@ -8327,40 +8343,16 @@
     "TURNO 2-3, TURNO 3-2"
    ],
    [
-    -2.97807,
-    -59.98289,
-    2,
-    0,
-    1,
-    0,
-    "332344",
-    "RUA GEREZIM",
-    "20/11, 23/11",
-    "TURNO 1-4, JOÃO PEDRO"
-   ],
-   [
-    -3.09593,
-    -60.02738,
+    -3.13836,
+    -59.98451,
     2,
     0,
     0,
     0,
-    "sem nº",
-    "RUA PRINCIPAL",
-    "15/10, 17/10",
-    "TURNO 1-2, Equipe apoio 5"
-   ],
-   [
-    -3.08104,
-    -60.01642,
-    2,
-    0,
-    0,
-    0,
-    "303144",
-    "RUA DOS PASSES",
-    "01/10, 20/10",
-    "TURNO 2-3, TURNO 3-5"
+    "004124",
+    "RUA DAS AGUIAS",
+    "17/10, 17/10",
+    "TURNO 3-2, TURNO 1-1"
    ],
    [
     -3.12118,
@@ -8447,28 +8439,28 @@
     "TURNO 1-2, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
-    -3.07844,
-    -60.01895,
+    -3.09593,
+    -60.02738,
     2,
     0,
     0,
     0,
-    "302412",
-    "RUA DESEMBARGADOR GASPAR GUIMARAES",
-    "07/10, 20/10",
-    "TURNO 3-1, TURNO 3-5"
+    "sem nº",
+    "RUA PRINCIPAL",
+    "15/10, 17/10",
+    "TURNO 1-2, Equipe apoio 5"
    ],
    [
-    -3.13836,
-    -59.98451,
+    -3.08104,
+    -60.01642,
     2,
     0,
     0,
     0,
-    "004124",
-    "RUA DAS AGUIAS",
-    "17/10, 17/10",
-    "TURNO 3-2, TURNO 1-1"
+    "303144",
+    "RUA DOS PASSES",
+    "01/10, 20/10",
+    "TURNO 2-3, TURNO 3-5"
    ],
    [
     -3.06407,
@@ -8543,28 +8535,28 @@
     "ADA AMORIM, TURNO 2-1"
    ],
    [
-    -3.12012,
-    -59.9952,
+    -3.1078,
+    -60.03889,
     2,
     0,
     0,
     0,
-    "260644",
-    "RUA ARISTOFANO ANTONY",
-    "05/10, 22/10",
-    "TURNO 2-3, TURNO 3-1"
+    "217694",
+    "PRACA DUQUE DE CAXIAS",
+    "02/10, 16/10",
+    "TURNO 3-2, TURNO 2-2"
    ],
    [
-    -3.13752,
-    -60.01599,
+    -3.09983,
+    -60.00196,
     2,
     0,
     0,
     0,
-    "292214",
-    "AVENIDA LOURENÇO DA SILVA BRAGA",
-    "23/10, 23/10",
-    "TURNO 3-1"
+    "215264",
+    "RUA EUCLIDES DA CUNHA",
+    "17/10, 21/10",
+    "TURNO 3-2, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
     -3.12207,
@@ -8651,28 +8643,28 @@
     "Equipe apoio 5, TURNO 1-3"
    ],
    [
-    -3.1078,
-    -60.03889,
+    -3.12012,
+    -59.9952,
     2,
     0,
     0,
     0,
-    "217694",
-    "PRACA DUQUE DE CAXIAS",
-    "02/10, 16/10",
-    "TURNO 3-2, TURNO 2-2"
+    "260644",
+    "RUA ARISTOFANO ANTONY",
+    "05/10, 22/10",
+    "TURNO 2-3, TURNO 3-1"
    ],
    [
-    -3.09983,
-    -60.00196,
+    -3.07944,
+    -60.02417,
     2,
     0,
     0,
     0,
-    "215264",
-    "RUA EUCLIDES DA CUNHA",
-    "17/10, 21/10",
-    "TURNO 3-2, OBRAS LEVES - 03 - MOT. LEANDRO"
+    "302450",
+    "RUA DESEMBARGADOR GASPAR GUIMARÃES",
+    "15/10, 16/10",
+    "TURNO 1-2, TURNO 3-2"
    ],
    [
     -3.1397,
@@ -8747,6 +8739,18 @@
     "TURNO 1-3, TURNO 3-5"
    ],
    [
+    -3.07844,
+    -60.01895,
+    2,
+    0,
+    0,
+    0,
+    "302412",
+    "RUA DESEMBARGADOR GASPAR GUIMARAES",
+    "07/10, 20/10",
+    "TURNO 3-1, TURNO 3-5"
+   ],
+   [
     -3.10809,
     -60.0574,
     2,
@@ -8757,18 +8761,6 @@
     "AVENIDA OSCAR BOREL",
     "24/09, 29/09",
     "TURNO 1-1, TURNO 3-2"
-   ],
-   [
-    -3.04667,
-    -59.92482,
-    2,
-    0,
-    0,
-    0,
-    "309392",
-    "RUA CANINANA",
-    "12/10, 13/10",
-    "TURNO 1-3, TURNO 3-6"
    ],
    [
     -3.12332,
@@ -8831,6 +8823,18 @@
     "TURNO 2-3, TURNO 1-3"
    ],
    [
+    -3.13372,
+    -60.01613,
+    2,
+    0,
+    1,
+    0,
+    "338571",
+    "PARQUE ELSA SIMÕES",
+    "09/10, 11/10",
+    "TURNO 2-3, TURNO 1-3"
+   ],
+   [
     -3.07069,
     -59.96945,
     2,
@@ -8855,16 +8859,16 @@
     "TURNO 1-3, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
-    -3.10017,
-    -60.05982,
+    -3.04667,
+    -59.92482,
     2,
     0,
     0,
     0,
-    "175825",
-    "RUA PACOBAIBA",
-    "24/09, 13/10",
-    "TURNO 1-1, TURNO 1-2"
+    "309392",
+    "RUA CANINANA",
+    "12/10, 13/10",
+    "TURNO 1-3, TURNO 3-6"
    ],
    [
     -3.10705,
@@ -8939,28 +8943,40 @@
     "TURNO 3-1"
    ],
    [
-    -3.13372,
-    -60.01613,
+    -3.13415,
+    -60.01606,
     2,
     0,
     1,
     0,
-    "338571",
+    "338566",
     "PARQUE ELSA SIMÕES",
     "09/10, 11/10",
     "TURNO 2-3, TURNO 1-3"
    ],
    [
-    -3.10429,
-    -60.0158,
+    -3.13752,
+    -60.01599,
     2,
     0,
-    1,
     0,
-    "215581",
-    "AVENIDA MACEIÓ",
-    "21/10, 23/10",
-    "TURNO 3-2, JOÃO PEDRO"
+    0,
+    "292214",
+    "AVENIDA LOURENÇO DA SILVA BRAGA",
+    "23/10, 23/10",
+    "TURNO 3-1"
+   ],
+   [
+    -3.10017,
+    -60.05982,
+    2,
+    0,
+    0,
+    0,
+    "175825",
+    "RUA PACOBAIBA",
+    "24/09, 13/10",
+    "TURNO 1-1, TURNO 1-2"
    ],
    [
     -3.11622,
@@ -9131,40 +9147,16 @@
     "TURNO 1-3, TURNO 3-6"
    ],
    [
-    -3.07944,
-    -60.02417,
+    -2.99443,
+    -60.00895,
     2,
     0,
     0,
     0,
-    "302450",
-    "RUA DESEMBARGADOR GASPAR GUIMARÃES",
-    "15/10, 16/10",
-    "TURNO 1-2, TURNO 3-2"
-   ],
-   [
-    -3.01222,
-    -59.9809,
-    2,
-    0,
-    0,
-    0,
-    "248978",
-    "RUA PAULO EDUARDO DE LIMA CJ R JUNIOR",
-    "28/10, 31/10",
-    "BRUNO PIMENTEL DE LIMA, TURNO 1-3"
-   ],
-   [
-    -3.01182,
-    -59.98085,
-    2,
-    0,
-    0,
-    0,
-    "232516",
-    "AVENIDA TENENTE ROXANA BONESSI",
-    "28/10, 01/11",
-    "BRUNO PIMENTEL DE LIMA, TURNO 2-5"
+    "221648",
+    "RUA DORGIVAL AZARIAS",
+    "19/10, 30/10",
+    "TURNO 3-5, TURNO 3-6"
    ],
    [
     -3.01163,
@@ -9251,28 +9243,28 @@
     "TURNO 3-2, TURNO 3-5"
    ],
    [
-    -3.07724,
-    -60.00564,
+    -3.01222,
+    -59.9809,
     2,
     0,
     0,
     0,
-    "211822",
-    "RUA RAINHA GUILHERMINA",
-    "27/09, 02/11",
-    "TURNO 3-4, TURNO 1-2"
+    "248978",
+    "RUA PAULO EDUARDO DE LIMA CJ R JUNIOR",
+    "28/10, 31/10",
+    "BRUNO PIMENTEL DE LIMA, TURNO 1-3"
    ],
    [
-    -2.99443,
-    -60.00895,
+    -3.01182,
+    -59.98085,
     2,
     0,
     0,
     0,
-    "221648",
-    "RUA DORGIVAL AZARIAS",
-    "19/10, 30/10",
-    "TURNO 3-5, TURNO 3-6"
+    "232516",
+    "AVENIDA TENENTE ROXANA BONESSI",
+    "28/10, 01/11",
+    "BRUNO PIMENTEL DE LIMA, TURNO 2-5"
    ],
    [
     -3.10012,
@@ -9347,28 +9339,28 @@
     "TURNO 3-5, BRUNO PIMENTEL DE LIMA"
    ],
    [
-    -3.10243,
-    -60.01438,
+    -3.08059,
+    -60.02804,
     2,
     0,
     0,
     0,
-    "312743",
-    "RUA CURITIBA",
-    "30/10, 04/11",
-    "TURNO 2-3, TURNO 3-1"
+    "339668",
+    "AVENIDA CONSTANTINO NERY",
+    "27/10, 29/10",
+    "TURNO 3-1, JOÃO PEDRO"
    ],
    [
-    -3.06304,
-    -60.00327,
+    -3.0874,
+    -60.00446,
     2,
     0,
-    1,
     0,
-    "sem nº",
-    "RUA VISCONDE DA PEDRA BRANCA",
-    "03/11, 05/11",
-    "TURNO 1-3, TURNO 1-2"
+    0,
+    "338261",
+    "AVENIDA EFIGENIO SALLES",
+    "03/11, 04/11",
+    "TURNO 1-3, TURNO 3-1"
    ],
    [
     -3.10484,
@@ -9455,28 +9447,28 @@
     "TURNO 2-5, Equipe apoio 5"
    ],
    [
-    -3.08059,
-    -60.02804,
+    -3.10243,
+    -60.01438,
     2,
     0,
     0,
     0,
-    "339668",
-    "AVENIDA CONSTANTINO NERY",
-    "27/10, 29/10",
-    "TURNO 3-1, JOÃO PEDRO"
+    "312743",
+    "RUA CURITIBA",
+    "30/10, 04/11",
+    "TURNO 2-3, TURNO 3-1"
    ],
    [
-    -3.0874,
-    -60.00446,
+    -3.10684,
+    -60.06462,
     2,
     0,
     0,
     0,
-    "338261",
-    "AVENIDA EFIGENIO SALLES",
-    "03/11, 04/11",
-    "TURNO 1-3, TURNO 3-1"
+    "156379",
+    "PRACA DO LEME",
+    "27/10, 29/10",
+    "TURNO 3-5, TURNO 1-3"
    ],
    [
     -2.97288,
@@ -9551,28 +9543,28 @@
     "TURNO 2-3"
    ],
    [
-    -3.13762,
-    -60.02416,
+    -3.07724,
+    -60.00564,
     2,
     0,
     0,
     0,
-    "012758",
-    "AVENIDA FLORIANO PEIXOTO",
-    "09/10, 23/10",
-    "TURNO 3-5"
+    "211822",
+    "RUA RAINHA GUILHERMINA",
+    "27/09, 02/11",
+    "TURNO 3-4, TURNO 1-2"
    ],
    [
-    -3.08348,
-    -60.04104,
+    -2.99116,
+    -60.01643,
     2,
     0,
     0,
     0,
-    "271474",
-    "RUA MARTIM AFONSO DE SOUZA",
-    "23/10, 24/10",
-    "TURNO 3-2, TURNO 3-6"
+    "296582",
+    "RUA QUATRO DE ABRIL",
+    "19/10, 23/10",
+    "TURNO 3-5, TURNO 1-3"
    ],
    [
     -3.12534,
@@ -9659,28 +9651,28 @@
     "TURNO 2-1, TURNO 3-5"
    ],
    [
-    -3.08329,
-    -60.04071,
+    -3.13762,
+    -60.02416,
     2,
     0,
     0,
     0,
-    "271476",
+    "012758",
+    "AVENIDA FLORIANO PEIXOTO",
+    "09/10, 23/10",
+    "TURNO 3-5"
+   ],
+   [
+    -3.08348,
+    -60.04104,
+    2,
+    0,
+    0,
+    0,
+    "271474",
     "RUA MARTIM AFONSO DE SOUZA",
     "23/10, 24/10",
     "TURNO 3-2, TURNO 3-6"
-   ],
-   [
-    -2.99116,
-    -60.01643,
-    2,
-    0,
-    0,
-    0,
-    "296582",
-    "RUA QUATRO DE ABRIL",
-    "19/10, 23/10",
-    "TURNO 3-5, TURNO 1-3"
    ],
    [
     -3.12483,
@@ -9755,16 +9747,40 @@
     "TURNO 1-3, JOÃO PEDRO"
    ],
    [
-    -3.08751,
-    -60.04716,
+    -3.10429,
+    -60.0158,
+    2,
+    0,
+    1,
+    0,
+    "215581",
+    "AVENIDA MACEIÓ",
+    "21/10, 23/10",
+    "TURNO 3-2, JOÃO PEDRO"
+   ],
+   [
+    -3.0751,
+    -59.93154,
     2,
     0,
     0,
     1,
-    "240764",
-    "RUA CLARA CORDEIRO",
+    "326512",
+    "RUA RIO GUAPORE",
     "26/11, 01/12",
-    "EQUIPE RODRIGO CASTRO, OBRAS LEVES - 03 - MOT. LEANDRO"
+    "EQUIPE RODRIGO CASTRO, OBRAS LEVES - 05 - MOT. EDUARDO"
+   ],
+   [
+    -3.08329,
+    -60.04071,
+    2,
+    0,
+    0,
+    0,
+    "271476",
+    "RUA MARTIM AFONSO DE SOUZA",
+    "23/10, 24/10",
+    "TURNO 3-2, TURNO 3-6"
    ],
    [
     -3.07644,
@@ -9935,40 +9951,16 @@
     "TURNO 3-1, TURNO 1-3"
    ],
    [
-    -3.10684,
-    -60.06462,
-    2,
-    0,
-    0,
-    0,
-    "156379",
-    "PRACA DO LEME",
-    "27/10, 29/10",
-    "TURNO 3-5, TURNO 1-3"
-   ],
-   [
-    -3.08481,
-    -59.9516,
+    -3.05498,
+    -60.04529,
     2,
     0,
     0,
     1,
-    "212885",
-    "AVENIDA AUTAZ MIRIM",
-    "19/12, 23/12",
-    "TURNO 3-4, TURNO 3-2"
-   ],
-   [
-    -3.04896,
-    -59.97301,
-    2,
-    1,
-    0,
-    0,
-    "305600",
-    "RUA CARAUBAS",
-    "24/09, 26/09",
-    "TURNO 1-2"
+    "325398",
+    "RUA BAGE",
+    "20/12, 23/12",
+    "TURNO 3-5, TURNO 3-4"
    ],
    [
     -3.11833,
@@ -10055,6 +10047,18 @@
     "TURNO 3-6, TURNO 3-4"
    ],
    [
+    -3.08481,
+    -59.9516,
+    2,
+    0,
+    0,
+    1,
+    "212885",
+    "AVENIDA AUTAZ MIRIM",
+    "19/12, 23/12",
+    "TURNO 3-4, TURNO 3-2"
+   ],
+   [
     -3.12341,
     -60.02567,
     2,
@@ -10065,18 +10069,6 @@
     "AVENIDA TARUMA",
     "24/09, 26/09",
     "TURNO 2-3, OBRAS LEVES - 03 - MOT. LEANDRO"
-   ],
-   [
-    -3.05498,
-    -60.04529,
-    2,
-    0,
-    0,
-    1,
-    "325398",
-    "RUA BAGE",
-    "20/12, 23/12",
-    "TURNO 3-5, TURNO 3-4"
    ],
    [
     -3.07917,
@@ -10149,6 +10141,18 @@
     "RUA SAO FRANCISCO",
     "18/11, 22/12",
     "ADA AMORIM, TURNO 1-3"
+   ],
+   [
+    -3.05495,
+    -60.04546,
+    2,
+    0,
+    0,
+    1,
+    "325397",
+    "RUA BAGE",
+    "20/12, 22/12",
+    "TURNO 3-5, TURNO 1-1"
    ],
    [
     -3.08829,
@@ -10259,16 +10263,16 @@
     "TURNO 3-4, TURNO 3-1"
    ],
    [
-    -3.05495,
-    -60.04546,
+    -3.03234,
+    -59.91091,
     2,
     0,
     0,
     1,
-    "325397",
-    "RUA BAGE",
-    "20/12, 22/12",
-    "TURNO 3-5, TURNO 1-1"
+    "251548",
+    "BECO DAS FLORES",
+    "04/11, 22/12",
+    "Equipe apoio 5, TURNO 1-4"
    ],
    [
     -2.97121,
@@ -10355,28 +10359,16 @@
     "TURNO 3-6, TURNO 3-4"
    ],
    [
-    -3.02046,
-    -60.07615,
+    -2.98019,
+    -60.08947,
     2,
     0,
     0,
     1,
-    "sem nº",
-    "RUA ANTONIO MARCOS",
-    "18/12, 18/12",
-    "TURNO 1-1"
-   ],
-   [
-    -2.97017,
-    -60.00255,
-    2,
-    0,
-    0,
-    1,
-    "150880",
-    "ROTATORIA DA AVENIDA COMENDADOR JOSE CRUZ",
-    "19/12, 19/12",
-    "TURNO 3-5, TURNO 2-1"
+    "335317",
+    "ESTRADA DA VIVENDA VERDE",
+    "28/11, 18/12",
+    "TURNO 1-3, TURNO 1-1"
    ],
    [
     -3.05102,
@@ -10463,28 +10455,28 @@
     "TURNO 2-4, TURNO 1-2"
    ],
    [
-    -3.10687,
-    -60.0227,
+    -3.02046,
+    -60.07615,
     2,
     0,
     0,
     1,
-    "264806",
-    "AVENIDA JOAO VALERIO",
-    "18/12, 20/12",
-    "TURNO 3-1, TURNO 3-5"
+    "sem nº",
+    "RUA ANTONIO MARCOS",
+    "18/12, 18/12",
+    "TURNO 1-1"
    ],
    [
-    -2.98019,
-    -60.08947,
+    -2.97017,
+    -60.00255,
     2,
     0,
     0,
     1,
-    "335317",
-    "ESTRADA DA VIVENDA VERDE",
-    "28/11, 18/12",
-    "TURNO 1-3, TURNO 1-1"
+    "150880",
+    "ROTATORIA DA AVENIDA COMENDADOR JOSE CRUZ",
+    "19/12, 19/12",
+    "TURNO 3-5, TURNO 2-1"
    ],
    [
     -2.98171,
@@ -10559,28 +10551,28 @@
     "TURNO 1-2"
    ],
    [
-    -3.122,
-    -60.03361,
+    -3.10256,
+    -60.00126,
     2,
     0,
     0,
     1,
-    "201568",
-    "RUA PRIMEIRO DE MAIO",
-    "20/12, 21/12",
-    "TURNO 2-2, TURNO 3-1"
+    "215199",
+    "RUA BACARE",
+    "17/12, 18/12",
+    "TURNO 3-1, TURNO 1-4"
    ],
    [
-    -3.03234,
-    -59.91091,
+    -3.12249,
+    -60.03391,
     2,
     0,
     0,
     1,
-    "251548",
-    "BECO DAS FLORES",
-    "04/11, 22/12",
-    "Equipe apoio 5, TURNO 1-4"
+    "201566",
+    "RUA PRIMEIRO DE MAIO",
+    "12/12, 20/12",
+    "TURNO 3-5, TURNO 2-2"
    ],
    [
     -3.06847,
@@ -10667,6 +10659,18 @@
     "TURNO 1-3, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
+    -3.122,
+    -60.03361,
+    2,
+    0,
+    0,
+    1,
+    "201568",
+    "RUA PRIMEIRO DE MAIO",
+    "20/12, 21/12",
+    "TURNO 2-2, TURNO 3-1"
+   ],
+   [
     -3.07909,
     -59.98517,
     2,
@@ -10677,18 +10681,6 @@
     "RUA MONTEIRO LOBATO",
     "30/09, 30/09",
     "TURNO 1-3"
-   ],
-   [
-    -3.12249,
-    -60.03391,
-    2,
-    0,
-    0,
-    1,
-    "201566",
-    "RUA PRIMEIRO DE MAIO",
-    "12/12, 20/12",
-    "TURNO 3-5, TURNO 2-2"
    ],
    [
     -3.0852,
@@ -10760,6 +10752,18 @@
     "176148",
     "RUA DOM JOAO",
     "08/11, 20/12",
+    "TURNO 3-1, TURNO 3-5"
+   ],
+   [
+    -3.10687,
+    -60.0227,
+    2,
+    0,
+    0,
+    1,
+    "264806",
+    "AVENIDA JOAO VALERIO",
+    "18/12, 20/12",
     "TURNO 3-1, TURNO 3-5"
    ],
    [
@@ -11375,16 +11379,16 @@
     "TURNO 3-1"
    ],
    [
-    -3.10256,
-    -60.00126,
+    -3.10818,
+    -60.02476,
     2,
     0,
-    0,
     1,
-    "215199",
-    "RUA BACARE",
-    "17/12, 18/12",
-    "TURNO 3-1, TURNO 1-4"
+    1,
+    "sem nº",
+    "RUA PARA",
+    "10/12, 18/12",
+    "TURNO 1-2, TURNO 3-1"
    ],
    [
     -3.06201,
@@ -11567,28 +11571,16 @@
     "TURNO 2-3, TURNO 1-4"
    ],
    [
-    -3.11805,
-    -59.98077,
+    -3.10798,
+    -60.05954,
     2,
     0,
-    0,
     1,
-    "017793",
-    "RUA JOAO XIMENES ARAGAO",
-    "04/10, 09/12",
-    "TURNO 3-2, TURNO 2-2"
-   ],
-   [
-    -3.11966,
-    -60.02076,
-    2,
-    0,
-    0,
     1,
-    "013949",
-    "TRAVESSA GETULIO VARGAS",
-    "15/10, 10/12",
-    "TURNO 1-2, TURNO 3-1"
+    "207632",
+    "RUA DEZOITO DE OUTUBRO",
+    "26/11, 09/12",
+    "TURNO 1-4"
    ],
    [
     -2.97485,
@@ -11675,28 +11667,28 @@
     "TURNO 3-4, Equipe apoio 5"
    ],
    [
-    -3.00651,
-    -59.98779,
+    -3.11805,
+    -59.98077,
     2,
     0,
     0,
     1,
-    "sem nº",
-    "RUA FERNAO DE MAGALHAES",
-    "24/11, 10/12",
-    "TURNO 1-3, TURNO 3-1"
+    "017793",
+    "RUA JOAO XIMENES ARAGAO",
+    "04/10, 09/12",
+    "TURNO 3-2, TURNO 2-2"
    ],
    [
-    -3.10798,
-    -60.05954,
+    -3.11966,
+    -60.02076,
     2,
     0,
+    0,
     1,
-    1,
-    "207632",
-    "RUA DEZOITO DE OUTUBRO",
-    "26/11, 09/12",
-    "TURNO 1-4"
+    "013949",
+    "TRAVESSA GETULIO VARGAS",
+    "15/10, 10/12",
+    "TURNO 1-2, TURNO 3-1"
    ],
    [
     -3.00948,
@@ -11771,28 +11763,28 @@
     "TURNO 3-1, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
-    -3.09428,
-    -59.99126,
+    -3.12141,
+    -60.01415,
     2,
     0,
     0,
     1,
-    "311656",
-    "RUA CONSTELACAO DE PEIXES",
-    "12/11, 11/12",
-    "BRUNO PIMENTEL DE LIMA, TURNO 3-5"
+    "005802",
+    "RUA JONATHAS PEDROSA",
+    "04/12, 07/12",
+    "TURNO 2-1, TURNO 3-1"
    ],
    [
-    -3.11497,
-    -59.98372,
+    -3.05854,
+    -60.03209,
     2,
     0,
     0,
     1,
-    "018174",
-    "RUA PROFESSOR ALEXANDRE RAYOL",
-    "16/11, 11/12",
-    "TURNO 2-2"
+    "240063",
+    "RUA 27 DE OUTUBRO",
+    "01/11, 11/12",
+    "TURNO 3-5, TURNO 3-1"
    ],
    [
     -3.13338,
@@ -11879,28 +11871,28 @@
     "BRUNO PIMENTEL DE LIMA, TURNO 1-3"
    ],
    [
-    -3.12141,
-    -60.01415,
+    -3.09428,
+    -59.99126,
     2,
     0,
     0,
     1,
-    "005802",
-    "RUA JONATHAS PEDROSA",
-    "04/12, 07/12",
-    "TURNO 2-1, TURNO 3-1"
+    "311656",
+    "RUA CONSTELACAO DE PEIXES",
+    "12/11, 11/12",
+    "BRUNO PIMENTEL DE LIMA, TURNO 3-5"
    ],
    [
-    -3.05854,
-    -60.03209,
+    -3.09212,
+    -60.02573,
     2,
     0,
     0,
     1,
-    "240063",
-    "RUA 27 DE OUTUBRO",
-    "01/11, 11/12",
-    "TURNO 3-5, TURNO 3-1"
+    "183017",
+    "RUA PENSADOR",
+    "25/11, 06/12",
+    "TURNO 1-4, TURNO 3-5"
    ],
    [
     -2.97411,
@@ -11975,28 +11967,28 @@
     "TURNO 1-2, TURNO 3-5"
    ],
    [
-    -3.1144,
-    -60.01644,
+    -3.00651,
+    -59.98779,
     2,
     0,
     0,
     1,
-    "313422",
-    "RUA BELEM",
-    "01/11, 02/12",
-    "TURNO 3-5, OBRAS LEVES - 02 - MOT. EMERSON"
+    "sem nº",
+    "RUA FERNAO DE MAGALHAES",
+    "24/11, 10/12",
+    "TURNO 1-3, TURNO 3-1"
    ],
    [
-    -3.03807,
-    -60.02473,
+    -3.0911,
+    -60.01818,
     2,
     0,
     0,
     1,
-    "273476",
-    "AVENIDA SANTOS DUMONT",
-    "19/11, 03/12",
-    "TURNO 3-4, BRUNO PIMENTEL DE LIMA"
+    "242557",
+    "AVENIDA DARCY VARGAS",
+    "02/12, 02/12",
+    "TURNO 3-1, Equipe apoio 5"
    ],
    [
     -2.98859,
@@ -12083,28 +12075,28 @@
     "TURNO 3-5, TURNO 3-1"
    ],
    [
-    -3.09876,
-    -60.00291,
+    -3.1144,
+    -60.01644,
     2,
     0,
     0,
     1,
-    "sem nº",
-    "RUA SEVERIANO NUNES",
-    "15/10, 03/12",
-    "TURNO 3-1, TURNO 2-4"
+    "313422",
+    "RUA BELEM",
+    "01/11, 02/12",
+    "TURNO 3-5, OBRAS LEVES - 02 - MOT. EMERSON"
    ],
    [
-    -3.0911,
-    -60.01818,
+    -3.03807,
+    -60.02473,
     2,
     0,
     0,
     1,
-    "242557",
-    "AVENIDA DARCY VARGAS",
-    "02/12, 02/12",
-    "TURNO 3-1, Equipe apoio 5"
+    "273476",
+    "AVENIDA SANTOS DUMONT",
+    "19/11, 03/12",
+    "TURNO 3-4, BRUNO PIMENTEL DE LIMA"
    ],
    [
     -3.09104,
@@ -12179,16 +12171,40 @@
     "TURNO 1-3"
    ],
    [
-    -3.14615,
-    -59.99947,
+    -3.08751,
+    -60.04716,
     2,
     0,
     0,
     1,
-    "000943",
-    "RUA PRESIDENTE KENNEDY",
-    "31/10, 11/12",
-    "TURNO 3-1, TURNO 2-2"
+    "240764",
+    "RUA CLARA CORDEIRO",
+    "26/11, 01/12",
+    "EQUIPE RODRIGO CASTRO, OBRAS LEVES - 03 - MOT. LEANDRO"
+   ],
+   [
+    -3.11497,
+    -59.98372,
+    2,
+    0,
+    0,
+    1,
+    "018174",
+    "RUA PROFESSOR ALEXANDRE RAYOL",
+    "16/11, 11/12",
+    "TURNO 2-2"
+   ],
+   [
+    -3.09876,
+    -60.00291,
+    2,
+    0,
+    0,
+    1,
+    "sem nº",
+    "RUA SEVERIANO NUNES",
+    "15/10, 03/12",
+    "TURNO 3-1, TURNO 2-4"
    ],
    [
     -3.10202,
@@ -12359,40 +12375,16 @@
     "TURNO 1-3, TURNO 3-5"
    ],
    [
-    -3.09212,
-    -60.02573,
+    -2.994,
+    -60.00407,
     2,
     0,
     0,
     1,
-    "183017",
-    "RUA PENSADOR",
-    "25/11, 06/12",
-    "TURNO 1-4, TURNO 3-5"
-   ],
-   [
-    -3.12119,
-    -59.9911,
-    2,
-    0,
-    0,
-    1,
-    "213121",
-    "BECO NOVA VIDA",
-    "14/12, 16/12",
-    "TURNO 1-4"
-   ],
-   [
-    -3.03515,
-    -60.00117,
-    2,
-    0,
-    0,
-    1,
-    "295993",
-    "AVENIDA FRANCISCO QUEIROZ",
-    "16/12, 17/12",
-    "JOÃO PEDRO, TURNO 3-6"
+    "296124",
+    "RUA CAMPOS SALES",
+    "26/11, 16/12",
+    "TURNO 2-4, TURNO 1-2"
    ],
    [
     -3.10545,
@@ -12479,28 +12471,28 @@
     "TURNO 3-1, TURNO 2-3"
    ],
    [
-    -3.09866,
-    -60.00617,
+    -3.12119,
+    -59.9911,
     2,
     0,
     0,
     1,
-    "214687",
-    "RUA BELO HORIZONTE",
-    "25/11, 17/12",
-    "JOÃO PEDRO, TURNO 3-5"
+    "213121",
+    "BECO NOVA VIDA",
+    "14/12, 16/12",
+    "TURNO 1-4"
    ],
    [
-    -2.994,
-    -60.00407,
+    -3.03515,
+    -60.00117,
     2,
     0,
     0,
     1,
-    "296124",
-    "RUA CAMPOS SALES",
-    "26/11, 16/12",
-    "TURNO 2-4, TURNO 1-2"
+    "295993",
+    "AVENIDA FRANCISCO QUEIROZ",
+    "16/12, 17/12",
+    "JOÃO PEDRO, TURNO 3-6"
    ],
    [
     -3.12716,
@@ -12575,28 +12567,28 @@
     "TURNO 3-1, JOÃO PEDRO"
    ],
    [
-    -3.11181,
-    -60.01986,
+    -3.13316,
+    -59.98281,
     2,
     0,
     0,
     1,
-    "215423",
-    "RUA SÃO LUIZ",
-    "16/12, 17/12",
-    "BRUNO PIMENTEL DE LIMA, TURNO 2-1"
+    "334100",
+    "AVENIDA AÇAÍ",
+    "11/12, 15/12",
+    "TURNO 3-1, JOÃO PEDRO"
    ],
    [
-    -3.10818,
-    -60.02476,
+    -3.10116,
+    -60.00304,
     2,
     0,
+    0,
     1,
-    1,
-    "sem nº",
-    "RUA PARA",
-    "10/12, 18/12",
-    "TURNO 1-2, TURNO 3-1"
+    "216131",
+    "RUA SANTA CLAUDIA",
+    "10/12, 17/12",
+    "TURNO 3-1, TURNO 2-1"
    ],
    [
     -3.0377,
@@ -12683,28 +12675,28 @@
     "TURNO 3-4, TURNO 2-3"
    ],
    [
-    -3.13316,
-    -59.98281,
+    -3.11181,
+    -60.01986,
     2,
     0,
     0,
     1,
-    "334100",
-    "AVENIDA AÇAÍ",
-    "11/12, 15/12",
-    "TURNO 3-1, JOÃO PEDRO"
+    "215423",
+    "RUA SÃO LUIZ",
+    "16/12, 17/12",
+    "BRUNO PIMENTEL DE LIMA, TURNO 2-1"
    ],
    [
-    -3.10116,
-    -60.00304,
+    -3.04292,
+    -59.9406,
     2,
     0,
     0,
     1,
-    "216131",
-    "RUA SANTA CLAUDIA",
-    "10/12, 17/12",
-    "TURNO 3-1, TURNO 2-1"
+    "319341",
+    "RUA DAS VIOLETAS",
+    "25/11, 15/12",
+    "TURNO 1-2, OBRAS LEVES - 05 - MOT. EDUARDO"
    ],
    [
     -3.10925,
@@ -12779,28 +12771,28 @@
     "TURNO 3-6"
    ],
    [
-    -3.09908,
-    -60.07117,
+    -3.09866,
+    -60.00617,
     2,
     0,
     0,
     1,
-    "329154",
+    "214687",
+    "RUA BELO HORIZONTE",
+    "25/11, 17/12",
+    "JOÃO PEDRO, TURNO 3-5"
+   ],
+   [
+    -3.09922,
+    -60.07102,
+    2,
+    0,
+    0,
+    1,
+    "329155",
     "RUA NELSON RODRIGUES",
     "03/12, 12/12",
     "TURNO 3-2, TURNO 2-1"
-   ],
-   [
-    -2.96798,
-    -60.07641,
-    2,
-    0,
-    0,
-    1,
-    "sem nº",
-    "TRAVESSA SOL NASCENTE",
-    "12/12, 14/12",
-    "TURNO 2-1"
    ],
    [
     -3.02736,
@@ -12887,28 +12879,28 @@
     "TURNO 3-2, TURNO 2-1"
    ],
    [
-    -3.11216,
-    -60.00396,
-    2,
-    0,
-    1,
-    1,
-    "273217",
-    "RUA DOMINGOS MONTEIRO",
-    "18/11, 14/12",
-    "TURNO 2-2, OBRAS LEVES - 03 - MOT. LEANDRO"
-   ],
-   [
-    -3.09922,
-    -60.07102,
+    -3.09908,
+    -60.07117,
     2,
     0,
     0,
     1,
-    "329155",
+    "329154",
     "RUA NELSON RODRIGUES",
     "03/12, 12/12",
     "TURNO 3-2, TURNO 2-1"
+   ],
+   [
+    -2.96798,
+    -60.07641,
+    2,
+    0,
+    0,
+    1,
+    "sem nº",
+    "TRAVESSA SOL NASCENTE",
+    "12/12, 14/12",
+    "TURNO 2-1"
    ],
    [
     -2.9902,
@@ -12983,6 +12975,18 @@
     "TURNO 2-1"
    ],
    [
+    -3.14615,
+    -59.99947,
+    2,
+    0,
+    0,
+    1,
+    "000943",
+    "RUA PRESIDENTE KENNEDY",
+    "31/10, 11/12",
+    "TURNO 3-1, TURNO 2-2"
+   ],
+   [
     -3.09155,
     -59.89562,
     2,
@@ -12993,6 +12997,18 @@
     "AVENIDA GETULIO VARGAS",
     "06/11, 17/11",
     "TURNO 3-4, TURNO 1-4"
+   ],
+   [
+    -3.11216,
+    -60.00396,
+    2,
+    0,
+    1,
+    1,
+    "273217",
+    "RUA DOMINGOS MONTEIRO",
+    "18/11, 14/12",
+    "TURNO 2-2, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
     -3.13399,
@@ -13161,18 +13177,6 @@
     "RESIDENCIAL PROSAMIM DO CAJUAL",
     "14/12, 15/12",
     "TURNO 1-4"
-   ],
-   [
-    -3.04292,
-    -59.9406,
-    2,
-    0,
-    0,
-    1,
-    "319341",
-    "RUA DAS VIOLETAS",
-    "25/11, 15/12",
-    "TURNO 1-2, OBRAS LEVES - 05 - MOT. EDUARDO"
    ],
    [
     -3.13708,
@@ -13583,28 +13587,16 @@
     "TURNO 1-3, TURNO 3-1"
    ],
    [
-    -3.02615,
-    -59.92323,
+    -3.03451,
+    -60.0011,
     2,
     1,
     0,
     1,
-    "209456",
-    "RUA LEOPOLDO BAYMA",
-    "16/12, 17/12",
-    "TURNO 2-4, TURNO 1-3"
-   ],
-   [
-    -3.13621,
-    -60.02451,
-    2,
-    1,
-    0,
-    1,
-    "307225",
-    "RUA MARECHAL DEODORO",
-    "18/10, 17/12",
-    "TURNO 2-5, TURNO 3-5"
+    "298000",
+    "RUA PROFESSORA EMILIA GRANA",
+    "12/12, 17/12",
+    "TURNO 3-6, TURNO 1-2"
    ],
    [
     -3.07259,
@@ -13691,28 +13683,28 @@
     "TURNO 3-6, TURNO 1-2"
    ],
    [
-    -3.07565,
-    -59.94839,
+    -3.02615,
+    -59.92323,
     2,
     1,
     0,
     1,
-    "318076",
-    "RUA LAGOA SANTA",
+    "209456",
+    "RUA LEOPOLDO BAYMA",
     "16/12, 17/12",
-    "TURNO 3-6"
+    "TURNO 2-4, TURNO 1-3"
    ],
    [
-    -3.03451,
-    -60.0011,
+    -3.13621,
+    -60.02451,
     2,
     1,
     0,
     1,
-    "298000",
-    "RUA PROFESSORA EMILIA GRANA",
-    "12/12, 17/12",
-    "TURNO 3-6, TURNO 1-2"
+    "307225",
+    "RUA MARECHAL DEODORO",
+    "18/10, 17/12",
+    "TURNO 2-5, TURNO 3-5"
    ],
    [
     -3.08192,
@@ -13787,88 +13779,16 @@
     "TURNO 3-2, TURNO 2-4"
    ],
    [
-    -3.00326,
-    -60.00131,
+    -3.02644,
+    -59.95204,
     2,
     1,
     0,
     1,
-    "297291",
-    "RUA LOURO TACHI",
-    "08/12, 13/12",
-    "TURNO 3-6, TURNO 2-2"
-   ],
-   [
-    -3.10252,
-    -60.00433,
-    2,
-    1,
-    0,
-    1,
-    "215315",
-    "RUA BOM SUCESSO",
-    "26/10, 16/12",
-    "OBRAS LEVES - 03 - MOT. LEANDRO, TURNO 3-5"
-   ],
-   [
-    -3.13387,
-    -59.9865,
-    2,
-    1,
-    0,
-    1,
-    "270695",
-    "PRACA GOVERNADOR DANILO MATOS AREOSA",
-    "17/10, 16/12",
-    "TURNO 2-1, TURNO 2-3"
-   ],
-   [
-    -2.98023,
-    -60.09092,
-    2,
-    1,
-    0,
-    1,
-    "335320",
-    "ESTRADA DA VIVENDA VERDE",
-    "28/11, 16/12",
-    "TURNO 1-3, TURNO 2-1"
-   ],
-   [
-    -2.98023,
-    -60.0921,
-    2,
-    1,
-    0,
-    1,
-    "335322",
-    "ESTRADA DA VIVENDA VERDE",
-    "09/11, 16/12",
-    "TURNO 3-2, TURNO 2-1"
-   ],
-   [
-    -2.98025,
-    -60.09275,
-    2,
-    1,
-    0,
-    1,
-    "335323",
-    "ESTRADA VIVENDA VERDE",
-    "09/11, 16/12",
-    "TURNO 3-2, TURNO 2-1"
-   ],
-   [
-    -3.01032,
-    -59.95863,
-    2,
-    1,
-    0,
-    1,
-    "196615",
-    "RUA CANÃA",
-    "04/12, 16/12",
-    "OBRAS LEVES - 02 - MOT. EMERSON, TURNO 1-2"
+    "298598",
+    "RUA TUIUIUS",
+    "14/11, 17/12",
+    "TURNO 2-4"
    ],
    [
     -3.0265,
@@ -13883,76 +13803,16 @@
     "Equipe apoio 5, TURNO 1-4"
    ],
    [
-    -3.08668,
-    -60.0339,
+    -3.1451,
+    -60.00657,
     2,
     1,
     0,
     1,
-    "241178",
-    "RUA BRIGADEIRO JOAO CAMARAO",
-    "15/11, 16/12",
-    "TURNO 3-4, OBRAS LEVES - 05 - MOT. EDUARDO"
-   ],
-   [
-    -2.99383,
-    -60.0044,
-    2,
-    1,
-    0,
-    1,
-    "296123",
-    "RUA CAMPOS SALES",
-    "17/10, 16/12",
-    "TURNO 2-4, TURNO 1-2"
-   ],
-   [
-    -3.01403,
-    -59.9863,
-    2,
-    1,
-    1,
-    1,
-    "232532",
-    "AVENIDA TENENTE ROXANA BONESSI",
-    "02/12, 16/12",
-    "TURNO 3-6, TURNO 1-2"
-   ],
-   [
-    -3.09397,
-    -60.03221,
-    2,
-    1,
-    0,
-    1,
-    "322160",
-    "CAMPO DO CONJUNTO TOCANTINS",
-    "15/12, 16/12",
-    "TURNO 3-1, TURNO 3-2"
-   ],
-   [
-    -3.11107,
-    -60.01835,
-    2,
-    1,
-    0,
-    1,
-    "305740",
-    "RUA BRASIL",
-    "12/11, 16/12",
-    "OBRAS LEVES - 03 - MOT. LEANDRO, TURNO 3-5"
-   ],
-   [
-    -3.11956,
-    -59.97926,
-    2,
-    1,
-    0,
-    1,
-    "323628",
-    "AVENIDA FERNANDO PESSOA",
-    "12/10, 15/12",
-    "TURNO 2-3, TURNO 2-1"
+    "244257",
+    "RUA ADALBERTO FERRAZ",
+    "27/11, 15/12",
+    "TURNO 1-3, TURNO 2-3"
    ],
    [
     -3.14508,
@@ -13967,16 +13827,172 @@
     "TURNO 1-3, TURNO 2-3"
    ],
    [
-    -3.1451,
-    -60.00657,
+    -3.11956,
+    -59.97926,
     2,
     1,
     0,
     1,
-    "244257",
-    "RUA ADALBERTO FERRAZ",
-    "27/11, 15/12",
-    "TURNO 1-3, TURNO 2-3"
+    "323628",
+    "AVENIDA FERNANDO PESSOA",
+    "12/10, 15/12",
+    "TURNO 2-3, TURNO 2-1"
+   ],
+   [
+    -3.11107,
+    -60.01835,
+    2,
+    1,
+    0,
+    1,
+    "305740",
+    "RUA BRASIL",
+    "12/11, 16/12",
+    "OBRAS LEVES - 03 - MOT. LEANDRO, TURNO 3-5"
+   ],
+   [
+    -3.09397,
+    -60.03221,
+    2,
+    1,
+    0,
+    1,
+    "322160",
+    "CAMPO DO CONJUNTO TOCANTINS",
+    "15/12, 16/12",
+    "TURNO 3-1, TURNO 3-2"
+   ],
+   [
+    -3.01403,
+    -59.9863,
+    2,
+    1,
+    1,
+    1,
+    "232532",
+    "AVENIDA TENENTE ROXANA BONESSI",
+    "02/12, 16/12",
+    "TURNO 3-6, TURNO 1-2"
+   ],
+   [
+    -2.99383,
+    -60.0044,
+    2,
+    1,
+    0,
+    1,
+    "296123",
+    "RUA CAMPOS SALES",
+    "17/10, 16/12",
+    "TURNO 2-4, TURNO 1-2"
+   ],
+   [
+    -3.08668,
+    -60.0339,
+    2,
+    1,
+    0,
+    1,
+    "241178",
+    "RUA BRIGADEIRO JOAO CAMARAO",
+    "15/11, 16/12",
+    "TURNO 3-4, OBRAS LEVES - 05 - MOT. EDUARDO"
+   ],
+   [
+    -3.00326,
+    -60.00131,
+    2,
+    1,
+    0,
+    1,
+    "297291",
+    "RUA LOURO TACHI",
+    "08/12, 13/12",
+    "TURNO 3-6, TURNO 2-2"
+   ],
+   [
+    -3.01032,
+    -59.95863,
+    2,
+    1,
+    0,
+    1,
+    "196615",
+    "RUA CANÃA",
+    "04/12, 16/12",
+    "OBRAS LEVES - 02 - MOT. EMERSON, TURNO 1-2"
+   ],
+   [
+    -2.98025,
+    -60.09275,
+    2,
+    1,
+    0,
+    1,
+    "335323",
+    "ESTRADA VIVENDA VERDE",
+    "09/11, 16/12",
+    "TURNO 3-2, TURNO 2-1"
+   ],
+   [
+    -2.98023,
+    -60.0921,
+    2,
+    1,
+    0,
+    1,
+    "335322",
+    "ESTRADA DA VIVENDA VERDE",
+    "09/11, 16/12",
+    "TURNO 3-2, TURNO 2-1"
+   ],
+   [
+    -2.98023,
+    -60.09092,
+    2,
+    1,
+    0,
+    1,
+    "335320",
+    "ESTRADA DA VIVENDA VERDE",
+    "28/11, 16/12",
+    "TURNO 1-3, TURNO 2-1"
+   ],
+   [
+    -3.13387,
+    -59.9865,
+    2,
+    1,
+    0,
+    1,
+    "270695",
+    "PRACA GOVERNADOR DANILO MATOS AREOSA",
+    "17/10, 16/12",
+    "TURNO 2-1, TURNO 2-3"
+   ],
+   [
+    -3.10252,
+    -60.00433,
+    2,
+    1,
+    0,
+    1,
+    "215315",
+    "RUA BOM SUCESSO",
+    "26/10, 16/12",
+    "OBRAS LEVES - 03 - MOT. LEANDRO, TURNO 3-5"
+   ],
+   [
+    -3.07565,
+    -59.94839,
+    2,
+    1,
+    0,
+    1,
+    "318076",
+    "RUA LAGOA SANTA",
+    "16/12, 17/12",
+    "TURNO 3-6"
    ],
    [
     -3.10525,
@@ -14552,7 +14568,7 @@
     "216455",
     "RUA DOUTOR THOMAS",
     "25/10, 12/12",
-    "TURNO 1-3, TURNO 2-1"
+    "TURNO 1-3, TURNO 1-1"
    ],
    [
     -3.08139,
@@ -14591,16 +14607,16 @@
     "TURNO 2-3, TURNO 3-2"
    ],
    [
-    -3.02644,
-    -59.95204,
+    -2.93446,
+    -60.03738,
     2,
     1,
     0,
     1,
-    "298598",
-    "RUA TUIUIUS",
-    "14/11, 17/12",
-    "TURNO 2-4"
+    "271614",
+    "RUA CAMPO RIO BELO",
+    "27/10, 17/12",
+    "TURNO 3-5, TURNO 2-2"
    ],
    [
     -3.07112,
@@ -14783,28 +14799,16 @@
     "TURNO 3-6, TURNO 2-2"
    ],
    [
-    -3.02783,
-    -59.9849,
+    -3.06916,
+    -59.95122,
     2,
     1,
     0,
     1,
-    "181291",
-    "AVENIDA GOVERNADOR JOSE LINDOSO",
-    "24/10, 23/12",
-    "TURNO 1-1, TURNO 3-5"
-   ],
-   [
-    -3.02479,
-    -59.97486,
-    2,
-    1,
-    0,
-    1,
-    "253046",
-    "RUA GIRUA",
-    "23/11, 22/12",
-    "TURNO 2-4, TURNO 2-2"
+    "316888",
+    "RUA ROSA BRANCA",
+    "04/12, 23/12",
+    "TURNO 3-4, TURNO 3-2"
    ],
    [
     -3.14084,
@@ -14891,28 +14895,28 @@
     "TURNO 1-1, TURNO 3-5"
    ],
    [
-    -3.12783,
-    -59.95454,
-    2,
-    1,
-    1,
-    1,
-    "008941",
-    "AVENIDA MINISTRO MARIO ANDREAZZA",
-    "08/10, 22/12",
-    "TURNO 3-4, TURNO 3-5"
-   ],
-   [
-    -3.06916,
-    -59.95122,
+    -3.02783,
+    -59.9849,
     2,
     1,
     0,
     1,
-    "316888",
-    "RUA ROSA BRANCA",
-    "04/12, 23/12",
-    "TURNO 3-4, TURNO 3-2"
+    "181291",
+    "AVENIDA GOVERNADOR JOSE LINDOSO",
+    "24/10, 23/12",
+    "TURNO 1-1, TURNO 3-5"
+   ],
+   [
+    -3.02479,
+    -59.97486,
+    2,
+    1,
+    0,
+    1,
+    "253046",
+    "RUA GIRUA",
+    "23/11, 22/12",
+    "TURNO 2-4, TURNO 2-2"
    ],
    [
     -3.07112,
@@ -14987,28 +14991,28 @@
     "TURNO 1-1, TURNO 3-6"
    ],
    [
-    -3.1331,
-    -60.00192,
+    -3.06319,
+    -59.98097,
     2,
     1,
     0,
     1,
-    "011977",
-    "RUA MAUES",
-    "30/11, 22/12",
-    "TURNO 3-5, TURNO 3-1"
+    "334402",
+    "RUA WALDEMAR JARDIM MAUÉS",
+    "25/11, 23/12",
+    "TURNO 3-6, TURNO 3-2"
    ],
    [
-    -3.1086,
-    -59.97912,
+    -3.03677,
+    -60.0243,
     2,
     1,
     0,
     1,
-    "323798",
-    "RUA ENEAS CARNEIRO",
-    "24/11, 22/12",
-    "TURNO 1-4"
+    "198807",
+    "COMPLEXO VIARIO 28 DE MARÇO",
+    "30/11, 22/12",
+    "TURNO 3-1, TURNO 3-2"
    ],
    [
     -3.09804,
@@ -15095,6 +15099,18 @@
     "TURNO 1-2, TURNO 1-3"
    ],
    [
+    -3.1331,
+    -60.00192,
+    2,
+    1,
+    0,
+    1,
+    "011977",
+    "RUA MAUES",
+    "30/11, 22/12",
+    "TURNO 3-5, TURNO 3-1"
+   ],
+   [
     -3.06501,
     -59.96269,
     2,
@@ -15105,18 +15121,6 @@
     "AVENIDA JOSE ROMAO",
     "29/09, 29/09",
     "TURNO 1-1, TURNO 2-5"
-   ],
-   [
-    -3.03677,
-    -60.0243,
-    2,
-    1,
-    0,
-    1,
-    "198807",
-    "COMPLEXO VIARIO 28 DE MARÇO",
-    "30/11, 22/12",
-    "TURNO 3-1, TURNO 3-2"
    ],
    [
     -3.01707,
@@ -15191,16 +15195,28 @@
     "TURNO 3-1, TURNO 3-2"
    ],
    [
-    -3.11275,
-    -59.98447,
+    -3.12783,
+    -59.95454,
+    2,
+    1,
+    1,
+    1,
+    "008941",
+    "AVENIDA MINISTRO MARIO ANDREAZZA",
+    "08/10, 22/12",
+    "TURNO 3-4, TURNO 3-5"
+   ],
+   [
+    -2.9923,
+    -60.06679,
     2,
     0,
     0,
     0,
-    "331244",
-    "RUA AFRANIO DE CASTRO",
-    "01/10, 09/10",
-    "TURNO 2-1, TURNO 2-3"
+    "341344",
+    "TRAVESSA ARIEL",
+    "28/09, 09/10",
+    "TURNO 3-1, TURNO 2-2"
    ],
    [
     -3.12892,
@@ -15287,16 +15303,16 @@
     "TURNO 2-3, TURNO 3-1"
    ],
    [
-    -2.9923,
-    -60.06679,
+    -3.10676,
+    -59.98233,
     2,
     0,
+    1,
     0,
-    0,
-    "341344",
-    "TRAVESSA ARIEL",
-    "28/09, 09/10",
-    "TURNO 3-1, TURNO 2-2"
+    "159486",
+    "RUA OCIDENTAL",
+    "02/10, 09/10",
+    "TURNO 1-3, TURNO 1-2"
    ],
    [
     -3.13088,
@@ -15309,6 +15325,18 @@
     "AVENIDA MINISTRO MARIO ANDREAZZA",
     "08/10, 09/10",
     "TURNO 2-3, TURNO 3-5"
+   ],
+   [
+    -3.11275,
+    -59.98447,
+    2,
+    0,
+    0,
+    0,
+    "331244",
+    "RUA AFRANIO DE CASTRO",
+    "01/10, 09/10",
+    "TURNO 2-1, TURNO 2-3"
    ],
    [
     -3.07523,
@@ -15383,28 +15411,16 @@
     "TURNO 1-3, TURNO 3-5"
    ],
    [
-    -3.13415,
-    -60.01606,
-    2,
-    0,
-    1,
-    0,
-    "338566",
-    "PARQUE ELSA SIMÕES",
-    "09/10, 11/10",
-    "TURNO 2-3, TURNO 1-3"
-   ],
-   [
-    -3.08371,
-    -60.04419,
+    -3.1086,
+    -59.97912,
     2,
     1,
     0,
     1,
-    "232989",
-    "RUA FRANCISCO ORELLANA",
-    "17/12, 22/12",
-    "TURNO 3-4, TURNO 3-5"
+    "323798",
+    "RUA ENEAS CARNEIRO",
+    "24/11, 22/12",
+    "TURNO 1-4"
    ],
    [
     -3.11861,
@@ -15587,28 +15603,16 @@
     "TURNO 1-2"
    ],
    [
-    -3.11125,
-    -59.99672,
+    -3.0293,
+    -60.07927,
     2,
     1,
     0,
     1,
-    "019391",
-    "RUA MARIA MANSOUR",
-    "18/12, 18/12",
-    "TURNO 1-3, TURNO 2-2"
-   ],
-   [
-    -3.09735,
-    -59.99674,
-    2,
-    1,
-    0,
-    1,
-    "212685",
-    "RUA JULIO VERNE",
-    "19/10, 18/12",
-    "OBRAS LEVES - 03 - MOT. LEANDRO"
+    "256980",
+    "RUA AGENTE MAURO LOBO",
+    "24/09, 19/12",
+    "TURNO 1-1, TURNO 3-4"
    ],
    [
     -3.10076,
@@ -15695,28 +15699,28 @@
     "TURNO 2-4, TURNO 2-3"
    ],
    [
-    -2.93748,
-    -60.04156,
+    -3.11125,
+    -59.99672,
     2,
     1,
     0,
     1,
-    "271639",
-    "RUA CAMPO RIO BELO",
-    "14/10, 18/12",
-    "TURNO 3-5, TURNO 1-1"
+    "019391",
+    "RUA MARIA MANSOUR",
+    "18/12, 18/12",
+    "TURNO 1-3, TURNO 2-2"
    ],
    [
-    -3.0293,
-    -60.07927,
+    -3.09735,
+    -59.99674,
     2,
     1,
     0,
     1,
-    "256980",
-    "RUA AGENTE MAURO LOBO",
-    "24/09, 19/12",
-    "TURNO 1-1, TURNO 3-4"
+    "212685",
+    "RUA JULIO VERNE",
+    "19/10, 18/12",
+    "OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
     -3.02676,
@@ -15791,28 +15795,28 @@
     "TURNO 3-2, TURNO 3-5"
    ],
    [
-    -3.0703,
-    -60.07251,
+    -3.08537,
+    -60.03611,
     2,
     1,
     0,
     1,
-    "325201",
-    "RUA JEQUIE",
-    "01/10, 18/12",
-    "TURNO 3-2, TURNO 3-5"
+    "325750",
+    "RUA WENCESLAU BRAZ",
+    "16/12, 19/12",
+    "OBRAS LEVES - 05 - MOT. EDUARDO, TURNO 1-4"
    ],
    [
-    -2.93446,
-    -60.03738,
+    -3.04555,
+    -59.93534,
     2,
     1,
     0,
     1,
-    "271614",
-    "RUA CAMPO RIO BELO",
-    "27/10, 17/12",
-    "TURNO 3-5, TURNO 2-2"
+    "319710",
+    "RUA DAS BROMELIAS",
+    "21/11, 18/12",
+    "TURNO 1-1, TURNO 3-6"
    ],
    [
     -2.93509,
@@ -15899,28 +15903,28 @@
     "TURNO 2-3, TURNO 3-1"
    ],
    [
-    -3.08537,
-    -60.03611,
+    -3.0703,
+    -60.07251,
     2,
     1,
     0,
     1,
-    "325750",
+    "325201",
+    "RUA JEQUIE",
+    "01/10, 18/12",
+    "TURNO 3-2, TURNO 3-5"
+   ],
+   [
+    -3.08557,
+    -60.03634,
+    2,
+    1,
+    0,
+    1,
+    "325751",
     "RUA WENCESLAU BRAZ",
     "16/12, 19/12",
     "OBRAS LEVES - 05 - MOT. EDUARDO, TURNO 1-4"
-   ],
-   [
-    -3.04555,
-    -59.93534,
-    2,
-    1,
-    0,
-    1,
-    "319710",
-    "RUA DAS BROMELIAS",
-    "21/11, 18/12",
-    "TURNO 1-1, TURNO 3-6"
    ],
    [
     -3.03731,
@@ -15995,28 +15999,28 @@
     "OBRAS PESADAS - 01 - MOT. MARCELO, TURNO 1-4"
    ],
    [
-    -3.0258,
-    -59.94368,
+    -2.93748,
+    -60.04156,
     2,
     1,
     0,
     1,
-    "174686",
-    "RUA JUDA",
-    "23/10, 21/12",
-    "TURNO 3-6, TURNO 1-1"
+    "271639",
+    "RUA CAMPO RIO BELO",
+    "14/10, 18/12",
+    "TURNO 3-5, TURNO 1-1"
    ],
    [
-    -3.12265,
-    -60.03357,
+    -3.09058,
+    -60.0424,
     2,
     1,
+    0,
     1,
-    1,
-    "201570",
-    "RUA PRIMEIRO DE MAIO",
-    "15/12, 20/12",
-    "TURNO 3-6, TURNO 2-2"
+    "240979",
+    "AVENIDA PEDRO TEIXEIRA",
+    "16/10, 21/12",
+    "TURNO 1-1, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
     -3.02008,
@@ -16103,28 +16107,28 @@
     "TURNO 1-2, TURNO 1-3"
    ],
    [
-    -3.09041,
-    -60.03907,
+    -3.0258,
+    -59.94368,
     2,
     1,
     0,
     1,
-    "241111",
-    "RUA JACAREUBAS",
-    "20/12, 20/12",
-    "TURNO 2-2"
+    "174686",
+    "RUA JUDA",
+    "23/10, 21/12",
+    "TURNO 3-6, TURNO 1-1"
    ],
    [
-    -3.09058,
-    -60.0424,
+    -3.12265,
+    -60.03357,
     2,
     1,
-    0,
     1,
-    "240979",
-    "AVENIDA PEDRO TEIXEIRA",
-    "16/10, 21/12",
-    "TURNO 1-1, OBRAS LEVES - 03 - MOT. LEANDRO"
+    1,
+    "201570",
+    "RUA PRIMEIRO DE MAIO",
+    "15/12, 20/12",
+    "TURNO 3-6, TURNO 2-2"
    ],
    [
     -3.01167,
@@ -16199,6 +16203,18 @@
     "TURNO 1-2, TURNO 3-5"
    ],
    [
+    -3.08371,
+    -60.04419,
+    2,
+    1,
+    0,
+    1,
+    "232989",
+    "RUA FRANCISCO ORELLANA",
+    "17/12, 22/12",
+    "TURNO 3-4, TURNO 3-5"
+   ],
+   [
     -3.01568,
     -60.01096,
     2,
@@ -16209,6 +16225,18 @@
     "RUA FRANCISCO PAIVA",
     "16/10, 18/11",
     "TURNO 2-4, TURNO 3-6"
+   ],
+   [
+    -3.09041,
+    -60.03907,
+    2,
+    1,
+    0,
+    1,
+    "241111",
+    "RUA JACAREUBAS",
+    "20/12, 20/12",
+    "TURNO 2-2"
    ],
    [
     -3.09102,
@@ -16377,18 +16405,6 @@
     "RUA RIO NEGRO",
     "28/09, 19/12",
     "TURNO 2-4, TURNO 1-2"
-   ],
-   [
-    -3.08557,
-    -60.03634,
-    2,
-    1,
-    0,
-    1,
-    "325751",
-    "RUA WENCESLAU BRAZ",
-    "16/12, 19/12",
-    "OBRAS LEVES - 05 - MOT. EDUARDO, TURNO 1-4"
    ],
    [
     -3.00539,
@@ -19883,16 +19899,16 @@
     "TURNO 3-6, TURNO 3-2"
    ],
    [
-    -3.13284,
-    -60.00199,
+    -3.10687,
+    -59.98254,
     3,
     1,
-    0,
+    2,
     1,
-    "011979",
-    "AVENIDA MAUES",
-    "30/11, 19/12, 22/12",
-    "TURNO 1-4, TURNO 3-1"
+    "159495",
+    "RUA OCIDENTAL",
+    "06/10, 02/11, 22/12",
+    "TURNO 1-3, TURNO 1-2"
    ],
    [
     -3.02883,
@@ -20135,16 +20151,28 @@
     "TURNO 2-4, TURNO 2-2"
    ],
    [
-    -3.12788,
-    -60.0349,
+    -3.09882,
+    -60.06178,
+    3,
+    2,
+    1,
+    0,
+    "271900",
+    "RUA CDC DA COMPENSA",
+    "29/09, 30/09, 13/10",
+    "TURNO 2-2, TURNO 2-3"
+   ],
+   [
+    -3.09266,
+    -60.04132,
     3,
     2,
     0,
     0,
-    "318656",
-    "PONTE são Raimundo",
-    "05/10, 09/10, 12/10",
-    "TURNO 2-2, TURNO 2-3, TURNO 3-5"
+    "240960",
+    "RUA RITA G. BARROS",
+    "24/09, 14/10, 16/10",
+    "TURNO 1-1, TURNO 3-5"
    ],
    [
     -3.01914,
@@ -20267,28 +20295,28 @@
     "TURNO 1-2, TURNO 3-1, TURNO 3-5"
    ],
    [
-    -3.09882,
-    -60.06178,
+    -3.14446,
+    -60.0087,
     3,
     2,
-    1,
     0,
-    "271900",
-    "RUA CDC DA COMPENSA",
-    "29/09, 30/09, 13/10",
-    "TURNO 2-2, TURNO 2-3"
+    0,
+    "000436",
+    "RUA PAES BARRETO",
+    "29/09, 09/10, 16/10",
+    "TURNO 1-3, TURNO 2-3"
    ],
    [
-    -3.09266,
-    -60.04132,
+    -3.12788,
+    -60.0349,
     3,
     2,
     0,
     0,
-    "240960",
-    "RUA RITA G. BARROS",
-    "24/09, 14/10, 16/10",
-    "TURNO 1-1, TURNO 3-5"
+    "318656",
+    "PONTE são Raimundo",
+    "05/10, 09/10, 12/10",
+    "TURNO 2-2, TURNO 2-3, TURNO 3-5"
    ],
    [
     -3.11361,
@@ -20387,18 +20415,6 @@
     "TURNO 3-1, TURNO 3-5, TURNO 2-3"
    ],
    [
-    -3.10687,
-    -59.98254,
-    3,
-    1,
-    2,
-    1,
-    "159495",
-    "RUA OCIDENTAL",
-    "06/10, 02/11, 22/12",
-    "TURNO 1-3, TURNO 1-2"
-   ],
-   [
     -3.08684,
     -59.9442,
     3,
@@ -20411,16 +20427,16 @@
     "TURNO 1-4, TURNO 2-3"
    ],
    [
-    -3.08594,
-    -60.07165,
+    -3.13003,
+    -59.97209,
     3,
     2,
     0,
     0,
-    "337696",
-    "AVENIDA CORONEL TEIXEIRA",
-    "06/10, 20/10, 26/10",
-    "TURNO 2-4, TURNO 3-2, TURNO 2-2"
+    "293368",
+    "AVENIDA AÇAI",
+    "09/10, 23/10, 26/10",
+    "TURNO 2-3, TURNO 2-1"
    ],
    [
     -3.1301,
@@ -20543,18 +20559,6 @@
     "TURNO 2-3, TURNO 2-1"
    ],
    [
-    -3.13003,
-    -59.97209,
-    3,
-    2,
-    0,
-    0,
-    "293368",
-    "AVENIDA AÇAI",
-    "09/10, 23/10, 26/10",
-    "TURNO 2-3, TURNO 2-1"
-   ],
-   [
     -3.13027,
     -59.97206,
     3,
@@ -20565,6 +20569,18 @@
     "PRACA MINISTRO MARIO ANDREAZZA",
     "09/10, 23/10, 26/10",
     "TURNO 2-3, TURNO 2-1"
+   ],
+   [
+    -3.08594,
+    -60.07165,
+    3,
+    2,
+    0,
+    0,
+    "337696",
+    "AVENIDA CORONEL TEIXEIRA",
+    "06/10, 20/10, 26/10",
+    "TURNO 2-4, TURNO 3-2, TURNO 2-2"
    ],
    [
     -3.12778,
@@ -20673,18 +20689,6 @@
     "RUA FRANCISCA MENDES",
     "26/09, 10/10, 16/10",
     "TURNO 3-6, TURNO 1-1"
-   ],
-   [
-    -3.14446,
-    -60.0087,
-    3,
-    2,
-    0,
-    0,
-    "000436",
-    "RUA PAES BARRETO",
-    "29/09, 09/10, 16/10",
-    "TURNO 1-3, TURNO 2-3"
    ],
    [
     -3.10872,
@@ -21779,16 +21783,28 @@
     "TURNO 1-2, TURNO 3-1, TURNO 3-2"
    ],
    [
-    -3.0229,
-    -59.97933,
+    -3.02297,
+    -59.97909,
     3,
     0,
     0,
     1,
-    "290610",
+    "290611",
     "CAMPO RUA TUPI",
     "05/12, 06/12, 06/12",
     "TURNO 3-6, TURNO 1-4"
+   ],
+   [
+    -3.08485,
+    -60.04172,
+    3,
+    0,
+    0,
+    1,
+    "240385",
+    "RUA MEM DE SA",
+    "05/12, 13/12, 16/12",
+    "TURNO 3-2, TURNO 1-1"
    ],
    [
     -3.12012,
@@ -21935,28 +21951,28 @@
     "TURNO 1-2, TURNO 2-4, TURNO 3-4"
    ],
    [
-    -3.02297,
-    -59.97909,
+    -3.13494,
+    -59.98598,
     3,
     0,
     0,
     1,
-    "290611",
+    "335455",
+    "AVENIDA GOVERNADOR DANILO DE MATOS AREOSA",
+    "17/10, 13/11, 16/12",
+    "TURNO 3-1, TURNO 3-5, TURNO 2-3"
+   ],
+   [
+    -3.0229,
+    -59.97933,
+    3,
+    0,
+    0,
+    1,
+    "290610",
     "CAMPO RUA TUPI",
     "05/12, 06/12, 06/12",
     "TURNO 3-6, TURNO 1-4"
-   ],
-   [
-    -3.08485,
-    -60.04172,
-    3,
-    0,
-    0,
-    1,
-    "240385",
-    "RUA MEM DE SA",
-    "05/12, 13/12, 16/12",
-    "TURNO 3-2, TURNO 1-1"
    ],
    [
     -3.11875,
@@ -22091,28 +22107,28 @@
     "Equipe apoio 5, TURNO 1-2, TURNO 2-2"
    ],
    [
-    -3.13507,
-    -59.93919,
+    -3.0258,
+    -59.97787,
     3,
-    0,
     1,
     0,
-    "sem nº",
-    "AVENIDA MINISTRO MARIO ANDREAZZA",
-    "08/11, 09/11, 20/11",
-    "TURNO 1-4, TURNO 2-2"
+    0,
+    "226500",
+    "RUA GASPAR",
+    "29/09, 29/09, 02/10",
+    "TURNO 3-6, TURNO 1-2"
    ],
    [
-    -3.10107,
-    -60.00278,
+    -3.11589,
+    -60.01384,
     3,
-    0,
-    0,
     1,
-    "sem nº",
-    "RUA SANTA CLAÚDIA",
-    "21/12, 22/12, 22/12",
-    "TURNO 1-3, TURNO 3-6"
+    0,
+    0,
+    "005733",
+    "AVENIDA BOULEVARD ÁLVARO MAIA",
+    "19/10, 23/10, 26/10",
+    "TURNO 3-1, TURNO 2-3, TURNO 3-5"
    ],
    [
     -3.10598,
@@ -22259,28 +22275,28 @@
     "TURNO 3-6, TURNO 3-2"
    ],
    [
-    -3.0258,
-    -59.97787,
+    -3.13507,
+    -59.93919,
     3,
+    0,
     1,
     0,
-    0,
-    "226500",
-    "RUA GASPAR",
-    "29/09, 29/09, 02/10",
-    "TURNO 3-6, TURNO 1-2"
+    "sem nº",
+    "AVENIDA MINISTRO MARIO ANDREAZZA",
+    "08/11, 09/11, 20/11",
+    "TURNO 1-4, TURNO 2-2"
    ],
    [
-    -3.00285,
-    -60.0213,
+    -3.10107,
+    -60.00278,
     3,
     0,
     0,
-    0,
-    "266096",
-    "TRAVESSA BURITI",
-    "14/11, 18/11, 20/11",
-    "TURNO 1-4, TURNO 1-2, Equipe apoio 5"
+    1,
+    "sem nº",
+    "RUA SANTA CLAÚDIA",
+    "21/12, 22/12, 22/12",
+    "TURNO 1-3, TURNO 3-6"
    ],
    [
     -3.10275,
@@ -22415,28 +22431,28 @@
     "TURNO 3-1, BRUNO PIMENTEL DE LIMA, TURNO 2-3"
    ],
    [
-    -3.13494,
-    -59.98598,
+    -3.12569,
+    -60.02478,
     3,
     0,
     0,
-    1,
-    "335455",
-    "AVENIDA GOVERNADOR DANILO DE MATOS AREOSA",
-    "17/10, 13/11, 16/12",
-    "TURNO 3-1, TURNO 3-5, TURNO 2-3"
+    0,
+    "sem nº",
+    "AVENIDA LEONARDO MALCHER",
+    "24/09, 09/10, 13/10",
+    "TURNO 2-3, TURNO 2-5, TURNO 2-1"
    ],
    [
-    -3.10684,
-    -60.06456,
+    -3.00228,
+    -59.9879,
     3,
     0,
     0,
     0,
-    "206565",
-    "PRACA DO LEME",
-    "08/10, 08/10, 10/10",
-    "TURNO 3-2, JOÃO PEDRO, TURNO 2-5"
+    "224728",
+    "RUA MONTE TALO",
+    "28/10, 30/10, 05/11",
+    "BRUNO PIMENTEL DE LIMA, TURNO 3-6, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
     -3.11174,
@@ -22583,28 +22599,28 @@
     "TURNO 3-4, TURNO 2-2, TURNO 1-4"
    ],
    [
-    -3.12569,
-    -60.02478,
+    -3.0569,
+    -59.98224,
     3,
     0,
     0,
     0,
-    "sem nº",
-    "AVENIDA LEONARDO MALCHER",
-    "24/09, 09/10, 13/10",
-    "TURNO 2-3, TURNO 2-5, TURNO 2-1"
+    "209021",
+    "AVENIDA ANTÔNIO TELES",
+    "07/10, 31/10, 06/11",
+    "TURNO 3-6, TURNO 1-3, TURNO 3-4"
    ],
    [
-    -3.00228,
-    -59.9879,
+    -3.10684,
+    -60.06456,
     3,
     0,
     0,
     0,
-    "224728",
-    "RUA MONTE TALO",
-    "28/10, 30/10, 05/11",
-    "BRUNO PIMENTEL DE LIMA, TURNO 3-6, OBRAS LEVES - 03 - MOT. LEANDRO"
+    "206565",
+    "PRACA DO LEME",
+    "08/10, 08/10, 10/10",
+    "TURNO 3-2, JOÃO PEDRO, TURNO 2-5"
    ],
    [
     -3.1021,
@@ -22653,18 +22669,6 @@
     "AVENIDA TEFÉ",
     "08/10, 09/10, 10/10",
     "TURNO 3-1, TURNO 2-3"
-   ],
-   [
-    -3.10675,
-    -59.98231,
-    3,
-    0,
-    1,
-    0,
-    "159486",
-    "RUA OCIDENTAL",
-    "24/09, 02/10, 09/10",
-    "Equipe apoio 5, TURNO 1-3, TURNO 1-2"
    ],
    [
     -3.13728,
@@ -22751,16 +22755,28 @@
     "TURNO 2-4, TURNO 1-2"
    ],
    [
-    -3.0789,
-    -60.0256,
+    -3.07884,
+    -60.02535,
     3,
     0,
     0,
     0,
-    "243158",
+    "243159",
     "PRACA PARQUE DE CONVIVÊNCIA ARLINDO JÚNIOR",
     "10/10, 15/10, 12/11",
     "TURNO 3-1, Equipe apoio 5, TURNO 2-1"
+   ],
+   [
+    -3.00285,
+    -60.0213,
+    3,
+    0,
+    0,
+    0,
+    "266096",
+    "TRAVESSA BURITI",
+    "14/11, 18/11, 20/11",
+    "TURNO 1-4, TURNO 1-2, Equipe apoio 5"
    ],
    [
     -3.0632,
@@ -22895,28 +22911,28 @@
     "TURNO 2-3, TURNO 3-5, Equipe apoio 5"
    ],
    [
-    -3.07884,
-    -60.02535,
-    3,
-    0,
-    0,
-    0,
-    "243159",
-    "PRACA PARQUE DE CONVIVÊNCIA ARLINDO JÚNIOR",
-    "10/10, 15/10, 12/11",
-    "TURNO 3-1, Equipe apoio 5, TURNO 2-1"
-   ],
-   [
-    -3.13324,
-    -60.00188,
+    -3.13298,
+    -60.00195,
     3,
     1,
     0,
     1,
-    "011976",
+    "011978",
     "AVENIDA MAUES",
     "30/11, 19/12, 22/12",
     "TURNO 1-4, TURNO 3-1"
+   ],
+   [
+    -3.0789,
+    -60.0256,
+    3,
+    0,
+    0,
+    0,
+    "243158",
+    "PRACA PARQUE DE CONVIVÊNCIA ARLINDO JÚNIOR",
+    "10/10, 15/10, 12/11",
+    "TURNO 3-1, Equipe apoio 5, TURNO 2-1"
    ],
    [
     -3.10337,
@@ -23051,28 +23067,28 @@
     "TURNO 1-3, TURNO 2-2"
    ],
    [
-    -3.0569,
-    -59.98224,
+    -3.11311,
+    -59.97649,
     3,
+    1,
     0,
-    0,
-    0,
-    "209021",
-    "AVENIDA ANTÔNIO TELES",
-    "07/10, 31/10, 06/11",
-    "TURNO 3-6, TURNO 1-3, TURNO 3-4"
+    1,
+    "017521",
+    "RUA D 1",
+    "09/11, 15/11, 10/12",
+    "OBRAS LEVES - 03 - MOT. LEANDRO, TURNO 1-2, TURNO 3-1"
    ],
    [
-    -3.0018,
-    -60.00574,
+    -3.11219,
+    -59.98898,
     3,
     1,
     0,
     1,
-    "232632",
-    "AVENIDA TENENTE ROXANA BONESSI",
-    "11/11, 08/12, 09/12",
-    "TURNO 3-6, TURNO 2-2, TURNO 1-3"
+    "019928",
+    "RUA FRANCISCO VASQUEZ",
+    "28/09, 02/12, 14/12",
+    "TURNO 2-5, Equipe apoio 5, TURNO 2-3"
    ],
    [
     -3.11737,
@@ -23219,28 +23235,28 @@
     "TURNO 2-1, BRUNO PIMENTEL DE LIMA, OBRAS LEVES - 05 - MOT. EDUARDO"
    ],
    [
-    -3.11311,
-    -59.97649,
+    -3.05941,
+    -60.06166,
     3,
     1,
     0,
     1,
-    "017521",
-    "RUA D 1",
-    "09/11, 15/11, 10/12",
-    "OBRAS LEVES - 03 - MOT. LEANDRO, TURNO 1-2, TURNO 3-1"
+    "272984",
+    "RUA HILARIO CAVALCANTE DE MORAES",
+    "10/11, 10/11, 15/12",
+    "TURNO 3-2, TURNO 2-1, TURNO 1-2"
    ],
    [
-    -3.11219,
-    -59.98898,
+    -3.0018,
+    -60.00574,
     3,
     1,
     0,
     1,
-    "019928",
-    "RUA FRANCISCO VASQUEZ",
-    "28/09, 02/12, 14/12",
-    "TURNO 2-5, Equipe apoio 5, TURNO 2-3"
+    "232632",
+    "AVENIDA TENENTE ROXANA BONESSI",
+    "11/11, 08/12, 09/12",
+    "TURNO 3-6, TURNO 2-2, TURNO 1-3"
    ],
    [
     -3.11381,
@@ -23375,37 +23391,37 @@
     "TURNO 3-5, TURNO 3-1, TURNO 1-3"
    ],
    [
-    -3.01101,
-    -59.94034,
+    -3.11192,
+    -59.98045,
     3,
     1,
     0,
     1,
-    "303465",
-    "RUA ANDORINHA",
-    "29/11, 03/12, 04/12",
-    "TURNO 3-2, TURNO 3-6, TURNO 1-3"
+    "017360",
+    "RUA ANTERO DE QUENTAL",
+    "08/10, 17/12, 18/12",
+    "Equipe Apoio 1, TURNO 3-1, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
-    -3.12102,
-    -59.98893,
+    -3.13284,
+    -60.00199,
     3,
     1,
     0,
     1,
-    "327795",
-    "RUA MARIA MANSOUR",
-    "29/10, 16/12, 18/12",
-    "TURNO 2-1, TURNO 1-3, OBRAS LEVES - 03 - MOT. LEANDRO"
+    "011979",
+    "AVENIDA MAUES",
+    "30/11, 19/12, 22/12",
+    "TURNO 1-4, TURNO 3-1"
    ],
    [
-    -3.13298,
-    -60.00195,
+    -3.13324,
+    -60.00188,
     3,
     1,
     0,
     1,
-    "011978",
+    "011976",
     "AVENIDA MAUES",
     "30/11, 19/12, 22/12",
     "TURNO 1-4, TURNO 3-1"
@@ -23543,28 +23559,28 @@
     "TURNO 2-2, TURNO 1-1, TURNO 3-2"
    ],
    [
-    -3.11192,
-    -59.98045,
-    3,
-    1,
-    0,
-    1,
-    "017360",
-    "RUA ANTERO DE QUENTAL",
-    "08/10, 17/12, 18/12",
-    "Equipe Apoio 1, TURNO 3-1, OBRAS LEVES - 03 - MOT. LEANDRO"
-   ],
-   [
-    -2.97711,
-    -60.05448,
+    -2.97737,
+    -60.05437,
     3,
     1,
     0,
     0,
-    "250380",
+    "250381",
     "RUA DO RIACHO ECOLOGICO",
     "23/10, 26/10, 28/10",
     "TURNO 3-2, TURNO 2-2, Equipe apoio 5"
+   ],
+   [
+    -3.12102,
+    -59.98893,
+    3,
+    1,
+    0,
+    1,
+    "327795",
+    "RUA MARIA MANSOUR",
+    "29/10, 16/12, 18/12",
+    "TURNO 2-1, TURNO 1-3, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
     -2.93804,
@@ -23699,40 +23715,16 @@
     "TURNO 3-6, TURNO 2-1"
    ],
    [
-    -3.05941,
-    -60.06166,
-    3,
-    1,
-    0,
-    1,
-    "272984",
-    "RUA HILARIO CAVALCANTE DE MORAES",
-    "10/11, 10/11, 15/12",
-    "TURNO 3-2, TURNO 2-1, TURNO 1-2"
-   ],
-   [
-    -3.01122,
-    -59.97981,
-    3,
-    1,
-    2,
-    0,
-    "232512",
-    "AVENIDA TENENTE ROXANA BONESSI",
-    "28/10, 09/11, 17/11",
-    "TURNO 2-1, TURNO 1-1"
-   ],
-   [
-    -3.13587,
-    -60.00815,
+    -3.1381,
+    -59.98441,
     3,
     1,
     0,
     0,
-    "314217",
-    "AVENIDA LEOPOLDO PERES",
-    "25/09, 26/09, 09/11",
-    "TURNO 1-3, TURNO 3-4, TURNO 2-3"
+    "004125",
+    "RUA DAS AGUIAS",
+    "17/10, 17/10, 17/11",
+    "TURNO 3-2, TURNO 1-1, TURNO 2-1"
    ],
    [
     -3.09236,
@@ -23819,28 +23811,28 @@
     "TURNO 2-1, Equipe apoio 2 - OBRA"
    ],
    [
-    -3.02729,
-    -59.97636,
+    -3.01122,
+    -59.97981,
     3,
     1,
+    2,
     0,
-    0,
-    "301513",
-    "RUA GAURAMA",
-    "04/11, 05/11, 06/11",
-    "TURNO 2-4, TURNO 3-6, TURNO 1-3"
+    "232512",
+    "AVENIDA TENENTE ROXANA BONESSI",
+    "28/10, 09/11, 17/11",
+    "TURNO 2-1, TURNO 1-1"
    ],
    [
-    -3.1381,
-    -59.98441,
+    -3.13587,
+    -60.00815,
     3,
     1,
     0,
     0,
-    "004125",
-    "RUA DAS AGUIAS",
-    "17/10, 17/10, 17/11",
-    "TURNO 3-2, TURNO 1-1, TURNO 2-1"
+    "314217",
+    "AVENIDA LEOPOLDO PERES",
+    "25/09, 26/09, 09/11",
+    "TURNO 1-3, TURNO 3-4, TURNO 2-3"
    ],
    [
     -3.13146,
@@ -23915,16 +23907,40 @@
     "TURNO 3-6, TURNO 2-4"
    ],
    [
-    -3.1179,
-    -59.9885,
+    -3.02827,
+    -60.01206,
+    3,
+    1,
+    0,
+    0,
+    "183099",
+    "RUA PRINCIPE DA PAZ",
+    "30/09, 30/10, 20/11",
+    "TURNO 2-4, TURNO 3-6"
+   ],
+   [
+    -3.12663,
+    -60.03614,
     3,
     1,
     0,
     1,
-    "320680",
-    "RUA MONTE CASTELO",
-    "26/09, 07/10, 04/12",
-    "TURNO 1-3, TURNO 1-2, TURNO 1-4"
+    "269260",
+    "RUA SÃO FRANCISCO",
+    "19/11, 25/11, 04/12",
+    "TURNO 2-1, TURNO 1-4"
+   ],
+   [
+    -3.02729,
+    -59.97636,
+    3,
+    1,
+    0,
+    0,
+    "301513",
+    "RUA GAURAMA",
+    "04/11, 05/11, 06/11",
+    "TURNO 2-4, TURNO 3-6, TURNO 1-3"
    ],
    [
     -3.11319,
@@ -24083,52 +24099,28 @@
     "Equipe apoio 5, OBRAS LEVES - 03 - MOT. LEANDRO"
    ],
    [
-    -2.97737,
-    -60.05437,
+    -2.97711,
+    -60.05448,
     3,
     1,
     0,
     0,
-    "250381",
+    "250380",
     "RUA DO RIACHO ECOLOGICO",
     "23/10, 26/10, 28/10",
     "TURNO 3-2, TURNO 2-2, Equipe apoio 5"
    ],
    [
-    -3.11589,
-    -60.01384,
-    3,
-    1,
-    0,
-    0,
-    "005733",
-    "AVENIDA BOULEVARD ÁLVARO MAIA",
-    "19/10, 23/10, 26/10",
-    "TURNO 3-1, TURNO 2-3, TURNO 3-5"
-   ],
-   [
-    -3.12663,
-    -60.03614,
+    -3.01101,
+    -59.94034,
     3,
     1,
     0,
     1,
-    "269260",
-    "RUA SÃO FRANCISCO",
-    "19/11, 25/11, 04/12",
-    "TURNO 2-1, TURNO 1-4"
-   ],
-   [
-    -3.02827,
-    -60.01206,
-    3,
-    1,
-    0,
-    0,
-    "183099",
-    "RUA PRINCIPE DA PAZ",
-    "30/09, 30/10, 20/11",
-    "TURNO 2-4, TURNO 3-6"
+    "303465",
+    "RUA ANDORINHA",
+    "29/11, 03/12, 04/12",
+    "TURNO 3-2, TURNO 3-6, TURNO 1-3"
    ],
    [
     -3.10999,
@@ -24239,16 +24231,16 @@
     "TURNO 3-1, TURNO 1-4, TURNO 3-5"
    ],
    [
-    -3.08492,
-    -59.89248,
+    -3.09771,
+    -59.99657,
     3,
     1,
     0,
-    1,
-    "314891",
-    "AVENIDA GETULIO VARGAS",
-    "10/10, 25/11, 01/12",
-    "TURNO 2-3, TURNO 1-1, TURNO 3-6"
+    0,
+    "195198",
+    "BECO DO ALEIXO",
+    "12/11, 16/11, 30/11",
+    "TURNO 2-2, TURNO 3-5"
    ],
    [
     -3.08932,
@@ -24335,16 +24327,28 @@
     "TURNO 1-3, TURNO 3-2, TURNO 3-1"
    ],
    [
-    -3.09771,
-    -59.99657,
+    -3.1179,
+    -59.9885,
     3,
     1,
     0,
+    1,
+    "320680",
+    "RUA MONTE CASTELO",
+    "26/09, 07/10, 04/12",
+    "TURNO 1-3, TURNO 1-2, TURNO 1-4"
+   ],
+   [
+    -3.08492,
+    -59.89248,
+    3,
+    1,
     0,
-    "195198",
-    "BECO DO ALEIXO",
-    "12/11, 16/11, 30/11",
-    "TURNO 2-2, TURNO 3-5"
+    1,
+    "314891",
+    "AVENIDA GETULIO VARGAS",
+    "10/10, 25/11, 01/12",
+    "TURNO 2-3, TURNO 1-1, TURNO 3-6"
    ],
    [
     -3.11586,
@@ -26497,7 +26501,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-23T08:03:00-04:00",
+  "atualizado": "2026-12-23T09:03:00-04:00",
   "abertas": [
    {
     "os": "511384",
@@ -26860,6 +26864,186 @@
     "status": "Andamento"
    },
    {
+    "os": "513021",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA PROFESSOR NILTON LINS, FLORES",
+    "servico": "Lâmpada oscilando",
+    "ab": "2026-12-23T08:08:00-04:00",
+    "venc": "2026-12-24T08:08:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513023",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA PROFESSOR NILTON LINS, FLORES",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:10:00-04:00",
+    "venc": "2026-12-24T08:10:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513025",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA PROFESSOR NILTON LINS, FLORES",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:13:00-04:00",
+    "venc": "2026-12-24T08:13:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513033",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA PROFESSOR NILTON LINS, FLORES",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:27:00-04:00",
+    "venc": "2026-12-24T08:27:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513038",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:36:00-04:00",
+    "venc": "2026-12-24T08:36:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513039",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:36:00-04:00",
+    "venc": "2026-12-24T08:36:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513040",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:37:00-04:00",
+    "venc": "2026-12-24T08:37:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513041",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:37:00-04:00",
+    "venc": "2026-12-24T08:37:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513043",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:38:00-04:00",
+    "venc": "2026-12-24T08:38:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513044",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:38:00-04:00",
+    "venc": "2026-12-24T08:38:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513045",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:39:00-04:00",
+    "venc": "2026-12-24T08:39:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513047",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:39:00-04:00",
+    "venc": "2026-12-24T08:39:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513048",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:40:00-04:00",
+    "venc": "2026-12-24T08:40:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513050",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:41:00-04:00",
+    "venc": "2026-12-24T08:41:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513051",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA SANTOS DUMONT, TARUMA",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:42:00-04:00",
+    "venc": "2026-12-24T08:42:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
     "os": "512672",
     "quem": "Antonio Amaranto",
     "atuacao": "AGEMAN",
@@ -26880,8 +27064,8 @@
     "ab": "2026-12-22T21:22:00-04:00",
     "venc": "2026-12-24T21:22:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512933",
@@ -26892,8 +27076,8 @@
     "ab": "2026-12-22T21:22:00-04:00",
     "venc": "2026-12-24T21:22:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512934",
@@ -26904,8 +27088,8 @@
     "ab": "2026-12-22T21:23:00-04:00",
     "venc": "2026-12-24T21:23:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512935",
@@ -26916,8 +27100,8 @@
     "ab": "2026-12-22T21:24:00-04:00",
     "venc": "2026-12-24T21:24:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512936",
@@ -26928,8 +27112,8 @@
     "ab": "2026-12-22T21:26:00-04:00",
     "venc": "2026-12-24T21:26:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512937",
@@ -26940,8 +27124,8 @@
     "ab": "2026-12-22T21:27:00-04:00",
     "venc": "2026-12-24T21:27:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512938",
@@ -26952,8 +27136,8 @@
     "ab": "2026-12-22T21:28:00-04:00",
     "venc": "2026-12-24T21:28:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512939",
@@ -26964,8 +27148,8 @@
     "ab": "2026-12-22T21:29:00-04:00",
     "venc": "2026-12-24T21:29:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512940",
@@ -26976,8 +27160,8 @@
     "ab": "2026-12-22T21:30:00-04:00",
     "venc": "2026-12-24T21:30:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512941",
@@ -26988,8 +27172,8 @@
     "ab": "2026-12-22T21:33:00-04:00",
     "venc": "2026-12-24T21:33:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512942",
@@ -27000,8 +27184,8 @@
     "ab": "2026-12-22T21:33:00-04:00",
     "venc": "2026-12-24T21:33:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512943",
@@ -27012,8 +27196,8 @@
     "ab": "2026-12-22T21:33:00-04:00",
     "venc": "2026-12-24T21:33:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512944",
@@ -27024,8 +27208,8 @@
     "ab": "2026-12-22T21:34:00-04:00",
     "venc": "2026-12-24T21:34:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512945",
@@ -27036,8 +27220,8 @@
     "ab": "2026-12-22T21:36:00-04:00",
     "venc": "2026-12-24T21:36:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512946",
@@ -27060,8 +27244,8 @@
     "ab": "2026-12-22T21:44:00-04:00",
     "venc": "2026-12-24T21:44:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512949",
@@ -27072,8 +27256,8 @@
     "ab": "2026-12-22T21:45:00-04:00",
     "venc": "2026-12-24T21:45:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512950",
@@ -27084,8 +27268,8 @@
     "ab": "2026-12-22T21:46:00-04:00",
     "venc": "2026-12-24T21:46:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512951",
@@ -27096,8 +27280,8 @@
     "ab": "2026-12-22T21:47:00-04:00",
     "venc": "2026-12-24T21:47:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512953",
@@ -27108,8 +27292,8 @@
     "ab": "2026-12-22T21:49:00-04:00",
     "venc": "2026-12-24T21:49:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512954",
@@ -27120,8 +27304,8 @@
     "ab": "2026-12-22T21:49:00-04:00",
     "venc": "2026-12-24T21:49:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512955",
@@ -27132,8 +27316,8 @@
     "ab": "2026-12-22T21:52:00-04:00",
     "venc": "2026-12-24T21:52:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512957",
@@ -27144,8 +27328,8 @@
     "ab": "2026-12-22T21:53:00-04:00",
     "venc": "2026-12-24T21:53:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512958",
@@ -27156,8 +27340,8 @@
     "ab": "2026-12-22T21:55:00-04:00",
     "venc": "2026-12-24T21:55:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512959",
@@ -27168,8 +27352,8 @@
     "ab": "2026-12-22T21:56:00-04:00",
     "venc": "2026-12-24T21:56:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512960",
@@ -27180,8 +27364,8 @@
     "ab": "2026-12-22T21:56:00-04:00",
     "venc": "2026-12-24T21:56:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 2-1",
+    "status": "Andamento"
    },
    {
     "os": "512961",
@@ -27278,6 +27462,78 @@
     "esp": false,
     "equipe": "",
     "status": "Aberta"
+   },
+   {
+    "os": "513032",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "RUA MQ. DE VILA R. DA PRAIA GRANDE, FLORES",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:23:00-04:00",
+    "venc": "2026-12-25T08:23:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513034",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "RUA VISCONDE DE SINIMBÚ, PARQUE DAS LARANJEIRAS",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:29:00-04:00",
+    "venc": "2026-12-25T08:29:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513035",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "RUA MARQUES DE MARICA, FLORES",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:31:00-04:00",
+    "venc": "2026-12-25T08:31:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513036",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "RUA MARQUES DE TRÊS RIOS, CD LARANJEIRAS",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:32:00-04:00",
+    "venc": "2026-12-25T08:32:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513037",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "ESTRADA DO AEROCLUBE, LOT EVANGELICO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:34:00-04:00",
+    "venc": "2026-12-25T08:34:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "513054",
+    "quem": "Antonio Amaranto",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA PERIMETRAL, PQE DEZ DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T08:47:00-04:00",
+    "venc": "2026-12-25T08:47:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
    }
   ],
   "pessoas": [
@@ -27332,7 +27588,7 @@
    {
     "nome": "Antonio Amaranto",
     "atuacao": "AGEMAN",
-    "abertas": 1,
+    "abertas": 22,
     "atrasadas": 0,
     "fechadas": 154,
     "no_prazo": 152
@@ -27748,6 +28004,9 @@
       0
      ],
      [
+      6,
+      0,
+      6,
       0,
       0,
       0,
@@ -27757,10 +28016,7 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      24,
+      30,
       0
      ]
     ],
@@ -27787,7 +28043,7 @@
      "",
      "Zona Norte",
      "Zona Centro-Oeste",
-     ""
+     "Zona Leste"
     ],
     "veiculo": "",
     "placas": [
@@ -28173,6 +28429,9 @@
       0
      ],
      [
+      1,
+      0,
+      1,
       0,
       0,
       0,
@@ -28182,10 +28441,7 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      24,
+      25,
       0
      ]
     ],
@@ -28212,7 +28468,7 @@
      "",
      "Zona Leste",
      "Zona Norte",
-     ""
+     "Zona Leste"
     ],
     "veiculo": "",
     "placas": [
@@ -29460,7 +29716,7 @@
       0,
       0,
       0,
-      0,
+      25,
       0
      ]
     ],
@@ -31982,9 +32238,9 @@
       0
      ],
      [
-      35,
+      38,
       0,
-      33,
+      36,
       27,
       13,
       5,
@@ -31994,7 +32250,7 @@
       0,
       0,
       0,
-      35,
+      38,
       0
      ],
      [
@@ -33339,6 +33595,431 @@
      "",
      "UDJ3D19",
      ""
+    ]
+   },
+   {
+    "nome": "Equipe apoio 2 - OBRA",
+    "grupo": "Apoio",
+    "dias": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      14,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      30,
+      0
+     ]
+    ],
+    "zonas": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Zona Oeste"
+    ],
+    "veiculo": "",
+    "placas": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "CUM9F13"
     ]
    },
    {
