@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "22/12/2026 19h03",
+ "atualizado_em": "22/12/2026 20h03",
  "periodo": "01/12 a 22/12/2026",
  "mes": "12/2026",
  "os_fechadas": 3386,
@@ -226,10 +226,10 @@
     7
    ]
   },
-  "abertas": 220,
-  "vencidas": 17,
-  "venc_esp": 1,
-  "sem_equipe": 91,
+  "abertas": 261,
+  "vencidas": 20,
+  "venc_esp": 4,
+  "sem_equipe": 132,
   "venc_sem_equipe": 2,
   "esp": [
    94.12,
@@ -26264,7 +26264,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-22T19:03:00-04:00",
+  "atualizado": "2026-12-22T20:03:00-04:00",
   "abertas": [
    {
     "os": "510517",
@@ -26399,6 +26399,102 @@
     "status": "Aberta"
    },
    {
+    "os": "512849",
+    "quem": "André Ricardo Marinho Morais",
+    "atuacao": "AGEMAN",
+    "local": "AVENIDA DJALMA BATISTA, FLORES",
+    "servico": "Lâmpada oscilando",
+    "ab": "2026-12-22T19:10:00-04:00",
+    "venc": "2026-12-23T19:10:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512876",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T19:45:00-04:00",
+    "venc": "2026-12-23T19:45:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512877",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T19:50:00-04:00",
+    "venc": "2026-12-23T19:50:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512878",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T19:52:00-04:00",
+    "venc": "2026-12-23T19:52:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512880",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T19:53:00-04:00",
+    "venc": "2026-12-23T19:53:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512881",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, ALEIXO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T19:54:00-04:00",
+    "venc": "2026-12-23T19:54:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512882",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE DEZ DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T19:58:00-04:00",
+    "venc": "2026-12-23T19:58:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
+    "os": "512883",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "AVENIDA GOVERNADOR JOSE LINDOSO, PARQUE DEZ DE NOVEMBRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-22T20:01:00-04:00",
+    "venc": "2026-12-23T20:01:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
+   },
+   {
     "os": "512447",
     "quem": "Antonio Amaranto",
     "atuacao": "AGEMAN",
@@ -26491,7 +26587,7 @@
    {
     "nome": "Igo Colares",
     "atuacao": "UGPM Energia",
-    "abertas": 0,
+    "abertas": 7,
     "atrasadas": 0,
     "fechadas": 30,
     "no_prazo": 27
@@ -26507,7 +26603,7 @@
    {
     "nome": "André Ricardo Marinho Morais",
     "atuacao": "AGEMAN",
-    "abertas": 1,
+    "abertas": 2,
     "atrasadas": 0,
     "fechadas": 46,
     "no_prazo": 45
