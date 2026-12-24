@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "23/12/2026 19h03",
+ "atualizado_em": "23/12/2026 20h03",
  "periodo": "01/12 a 23/12/2026",
  "mes": "12/2026",
  "os_fechadas": 3707,
@@ -235,11 +235,11 @@
     8
    ]
   },
-  "abertas": 327,
-  "vencidas": 24,
+  "abertas": 348,
+  "vencidas": 26,
   "venc_esp": 2,
-  "sem_equipe": 139,
-  "venc_sem_equipe": 14,
+  "sem_equipe": 160,
+  "venc_sem_equipe": 16,
   "esp": [
    95.37,
    97.88
@@ -26669,7 +26669,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-23T19:03:00-04:00",
+  "atualizado": "2026-12-23T20:03:00-04:00",
   "abertas": [
    {
     "os": "511384",
@@ -26970,6 +26970,18 @@
     "esp": false,
     "equipe": "TURNO 2-3",
     "status": "Andamento"
+   },
+   {
+    "os": "513296",
+    "quem": "Igor Almeida",
+    "atuacao": "UGPM Energia",
+    "local": "RUA JOAO PAULO I, ALVORADA 2",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-23T19:11:00-04:00",
+    "venc": "2026-12-24T19:11:00-04:00",
+    "esp": true,
+    "equipe": "",
+    "status": "Aberta"
    },
    {
     "os": "512932",
@@ -27444,7 +27456,7 @@
    {
     "nome": "Igor Almeida",
     "atuacao": "UGPM Energia",
-    "abertas": 1,
+    "abertas": 2,
     "atrasadas": 0,
     "fechadas": 16,
     "no_prazo": 13
