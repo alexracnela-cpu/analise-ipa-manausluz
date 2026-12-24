@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "23/12/2026 22h03",
+ "atualizado_em": "23/12/2026 23h04",
  "periodo": "01/12 a 23/12/2026",
  "mes": "12/2026",
  "os_fechadas": 3759,
@@ -235,11 +235,11 @@
     8
    ]
   },
-  "abertas": 320,
+  "abertas": 328,
   "vencidas": 26,
   "venc_esp": 2,
-  "sem_equipe": 227,
-  "venc_sem_equipe": 19,
+  "sem_equipe": 116,
+  "venc_sem_equipe": 16,
   "esp": [
    95.49,
    97.91
@@ -26693,7 +26693,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-23T22:03:00-04:00",
+  "atualizado": "2026-12-23T23:04:00-04:00",
   "abertas": [
    {
     "os": "511384",
@@ -26728,8 +26728,8 @@
     "ab": "2026-12-23T03:15:00-04:00",
     "venc": "2026-12-24T03:15:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513000",
@@ -26740,8 +26740,8 @@
     "ab": "2026-12-23T03:19:00-04:00",
     "venc": "2026-12-24T03:19:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513001",
@@ -26752,8 +26752,8 @@
     "ab": "2026-12-23T03:29:00-04:00",
     "venc": "2026-12-24T03:29:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513002",
@@ -26764,8 +26764,8 @@
     "ab": "2026-12-23T03:32:00-04:00",
     "venc": "2026-12-24T03:32:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513021",
@@ -26776,8 +26776,8 @@
     "ab": "2026-12-23T08:08:00-04:00",
     "venc": "2026-12-24T08:08:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-2",
+    "status": "Andamento"
    },
    {
     "os": "513023",
@@ -26788,8 +26788,8 @@
     "ab": "2026-12-23T08:10:00-04:00",
     "venc": "2026-12-24T08:10:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-2",
+    "status": "Andamento"
    },
    {
     "os": "513048",
@@ -26800,8 +26800,8 @@
     "ab": "2026-12-23T08:40:00-04:00",
     "venc": "2026-12-24T08:40:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-4",
+    "status": "Andamento"
    },
    {
     "os": "513050",
@@ -26812,8 +26812,8 @@
     "ab": "2026-12-23T08:41:00-04:00",
     "venc": "2026-12-24T08:41:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-4",
+    "status": "Andamento"
    },
    {
     "os": "513051",
@@ -26824,8 +26824,8 @@
     "ab": "2026-12-23T08:42:00-04:00",
     "venc": "2026-12-24T08:42:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-4",
+    "status": "Andamento"
    },
    {
     "os": "513319",
@@ -26836,8 +26836,8 @@
     "ab": "2026-12-23T19:02:00-04:00",
     "venc": "2026-12-24T19:02:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "513320",
@@ -26848,8 +26848,8 @@
     "ab": "2026-12-23T19:06:00-04:00",
     "venc": "2026-12-24T19:06:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "513296",
@@ -26860,8 +26860,8 @@
     "ab": "2026-12-23T19:11:00-04:00",
     "venc": "2026-12-24T19:11:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-4",
+    "status": "Andamento"
    },
    {
     "os": "512932",
@@ -26872,7 +26872,7 @@
     "ab": "2026-12-22T21:22:00-04:00",
     "venc": "2026-12-24T21:22:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26884,7 +26884,7 @@
     "ab": "2026-12-22T21:28:00-04:00",
     "venc": "2026-12-24T21:28:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26896,7 +26896,7 @@
     "ab": "2026-12-22T21:33:00-04:00",
     "venc": "2026-12-24T21:33:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26908,8 +26908,8 @@
     "ab": "2026-12-22T21:37:00-04:00",
     "venc": "2026-12-24T21:37:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-5",
+    "status": "Andamento"
    },
    {
     "os": "512958",
@@ -26920,7 +26920,7 @@
     "ab": "2026-12-22T21:55:00-04:00",
     "venc": "2026-12-24T21:55:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26932,7 +26932,7 @@
     "ab": "2026-12-22T21:56:00-04:00",
     "venc": "2026-12-24T21:56:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26944,7 +26944,7 @@
     "ab": "2026-12-22T21:56:00-04:00",
     "venc": "2026-12-24T21:56:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26956,7 +26956,7 @@
     "ab": "2026-12-22T21:59:00-04:00",
     "venc": "2026-12-24T21:59:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26968,7 +26968,7 @@
     "ab": "2026-12-22T22:00:00-04:00",
     "venc": "2026-12-24T22:00:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26980,7 +26980,7 @@
     "ab": "2026-12-22T22:00:00-04:00",
     "venc": "2026-12-24T22:00:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -26992,7 +26992,7 @@
     "ab": "2026-12-22T22:01:00-04:00",
     "venc": "2026-12-24T22:01:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -27004,7 +27004,7 @@
     "ab": "2026-12-22T22:02:00-04:00",
     "venc": "2026-12-24T22:02:00-04:00",
     "esp": false,
-    "equipe": "TURNO 2-1",
+    "equipe": "TURNO 3-5",
     "status": "Andamento"
    },
    {
@@ -27016,8 +27016,8 @@
     "ab": "2026-12-23T03:08:00-04:00",
     "venc": "2026-12-25T03:08:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513004",
@@ -27028,8 +27028,8 @@
     "ab": "2026-12-23T03:37:00-04:00",
     "venc": "2026-12-25T03:37:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513035",
@@ -27040,8 +27040,8 @@
     "ab": "2026-12-23T08:31:00-04:00",
     "venc": "2026-12-25T08:31:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-2",
+    "status": "Andamento"
    },
    {
     "os": "513036",
@@ -27052,8 +27052,8 @@
     "ab": "2026-12-23T08:32:00-04:00",
     "venc": "2026-12-25T08:32:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-2",
+    "status": "Andamento"
    },
    {
     "os": "513037",
@@ -27064,8 +27064,8 @@
     "ab": "2026-12-23T08:34:00-04:00",
     "venc": "2026-12-25T08:34:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-2",
+    "status": "Andamento"
    },
    {
     "os": "513054",
@@ -27076,8 +27076,8 @@
     "ab": "2026-12-23T08:47:00-04:00",
     "venc": "2026-12-25T08:47:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-2",
+    "status": "Andamento"
    },
    {
     "os": "513265",
@@ -27100,8 +27100,8 @@
     "ab": "2026-12-23T18:47:00-04:00",
     "venc": "2026-12-25T18:47:00-04:00",
     "esp": false,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-4",
+    "status": "Andamento"
    }
   ],
   "pessoas": [
@@ -29284,7 +29284,7 @@
       2,
       0,
       0,
-      51,
+      40,
       0
      ]
     ],
@@ -30131,7 +30131,7 @@
       1,
       0,
       5,
-      0,
+      1,
       1,
       0,
       15,
