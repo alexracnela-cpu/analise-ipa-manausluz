@@ -1,6 +1,6 @@
-Execução 25/12/2026 09:00
-Relatório de 90 dias baixado: 10,172,386 bytes (fechamentos 2026-09-26 a 2026-12-26)
-OS em aberto baixadas: 331,963 bytes
+Execução 25/12/2026 10:00
+Relatório de 90 dias baixado: 10,172,378 bytes (fechamentos 2026-09-26 a 2026-12-26)
+OS em aberto baixadas: 331,966 bytes
 Aviso: 1 linhas repetidas removidas do relatório (6892 → 6891).
 Aviso: 1 linhas repetidas removidas do relatório (27374 → 27373).
 Reincidência: colunas poste = Poste Nº, coordenadas = Latitude / Longitude, endereço = Tipo de Logradouro + Logradouro; 2222 pontos.
