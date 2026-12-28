@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "28/12/2026 12h03",
+ "atualizado_em": "28/12/2026 13h03",
  "periodo": "01/12 a 28/12/2026",
  "mes": "12/2026",
  "os_fechadas": 4353,
@@ -268,10 +268,10 @@
     23
    ]
   },
-  "abertas": 110,
-  "vencidas": 27,
+  "abertas": 113,
+  "vencidas": 28,
   "venc_esp": 2,
-  "sem_equipe": 61,
+  "sem_equipe": 65,
   "venc_sem_equipe": 3,
   "esp": [
    95.33,
@@ -26798,7 +26798,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-28T12:03:00-04:00",
+  "atualizado": "2026-12-28T13:03:00-04:00",
   "abertas": [
    {
     "os": "511384",
@@ -26895,18 +26895,6 @@
     "esp": true,
     "equipe": "",
     "status": "Aberta"
-   },
-   {
-    "os": "513656",
-    "quem": "Igor Almeida",
-    "atuacao": "UGPM Energia",
-    "local": "RUA DOUTORA MARTA CUNHA, LIRIO DO VALE",
-    "servico": "Div. Lâmpadas apagadas em sequência_x000D_",
-    "ab": "2026-12-27T21:59:00-04:00",
-    "venc": "2026-12-29T21:59:00-04:00",
-    "esp": false,
-    "equipe": "TURNO 1-1",
-    "status": "Andamento"
    },
    {
     "os": "513739",
@@ -27021,7 +27009,7 @@
    {
     "nome": "Igor Almeida",
     "atuacao": "UGPM Energia",
-    "abertas": 1,
+    "abertas": 0,
     "atrasadas": 0,
     "fechadas": 20,
     "no_prazo": 17
@@ -27582,7 +27570,7 @@
       0,
       0,
       0,
-      9,
+      1,
       0
      ]
     ],
