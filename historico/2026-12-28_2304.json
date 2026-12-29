@@ -1,6 +1,6 @@
 {
  "titulo": "Análise do Indicador de Prazo (Manaus Luz)",
- "atualizado_em": "28/12/2026 22h03",
+ "atualizado_em": "28/12/2026 23h04",
  "periodo": "01/12 a 28/12/2026",
  "mes": "12/2026",
  "os_fechadas": 4385,
@@ -155,7 +155,7 @@
  ],
  "auto": true,
  "extra": {
-  "ritmo": 9.9,
+  "ritmo": 9.8,
   "fila_demais": 11.8,
   "sem_exec": 25.2,
   "equipes": {
@@ -272,11 +272,11 @@
     23
    ]
   },
-  "abertas": 204,
-  "vencidas": 27,
+  "abertas": 217,
+  "vencidas": 28,
   "venc_esp": 2,
-  "sem_equipe": 190,
-  "venc_sem_equipe": 13,
+  "sem_equipe": 184,
+  "venc_sem_equipe": 14,
   "esp": [
    95.34,
    96.42
@@ -26742,7 +26742,7 @@
   ]
  },
  "especiais": {
-  "atualizado": "2026-12-28T22:03:00-04:00",
+  "atualizado": "2026-12-28T23:04:00-04:00",
   "abertas": [
    {
     "os": "511384",
@@ -26777,8 +26777,8 @@
     "ab": "2026-12-28T09:18:00-04:00",
     "venc": "2026-12-29T09:18:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513747",
@@ -26789,8 +26789,8 @@
     "ab": "2026-12-28T09:22:00-04:00",
     "venc": "2026-12-29T09:22:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513749",
@@ -26801,8 +26801,8 @@
     "ab": "2026-12-28T09:27:00-04:00",
     "venc": "2026-12-29T09:27:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513774",
@@ -26813,8 +26813,8 @@
     "ab": "2026-12-28T11:30:00-04:00",
     "venc": "2026-12-29T11:30:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513778",
@@ -26825,8 +26825,8 @@
     "ab": "2026-12-28T11:32:00-04:00",
     "venc": "2026-12-29T11:32:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513779",
@@ -26837,8 +26837,8 @@
     "ab": "2026-12-28T11:33:00-04:00",
     "venc": "2026-12-29T11:33:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513921",
@@ -26849,8 +26849,8 @@
     "ab": "2026-12-28T21:59:00-04:00",
     "venc": "2026-12-29T21:59:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513922",
@@ -26861,8 +26861,8 @@
     "ab": "2026-12-28T21:59:00-04:00",
     "venc": "2026-12-29T21:59:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513923",
@@ -26873,8 +26873,8 @@
     "ab": "2026-12-28T22:02:00-04:00",
     "venc": "2026-12-29T22:02:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513924",
@@ -26885,8 +26885,8 @@
     "ab": "2026-12-28T22:02:00-04:00",
     "venc": "2026-12-29T22:02:00-04:00",
     "esp": true,
-    "equipe": "",
-    "status": "Aberta"
+    "equipe": "TURNO 3-1",
+    "status": "Andamento"
    },
    {
     "os": "513739",
@@ -27091,6 +27091,18 @@
     "esp": false,
     "equipe": "",
     "status": "Aberta"
+   },
+   {
+    "os": "513936",
+    "quem": "Igo Colares",
+    "atuacao": "UGPM Energia",
+    "local": "RUA JONATHAS PEDROSA, PRACA 14 DE JANEIRO",
+    "servico": "Lâmpada apagada",
+    "ab": "2026-12-28T22:28:00-04:00",
+    "venc": "2026-12-30T22:28:00-04:00",
+    "esp": false,
+    "equipe": "",
+    "status": "Aberta"
    }
   ],
   "pessoas": [
@@ -27113,7 +27125,7 @@
    {
     "nome": "Igo Colares",
     "atuacao": "UGPM Energia",
-    "abertas": 0,
+    "abertas": 1,
     "atrasadas": 0,
     "fechadas": 45,
     "no_prazo": 42
