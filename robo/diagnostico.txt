@@ -1,7 +1,7 @@
-Execução 31/12/2026 01:00
-Relatório de 90 dias baixado: 9,940,524 bytes (fechamentos 2026-10-02 a 2027-01-01)
-OS em aberto baixadas: 333,189 bytes
-Aviso: 1 linhas repetidas removidas do relatório (8066 → 8065).
-Aviso: 1 linhas repetidas removidas do relatório (26755 → 26754).
+Execução 31/12/2026 02:00
+Relatório de 90 dias baixado: 9,952,541 bytes (fechamentos 2026-10-02 a 2027-01-01)
+OS em aberto baixadas: 331,944 bytes
+Aviso: 1 linhas repetidas removidas do relatório (8070 → 8069).
+Aviso: 1 linhas repetidas removidas do relatório (26759 → 26758).
 Reincidência: colunas poste = Poste Nº, coordenadas = Latitude / Longitude, endereço = Tipo de Logradouro + Logradouro; 2174 pontos.
 Reclamantes especiais (abertas): reclamante = Reclamante, documento = None, OS = Número da OS, logradouro = Logradouro, bairro = Bairro, serviço = Defeitos Informados, status = Status, equipe = Equipe; colunas do relatório: Número da OS, Status, Data, Diferença de Datas, Reclamante, DDD, Telefone, Poste Nº, Tipo de Logradouro, Logradouro, Número, Bairro, Cidade, Referência, CEP, Latitude, Longitude, Lote, Data Lote, Equipe, Prioridade, Defeitos Informados, Observação - Criação Call Center, Observação - Notificação, Contribuinte, Contribuinte - Documento, ab
